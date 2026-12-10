@@ -3,6 +3,9 @@ permalink: /miscellaneous/
 title: "Miscellaneous"
 layout: default
 author_profile: false
+# Hidden for now: the page is kept in the repo but not built or linked.
+# To bring it back, delete the line below and re-add the entry in _data/navigation.yml.
+published: false
 ---
 
 <div class="home-wrapper">
