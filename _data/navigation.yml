@@ -10,5 +10,7 @@ main:
   - title: "Teaching"
     url: /teaching/
 
-  - title: "Miscellaneous"
-    url: /miscellaneous/
+# Miscellaneous is hidden for now (see published: false in _pages/miscellaneous.md).
+# To show it again, add back:
+#  - title: "Miscellaneous"
+#    url: /miscellaneous/
