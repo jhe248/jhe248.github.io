@@ -20,7 +20,8 @@ author_profile: false
     </p>
     <p>
       For almost six years I listened to one complete new album every day. It was hard to
-      keep up during my PhD, but I recently brought the habit back.
+      keep up during my PhD, but I recently brought the habit back.{% if site.data.albums and site.data.albums.size > 0 %}
+      I keep a <a href="{{ base_path }}/albums/">log of it here</a>.{% endif %}
     </p>
 
     <p>Some favorites:</p>

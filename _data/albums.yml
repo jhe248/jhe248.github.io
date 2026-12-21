@@ -1,0 +1,16 @@
+# Album-a-day log, shown at /albums/.
+#
+# To log an album, copy the block below to the END of this file, remove the
+# leading "# " from each line, and fill it in. The page sorts by date (newest
+# first) and groups by month on its own.
+#
+# - date: 2026-12-21          # YYYY-MM-DD, no quotes
+#   artist: "Artist name"
+#   album: "Album title"
+#   year: 2016                # optional: release year
+#   link: "https://..."       # optional: makes the album title a link
+#   note: "One line on it."   # optional
+#
+# Keep the double quotes around text, and keep the two-space indent on the
+# lines after "- date". A formatting mistake here stops the whole site from
+# rebuilding, so check the Actions tab after you commit.
