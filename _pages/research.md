@@ -98,6 +98,34 @@ author_profile: false
       <h3 class="wp-title">A parcel-level implementation of the capabilities-approach social burden metric for Massachusetts coastal communities</h3>
       <p class="wp-with">with <a href="https://innsure.org/">InnSure</a></p>
       <p class="wp-pill-line"><span class="wp-pill">Draft in progress</span></p>
+
+      <details class="wp-abstract">
+        <summary>About the project</summary>
+        <div class="wp-abstract-body">
+          <p>
+            This project grew out of my Summer 2026 internship with InnSure through the
+            <a href="https://sites.bu.edu/urban/">BU URBAN Program</a>. Standard flood models
+            estimate what it costs to repair buildings, but they miss who cannot recover: the
+            renter displaced for weeks, the hourly worker who loses wages rather than property,
+            the family that never returns. InnSure is building a flood-risk tool for
+            Massachusetts towns, and I designed a method to measure a flood's social burden,
+            the yearly dollar cost of its toll on a community's ability to recover. It values
+            four components: displacement, lost income, health, and uncompensated loss.
+          </p>
+          <p>
+            I tested the method on Plymouth, one of Massachusetts' most flood-prone coastlines.
+            There the greatest flood damage and the greatest social vulnerability overlap
+            rather than falling on separate neighborhoods: the town's two most socially
+            vulnerable neighborhoods sit inside its highest-hazard flood zone. The method is
+            now part of InnSure's social burden framework.
+          </p>
+        </div>
+      </details>
+
+      <p class="wp-links">
+        <a href="https://sites.bu.edu/urban/he-innsure/">BU URBAN internship page</a>
+        <a href="https://youtu.be/jPzl87iD0JU">Lightning talk</a>
+      </p>
     </article>
 
   </div>
