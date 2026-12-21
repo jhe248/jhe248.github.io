@@ -31,10 +31,14 @@ author_profile: false
         with J. Parker, B. Blanton, C. Szpilka, D. Liu, K. Dresback, R. Kolar, B. Colle,
         L. Nozick, and <a href="https://www.bu.edu/earth/profiles/ian-sue-wing/">I. Sue Wing</a>
       </p>
-      <p class="wp-pill-line"><span class="wp-pill">Under review</span></p>
+      <p class="wp-pill-line">
+        <span class="wp-pill">Under review</span>
+        <a class="wp-btn" href="https://www.researchsquare.com/article/rs-10540460/v1"><i class="fas fa-file-lines" aria-hidden="true"></i>Preprint</a>
+        <a class="wp-btn" href="{{ base_path }}/files/compound_hazard_7_30.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a>
+      </p>
 
-      <details class="wp-abstract">
-        <summary>Abstract</summary>
+      <div class="wp-abstract">
+        <p class="wp-abstract-label">Abstract</p>
         <div class="wp-abstract-body">
           <p>
             Tropical cyclones threaten coastal regions through wind, storm surge, and inland
@@ -67,12 +71,7 @@ author_profile: false
             </figcaption>
           </figure>
         </div>
-      </details>
-
-      <p class="wp-links">
-        <a href="https://www.researchsquare.com/article/rs-10540460/v1">Preprint</a>
-        <a href="{{ base_path }}/files/compound_hazard_7_30.pdf">PDF</a>
-      </p>
+      </div>
     </article>
 
     <p class="wp-group">In progress</p>
@@ -97,10 +96,14 @@ author_profile: false
     <article class="wp">
       <h3 class="wp-title">A parcel-level implementation of the capabilities-approach social burden metric for Massachusetts coastal communities</h3>
       <p class="wp-with">with <a href="https://innsure.org/">InnSure</a></p>
-      <p class="wp-pill-line"><span class="wp-pill">Draft in progress</span></p>
+      <p class="wp-pill-line">
+        <span class="wp-pill">Draft in progress</span>
+        <a class="wp-btn" href="https://sites.bu.edu/urban/he-innsure/"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>BU URBAN internship page</a>
+        <a class="wp-btn" href="https://youtu.be/jPzl87iD0JU"><i class="fab fa-youtube" aria-hidden="true"></i>Lightning talk</a>
+      </p>
 
-      <details class="wp-abstract">
-        <summary>About the project</summary>
+      <div class="wp-abstract">
+        <p class="wp-abstract-label">About the project</p>
         <div class="wp-abstract-body">
           <p>
             This project grew out of my Summer 2026 internship with InnSure through the
@@ -120,12 +123,7 @@ author_profile: false
             now part of InnSure's social burden framework.
           </p>
         </div>
-      </details>
-
-      <p class="wp-links">
-        <a href="https://sites.bu.edu/urban/he-innsure/">BU URBAN internship page</a>
-        <a href="https://youtu.be/jPzl87iD0JU">Lightning talk</a>
-      </p>
+      </div>
     </article>
 
   </div>
