@@ -23,6 +23,7 @@ author_profile: false
       keep up during my PhD, but I recently brought the habit back.{% if site.data.albums and site.data.albums.size > 0 %}
       I keep a <a href="{{ base_path }}/albums/">log of it here</a>.{% endif %}
     </p>
+    <p>Year-end lists: <a href="{{ base_path }}/albums/2018/">2018 albums</a>.</p>
 
     <p>Some favorites:</p>
     <ul class="misc-artists">
