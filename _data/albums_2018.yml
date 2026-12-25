@@ -71,6 +71,10 @@ lists:
         artist: "Riverside"
         album: "Wasteland"
         spotify: "2x2TYXmboFBDvZnSPK15B2"
+      - rank: 17
+        artist: "1914"
+        album: "The Blind Leading the Blind"
+        spotify: "7lJwinUAQBKqF4gi1cQFoZ"
       - rank: 18
         artist: "Unreqvited"
         album: "Mosaic I: l'amour et l'ardeur"
