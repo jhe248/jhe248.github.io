@@ -12,7 +12,7 @@ author_profile: false
   <h1 class="page__title">2018 Albums</h1>
 
   <div class="page__content">
-    <p class="cover-lede">Three lists from my year in music. Covers link to Spotify.</p>
+    <p class="cover-lede">Three lists from my year in music, each album with its genre and country of origin. Covers link to Spotify.</p>
 
     <p class="cover-jump">
       {% for list in lists %}<a href="#{{ list.id }}">{{ list.title | split: ":" | first }}</a>{% endfor %}
@@ -37,9 +37,12 @@ author_profile: false
               <span class="cover-names">
                 <span class="cover-artist">{{ a.artist | escape }}</span>
                 <span class="cover-album">{{ a.album | escape }}</span>
-                {% if a.year %}<span class="cover-meta">{{ a.year }}</span>{% endif %}
                 {% if a.note %}<span class="cover-meta">{{ a.note | escape }}</span>{% endif %}
               </span>
+            </span>
+            <span class="cover-facts">
+              {% if a.country or a.year %}<span class="cover-origin">{{ a.country | escape }}{% if a.country and a.year %}<span class="cover-dot" aria-hidden="true">·</span>{% endif %}{{ a.year }}</span>{% endif %}
+              {% if a.genres %}<span class="cover-genres">{% for g in a.genres %}<span class="cover-genre">{{ g | escape }}</span>{% unless forloop.last %}<span class="cover-comma">, </span>{% endunless %}{% endfor %}</span>{% endif %}
             </span>
           {% endcapture %}
           <li>
