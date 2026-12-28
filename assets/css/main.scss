@@ -303,9 +303,12 @@ a.cover-card:hover .cover-art, a.cover-card:focus-visible .cover-art { transform
 .page__content a.cover-card:focus-visible { outline: 2px solid var(--global-link-color); outline-offset: 4px; border-radius: 6px; }
 /* two albums in one slot: both covers, overlapped on the diagonal */
 .cover-art--pair { overflow: visible; background: transparent; box-shadow: none;
-  img { position: absolute; width: 68%; height: 68%; border-radius: 5px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); }
-  img:first-child { top: 0; left: 0; }
-  img:last-child { bottom: 0; right: 0; }
+  .cover-pair-item { position: absolute; display: block; width: 68%; height: 68%; border-radius: 5px; overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+  .cover-pair-item:first-child { top: 0; left: 0; }
+  .cover-pair-item:last-child { bottom: 0; right: 0; }
+  a.cover-pair-item:hover, a.cover-pair-item:focus-visible { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32); z-index: 1; }
+  a.cover-pair-item:focus-visible { outline: 2px solid var(--global-link-color); outline-offset: 3px; }
 }
 .cover-text { display: flex; gap: 0.55em; margin-top: 0.6em; line-height: 1.35; }
 .cover-rank { flex: 0 0 auto; min-width: 1.3em; font-size: 0.82em; line-height: 1.6; color: var(--global-accent-color);

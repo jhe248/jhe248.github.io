@@ -122,7 +122,7 @@ lists:
         album: "Empty Hands"
         country: "USA"
         genres: ["Alternative metal", "Metalcore", "Industrial metal"]
-        cover: "poppy-empty-hands"
+        spotify: "5lBm36eO5Us3NpTXaA9t9C"
       - rank: 20
         artist: "Mental Cruelty"
         album: "Echoes of a Forlorn Land"
@@ -185,7 +185,7 @@ lists:
         album: "Marrow Deep"
         country: "USA"
         genres: ["Progressive metal", "Sludge metal"]
-        cover: "mastodon-marrow-deep"
+        spotify: "0vg1J7pmgC1X7ZeGllEQGz"
       - rank: 10
         artist: "Khemmis"
         album: "Khemmis"
