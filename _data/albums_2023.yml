@@ -1,0 +1,396 @@
+# Album lists for the 2023 page (/albums/2023/).
+# Each album: rank, artist, album, country, genres (a list, most defining first), and
+# optionally year, note, spotify (album ID), link (used when there is no Spotify ID) and
+# cover (file name in images/albums/2023/, without ".webp"). When "cover" is left out,
+# the cover file is named after the Spotify ID.
+lists:
+  - id: top
+    title: "Top 20 of 2023"
+    albums:
+      - rank: 1
+        artist: "Tomb Mold"
+        album: "The Enduring Spirit"
+        country: "Canada"
+        genres: ["Progressive death metal", "Jazz fusion"]
+        spotify: "27vpwk5EXUilPRY06umtHv"
+      - rank: 2
+        artist: "Avatar"
+        album: "Dance Devil Dance"
+        country: "Sweden"
+        genres: ["Avant-garde metal", "Groove metal", "Hard rock"]
+        spotify: "5GH4bz50nqlXUm4xyK4tC2"
+      - rank: 3
+        artist: "Blur"
+        album: "The Ballad of Darren"
+        country: "UK"
+        genres: ["Art rock", "Britpop", "Indie rock"]
+        spotify: "0gIZSG9WUDO3TK0B5y7UtU"
+      - rank: 4
+        artist: "Katatonia"
+        album: "Sky Void of Stars"
+        country: "Sweden"
+        genres: ["Progressive metal", "Alternative metal"]
+        spotify: "4EcfbzCtbJDk2wMwhT4D1h"
+      - rank: 5
+        artist: "Sleep Token"
+        album: "Take Me Back to Eden"
+        country: "UK"
+        genres: ["Alternative metal", "Progressive metal", "Alt-R&B"]
+        spotify: "1gjugH97doz3HktiEjx2vY"
+      - rank: 6
+        artist: "Covet"
+        album: "catharsis"
+        country: "USA"
+        genres: ["Math rock", "Instrumental rock"]
+        spotify: "3DIA7RA1Ga6aYw7qdjU88m"
+      - rank: 7
+        artist: "Liturgy"
+        album: "93696"
+        country: "USA"
+        genres: ["Avant-garde black metal", "Experimental rock"]
+        spotify: "28gL6vjKVFaO7UG0ImRzkY"
+      - rank: 8
+        artist: "Baroness"
+        album: "STONE"
+        country: "USA"
+        genres: ["Progressive sludge metal", "Alternative rock"]
+        spotify: "5wXf8HsryAZiRz8k1iYH00"
+      - rank: 9
+        artist: "Laster"
+        album: "Andermans mijne"
+        country: "Netherlands"
+        genres: ["Avant-garde black metal", "Post-punk", "Art rock"]
+        spotify: "1AwQA5INxH75sk7pyOW4Qh"
+      - rank: 10
+        artist: "Periphery"
+        album: "Periphery V: Djent Is Not a Genre"
+        country: "USA"
+        genres: ["Progressive metal", "Djent"]
+        spotify: "1tChMZYXMGw9AcbxhDFtxB"
+      - rank: 11
+        artist: "The Ocean"
+        album: "Holocene"
+        country: "Germany"
+        genres: ["Post-metal", "Progressive metal", "Electronica"]
+        spotify: "1JS5Xf3DiLfVAb904ZGlyT"
+      - rank: 12
+        artist: "Soen"
+        album: "Memorial"
+        country: "Sweden"
+        genres: ["Progressive metal", "Alternative metal"]
+        spotify: "4Cs8QmnJ9OvUPv6O0Izmnn"
+      - rank: 13
+        artist: "Sigur Rós"
+        album: "ÁTTA"
+        country: "Iceland"
+        genres: ["Orchestral post-rock", "Ambient"]
+        spotify: "4QHM0MaR2dPDWIaKhTt7hd"
+      - rank: 14
+        artist: "Gorillaz"
+        album: "Cracker Island"
+        country: "UK"
+        genres: ["Synth-pop", "Funk", "New wave"]
+        spotify: "4wtZQMNTC1O79kDxMBsEan"
+      - rank: 15
+        artist: "The Lemon Twigs"
+        album: "Everything Harmony"
+        country: "USA"
+        genres: ["Baroque pop", "Soft rock", "Power pop"]
+        spotify: "0wrGcL4Q4cbOUdneA4CAbL"
+      - rank: 16
+        artist: "...And Oceans"
+        album: "As in Gardens, So in Tombs"
+        country: "Finland"
+        genres: ["Symphonic black metal", "Industrial black metal"]
+        spotify: "1ttPrKVbo3RdmHIF6FWtOn"
+      - rank: 17
+        artist: "Cloak"
+        album: "Black Flame Eternal"
+        country: "USA"
+        genres: ["Melodic black metal", "Gothic metal", "Black 'n' roll"]
+        spotify: "5CPCd69fQYKgP9KlZ46u8c"
+      - rank: 18
+        artist: "Kali Malone"
+        album: "Does Spring Hide Its Joy"
+        country: "USA"
+        genres: ["Drone", "Minimalism", "Electroacoustic"]
+        spotify: "6nyQxFxYoOAh2nkW6sShAZ"
+      - rank: 19
+        artist: "Dying Fetus"
+        album: "Make Them Beg for Death"
+        country: "USA"
+        genres: ["Brutal death metal", "Technical death metal"]
+        spotify: "5w1i09i42ar6cEg19ClCcA"
+      - rank: 20
+        artist: "Ὁπλίτης (Hoplites)"
+        album: "Ψευδομένη"
+        country: "China"
+        genres: ["Avant-garde black metal", "Dissonant black metal", "Mathcore"]
+        spotify: "3cDLZ3ERohb4fBCljk6nxb"
+  - id: other
+    title: "20 other good albums of 2023"
+    albums:
+      - rank: 1
+        artist: "Ulthar"
+        album: "Anthronomicon"
+        country: "USA"
+        genres: ["Blackened death metal", "Technical death metal"]
+        spotify: "1AEYdt4rdtqZPO2ORVWIr2"
+      - rank: 2
+        artist: "Uada"
+        album: "Crepuscule Natura"
+        country: "USA"
+        genres: ["Melodic black metal"]
+        spotify: "2H2xm6nIFnxwkXx9kv5bE2"
+      - rank: 3
+        artist: "Earthside"
+        album: "Let the Truth Speak"
+        country: "USA"
+        genres: ["Progressive metal", "Cinematic rock"]
+        spotify: "4VDOK5SlUOZUvncenGt6JR"
+      - rank: 4
+        artist: "Steven Wilson"
+        album: "The Harmony Codex"
+        country: "UK"
+        genres: ["Progressive rock", "Art pop", "Electronica"]
+        spotify: "0qEIPJU8WQdXpr3eIc6dHK"
+      - rank: 5
+        artist: "Squid"
+        album: "O Monolith"
+        country: "UK"
+        genres: ["Post-punk", "Art rock", "Krautrock"]
+        spotify: "6El4L0QbF7grZlJmpv7KPI"
+      - rank: 6
+        artist: "Voyager"
+        album: "Fearless in Love"
+        country: "Australia"
+        genres: ["Progressive metal", "Synth-pop"]
+        spotify: "1Ys3G9DCJuk6ppySKTUAQ0"
+      - rank: 7
+        artist: "Slowdive"
+        album: "everything is alive"
+        country: "UK"
+        genres: ["Shoegaze", "Dream pop"]
+        spotify: "2jSmcj39eQiU76EbMGuxS0"
+      - rank: 8
+        artist: "Closet Witch"
+        album: "Chiaroscuro"
+        country: "USA"
+        genres: ["Grindcore", "Powerviolence", "Mathcore"]
+        spotify: "7fy15sgXG8wOIr3K6wZWA4"
+      - rank: 9
+        artist: "Seek"
+        album: "故郷で死ぬ男 (Kokyou de shinu otoko)"
+        country: "Japan"
+        genres: ["Post-metal", "Sludge metal", "Post-hardcore"]
+        spotify: "2sTWo6H1kejFFcRyCckklr"
+      - rank: 10
+        artist: "Krigsgrav"
+        album: "Fires in the Fall"
+        country: "USA"
+        genres: ["Melodic black metal", "Melodic death-doom"]
+        spotify: "0aLsWkUCOP3PB00drEqBHa"
+      - rank: 11
+        artist: "Dødheimsgard"
+        album: "Black Medium Current"
+        country: "Norway"
+        genres: ["Avant-garde black metal", "Progressive rock", "Industrial"]
+        spotify: "6lJ8c7QFGE0x32KaslsRCE"
+      - rank: 12
+        artist: "Wayfarer"
+        album: "American Gothic"
+        country: "USA"
+        genres: ["Atmospheric black metal", "Gothic country", "Americana"]
+        spotify: "0MBfDOMNzzjXRNtnq3UGc1"
+      - rank: 13
+        artist: "Blut Aus Nord"
+        album: "Disharmonium – Nahab"
+        country: "France"
+        genres: ["Dissonant black metal", "Psychedelic black metal", "Dark ambient"]
+        spotify: "2spORRGVutsk0KwxPhd3eU"
+      - rank: 14
+        artist: "Horrendous"
+        album: "Ontological Mysterium"
+        country: "USA"
+        genres: ["Progressive death metal"]
+        spotify: "3ss5c9CfkPvTQeQutNcJEm"
+      - rank: 15
+        artist: "Incantation"
+        album: "Unholy Deification"
+        country: "USA"
+        genres: ["Old-school death metal", "Death-doom"]
+        spotify: "5SHd2KcCSIvUHcqCLeu60o"
+      - rank: 16
+        artist: "Fires in the Distance"
+        album: "Air Not Meant for Us"
+        country: "USA"
+        genres: ["Melodic death-doom", "Melodic death metal"]
+        spotify: "25LxvERSXg25Q6x0UewNZn"
+      - rank: 17
+        artist: "Blackbraid"
+        album: "Blackbraid II"
+        country: "USA"
+        genres: ["Melodic black metal", "Atmospheric black metal"]
+        spotify: "6gCZ1gljlvg1tzgTxMDeLE"
+      - rank: 18
+        artist: "Buddie"
+        album: "Agitator"
+        country: "USA / Canada"
+        genres: ["Indie rock", "Power pop", "Fuzz pop"]
+        spotify: "2dhleJBma8Phau7D9AfqHM"
+      - rank: 19
+        artist: "King Gizzard & the Lizard Wizard"
+        album: "PetroDragonic Apocalypse"
+        country: "Australia"
+        genres: ["Thrash metal", "Progressive metal"]
+        spotify: "53X6xpjjMDMfZ5IWMyonvC"
+      - rank: 20
+        artist: "world's end girlfriend"
+        album: "Resistance & The Blessing"
+        country: "Japan"
+        genres: ["Post-rock", "Glitch", "Modern classical"]
+        spotify: "2GVNzK3tGoQzkhRHNka781"
+  - id: rewind
+    title: "Rewind in 2023: albums from before 2023"
+    albums:
+      - rank: 1
+        artist: "大村孝佳 (Takayoshi Ohmura)"
+        album: "Angels in the Dark"
+        country: "Japan"
+        genres: ["Neoclassical metal", "Power metal", "Shred"]
+        year: 2022
+        spotify: "41MbgcqLtwyQyoW565fSxk"
+      - rank: 2
+        artist: "hide"
+        album: "HIDE YOUR FACE"
+        country: "Japan"
+        genres: ["Alternative rock", "Industrial rock", "Hard rock"]
+        year: 1994
+        cover: "hide-hide-your-face"
+      - rank: 3
+        artist: "Vampillia"
+        album: "My Beautiful Twisted Nightmares in Aurora Rainbow Darkness"
+        country: "Japan"
+        genres: ["Avant-garde metal", "Post-rock", "Blackgaze"]
+        year: 2014
+        spotify: "20ZGNTdhRfQfcDPi0JFfWg"
+      - rank: 4
+        artist: "HAIM"
+        album: "Women in Music Pt. III"
+        country: "USA"
+        genres: ["Pop rock", "Soft rock", "Indie pop"]
+        year: 2020
+        spotify: "6NtEjhPWfZcvJQuvjGX4bk"
+      - rank: 5
+        artist: "Jason Richardson"
+        album: "II"
+        country: "USA"
+        genres: ["Progressive metal", "Djent", "Shred"]
+        year: 2022
+        spotify: "1edHN1Eo6zQyRyWsLAofZR"
+      - rank: 6
+        artist: "Patriarkh (Batushka)"
+        album: "MARIA"
+        country: "Poland"
+        genres: ["Atmospheric black metal", "Liturgical chant"]
+        year: 2022
+        spotify: "5XRR2Lnc7grEl7FXyrS0qz"
+      - rank: 7
+        artist: "Father John Misty"
+        album: "I Love You, Honeybear"
+        country: "USA"
+        genres: ["Indie folk", "Chamber pop", "Soft rock"]
+        year: 2015
+        spotify: "4vTEFCLgDEgKIQXTrsmS6F"
+      - rank: 8
+        artist: "Covet"
+        album: "effloresce"
+        country: "USA"
+        genres: ["Math rock", "Instrumental rock"]
+        year: 2018
+        spotify: "1vvBlvKIqeQDPJbDkt0Xny"
+      - rank: 9
+        artist: "black midi"
+        album: "Hellfire"
+        country: "UK"
+        genres: ["Avant-prog", "Experimental rock", "Jazz-rock"]
+        year: 2022
+        spotify: "68z6MWYYNmvTcru1QMcYId"
+      - rank: 10
+        artist: "Pensées Nocturnes"
+        album: "Grand Guignol Orchestra"
+        country: "France"
+        genres: ["Avant-garde black metal", "Dark cabaret"]
+        year: 2019
+        spotify: "2WqZWcNoRjn5ZW8uG2I5Dv"
+      - rank: 11
+        artist: "Whale Fall"
+        album: "It Will Become Itself"
+        country: "USA"
+        genres: ["Post-rock", "Free improvisation", "Ambient"]
+        year: 2020
+        spotify: "6woizlzPuPujp18VePQKWk"
+      - rank: 12
+        artist: "Ryo Fukui"
+        album: "メロー ドリーム (Mellow Dream)"
+        country: "Japan"
+        genres: ["Hard bop", "Modal jazz"]
+        year: 1977
+        spotify: "21FPLP18iOZgiYso3E7qZo"
+      - rank: 13
+        artist: "Big Thief"
+        album: "Masterpiece"
+        country: "USA"
+        genres: ["Indie rock", "Indie folk"]
+        year: 2016
+        spotify: "2QVrJXsVZIgwNwOhtu31wd"
+      - rank: 14
+        artist: "Discordance Axis"
+        album: "The Inalienable Dreamless"
+        country: "USA"
+        genres: ["Technical grindcore", "Mathcore"]
+        year: 2000
+        cover: "discordance-axis-dreamless"
+        link: "https://discordanceaxis.bandcamp.com/album/the-inalienable-dreamless"
+      - rank: 15
+        artist: "X JAPAN"
+        album: "DAHLIA"
+        country: "Japan"
+        genres: ["Symphonic metal", "Speed metal", "Hard rock"]
+        year: 1996
+        spotify: "6HNQzihlwwpRTpRQhbtajE"
+      - rank: 16
+        artist: "Darkher"
+        album: "Realms"
+        country: "UK"
+        genres: ["Gothic doom metal", "Dark folk"]
+        year: 2016
+        spotify: "1DG1Xq1IFF3LOcagFk5VeK"
+      - rank: 17
+        artist: "ミドリ (Midori)"
+        album: "あらためまして、はじめまして、ミドリです。"
+        country: "Japan"
+        genres: ["Jazz punk", "Hardcore punk", "Noise rock"]
+        year: 2008
+        spotify: "5q8Hkakvwmb5Zyk4nUZKyD"
+      - rank: 18
+        artist: "Thank You Scientist"
+        album: "Stranger Heads Prevail"
+        country: "USA"
+        genres: ["Progressive rock", "Jazz fusion", "Post-hardcore"]
+        year: 2016
+        spotify: "4v6DzPwUUyJg3eUKCKfwyQ"
+      - rank: 19
+        artist: "Dream Theater"
+        album: "When Dream and Day Unite"
+        country: "USA"
+        genres: ["Progressive metal", "Heavy metal"]
+        year: 1989
+        spotify: "1AznpOdGM8OcHYmqOUBXy3"
+      - rank: 20
+        artist: "The Stone Roses"
+        album: "The Stone Roses"
+        country: "UK"
+        genres: ["Madchester", "Jangle pop", "Neo-psychedelia"]
+        year: 1989
+        spotify: "0um9FI6BLBldL5POP4D4Cw"
