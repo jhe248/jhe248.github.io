@@ -1,0 +1,399 @@
+# Album lists for the 2022 page (/albums/2022/).
+# Each album: rank, artist, album, country, genres (a list, most defining first), and
+# optionally year, note, link (the album's Bandcamp page), spotify (album ID, for an
+# album with no Bandcamp page) and cover (file name in images/albums/2022/, without ".webp").
+# When "cover" is left out, the cover file is named after the Spotify ID.
+lists:
+  - id: top
+    title: "Top 20 of 2022"
+    albums:
+      - rank: 1
+        artist: "Soen"
+        album: "ATLANTIS"
+        country: "Sweden"
+        genres: ["Progressive metal", "Symphonic rock"]
+        note: "Live with orchestra"
+        spotify: "3gcHMRbF8AABu6cokrr8WT"
+      - rank: 2
+        artist: "Orville Peck"
+        album: "Bronco"
+        country: "South Africa"
+        genres: ["Alternative country", "Country rock"]
+        spotify: "2hCcPHWTbvF81CiXPUrM6I"
+      - rank: 3
+        artist: "The Smile"
+        album: "A Light for Attracting Attention"
+        country: "UK"
+        genres: ["Art rock", "Post-punk", "Jazz-rock"]
+        spotify: "009EjjwUjtdjvH7UP0wHzi"
+      - rank: 4
+        artist: "Porcupine Tree"
+        album: "CLOSURE / CONTINUATION"
+        country: "UK"
+        genres: ["Progressive rock", "Art rock", "Progressive metal"]
+        spotify: "7meXKEI99ccqzh9AtmeeAR"
+      - rank: 5
+        artist: "Suede"
+        album: "Autofiction"
+        country: "UK"
+        genres: ["Post-punk", "Britpop", "Alternative rock"]
+        spotify: "7wftG0XpKCeTb2juh9cnps"
+      - rank: 6
+        artist: "Gaerea"
+        album: "Mirage"
+        country: "Portugal"
+        genres: ["Post-black metal", "Melodic black metal"]
+        spotify: "4XaR6FbfvrS2xc0Sbkq4uu"
+      - rank: 7
+        artist: "明日の叙景 (Asunojokei)"
+        album: "アイランド (Island)"
+        country: "Japan"
+        genres: ["Post-black metal", "Blackgaze", "J-rock"]
+        spotify: "1PddlbV2O6RL1Dfu670pYo"
+      - rank: 8
+        artist: "Imperial Triumphant"
+        album: "Spirit of Ecstasy"
+        country: "USA"
+        genres: ["Avant-garde black metal", "Dissonant death metal"]
+        spotify: "1ndGwkfVOx1WpPGluiOEl9"
+      - rank: 9
+        artist: "Cult of Luna"
+        album: "The Long Road North"
+        country: "Sweden"
+        genres: ["Post-metal", "Atmospheric sludge metal"]
+        spotify: "0mFOKK4EHSie3Hu1bhOiIB"
+      - rank: 10
+        artist: "Lorna Shore"
+        album: "Pain Remains"
+        country: "USA"
+        genres: ["Symphonic deathcore", "Blackened deathcore"]
+        spotify: "1WuqlDJb7Z2ipBhM6ww7QI"
+      - rank: 11
+        artist: "Meshuggah"
+        album: "Immutable"
+        country: "Sweden"
+        genres: ["Djent", "Progressive metal"]
+        spotify: "4AyHrqPK1V7OjtkwWMO5R6"
+      - rank: 12
+        artist: "Black Country, New Road"
+        album: "Ants from Up There"
+        country: "UK"
+        genres: ["Chamber pop", "Art rock", "Post-rock"]
+        spotify: "21xp7NdU1ajmO1CX0w2Egd"
+      - rank: 13
+        artist: "White Ward"
+        album: "False Light"
+        country: "Ukraine"
+        genres: ["Post-black metal", "Dark jazz"]
+        spotify: "0IphrKSbGYqoAJFENobr8q"
+      - rank: 14
+        artist: "Zeal & Ardor"
+        album: "Zeal & Ardor"
+        country: "Switzerland"
+        genres: ["Avant-garde metal", "Industrial metal", "Spirituals"]
+        spotify: "4lh0rl7eI2w9Rik8JECk9l"
+      - rank: 15
+        artist: "Saor"
+        album: "Origins"
+        country: "UK"
+        genres: ["Atmospheric black metal", "Celtic folk metal"]
+        spotify: "65pGS3n8vZvwLvY6CED7hY"
+      - rank: 16
+        artist: "La Femme"
+        album: "Teatro Lúcido"
+        country: "France"
+        genres: ["Psychedelic pop", "Latin pop", "Synth-pop"]
+        spotify: "6x8QhgzstEOQZl50dvArzI"
+      - rank: 17
+        artist: "Misþyrming"
+        album: "Með hamri"
+        country: "Iceland"
+        genres: ["Melodic black metal"]
+        spotify: "7ElQKlJ86fFutJePL9P4bC"
+      - rank: 18
+        artist: "Kikagaku Moyo"
+        album: "Kumoyo Island"
+        country: "Japan"
+        genres: ["Psychedelic rock", "Psychedelic folk", "Krautrock"]
+        spotify: "4GaP8n1AGGUMUxhFkHIEsC"
+      - rank: 19
+        artist: "Midnight"
+        album: "Let There Be Witchery"
+        country: "USA"
+        genres: ["Blackened speed metal", "Black 'n' roll"]
+        spotify: "7ukoQopDlqj04IVUr4kR1w"
+      - rank: 20
+        artist: "Korn"
+        album: "Requiem"
+        country: "USA"
+        genres: ["Nu metal", "Alternative metal"]
+        cover: "korn-requiem"
+  - id: other
+    title: "20 other good albums of 2022"
+    albums:
+      - rank: 1
+        artist: "Mikael Åkerfeldt"
+        album: "Clark"
+        country: "Sweden"
+        genres: ["Film score", "Progressive rock", "Jazz fusion"]
+        note: "Netflix soundtrack"
+        spotify: "7mzvn5Ibx0QyAIvAbODGQt"
+      - rank: 2
+        artist: "Crippled Black Phoenix"
+        album: "Banefyre"
+        country: "UK"
+        genres: ["Progressive rock", "Post-rock"]
+        spotify: "2qUu76qcYJEtd5F85BBi2E"
+      - rank: 3
+        artist: "Ghost"
+        album: "IMPERA"
+        country: "Sweden"
+        genres: ["Arena rock", "Hard rock", "Heavy metal"]
+        cover: "ghost-impera"
+      - rank: 4
+        artist: "Megadeth"
+        album: "The Sick, the Dying… and the Dead!"
+        country: "USA"
+        genres: ["Thrash metal", "Heavy metal"]
+        cover: "megadeth-sick-dying"
+      - rank: 5
+        artist: "Say Sue Me"
+        album: "The Last Thing Left"
+        country: "South Korea"
+        genres: ["Indie rock", "Surf rock", "Jangle pop"]
+        spotify: "72cFlLceKsrnhEOMugnHNj"
+      - rank: 6
+        artist: "CABAL"
+        album: "Magno Interitus"
+        country: "Denmark"
+        genres: ["Deathcore", "Industrial metal", "Djent"]
+        spotify: "7yRyJmmqFrwq6gFcAjNdj6"
+      - rank: 7
+        artist: "Bad Bunny"
+        album: "Un Verano Sin Ti"
+        country: "Puerto Rico"
+        genres: ["Reggaeton", "Latin trap", "Dembow"]
+        spotify: "3RQQmkQEvNCY4prGKE6oc5"
+      - rank: 8
+        artist: "Besna"
+        album: "Zverstvá"
+        country: "Slovakia"
+        genres: ["Post-black metal", "Post-metal"]
+        spotify: "13acjexrusnZGM4dClZIaM"
+      - rank: 9
+        artist: "Oceans of Slumber"
+        album: "Starlight and Ash"
+        country: "USA"
+        genres: ["Southern gothic rock", "Progressive metal"]
+        spotify: "7yyNmqnrEITs2vz3NXsmxz"
+      - rank: 10
+        artist: "An Abstract Illusion"
+        album: "Woe"
+        country: "Sweden"
+        genres: ["Progressive death metal", "Atmospheric death metal"]
+        cover: "abstract-illusion-woe"
+        link: "https://anabstractillusion.bandcamp.com/album/woe"
+      - rank: 11
+        artist: "Sigh"
+        album: "Shiki"
+        country: "Japan"
+        genres: ["Avant-garde black metal", "Progressive metal"]
+        spotify: "4RbsEs32Y34iOZvc3TnDTO"
+      - rank: 12
+        artist: "Ashenspire"
+        album: "Hostile Architecture"
+        country: "UK"
+        genres: ["Avant-garde black metal", "Avant-prog"]
+        spotify: "3wF6Qmsj5GNCWRvwO9VzSx"
+      - rank: 13
+        artist: "The Halo Effect"
+        album: "Days of the Lost"
+        country: "Sweden"
+        genres: ["Melodic death metal"]
+        spotify: "1Xs6w4Qx0rHSteeQls8LRI"
+      - rank: 14
+        artist: "Immolation"
+        album: "Acts of God"
+        country: "USA"
+        genres: ["Dissonant death metal"]
+        spotify: "1rGfm7jdqOjE2uMcbhbJsp"
+      - rank: 15
+        artist: "Blood Incantation"
+        album: "Timewave Zero"
+        country: "USA"
+        genres: ["Space ambient", "Berlin school", "Progressive electronic"]
+        spotify: "6MGQlAscBNKcBRX3VqkrvZ"
+      - rank: 16
+        artist: "Revocation"
+        album: "Netherheaven"
+        country: "USA"
+        genres: ["Technical death metal", "Thrash metal"]
+        spotify: "1swdOihxBBv2mwFNtbD0xm"
+      - rank: 17
+        artist: "Doldrum"
+        album: "The Knocking, or the Story of the Sound That Preceded Their Disappearance"
+        country: "USA"
+        genres: ["Melodic black metal", "Progressive black metal"]
+        spotify: "38PNyZUwQSnU67T6hCsYbc"
+      - rank: 18
+        artist: "Dark Funeral"
+        album: "We Are the Apocalypse"
+        country: "Sweden"
+        genres: ["Melodic black metal"]
+        spotify: "4Aw1YxGh3eaefguzl1Ivxs"
+      - rank: 19
+        artist: "Ibaraki"
+        album: "Rashomon"
+        country: "USA"
+        genres: ["Progressive black metal", "Folk metal"]
+        spotify: "3iErNnoi1sc1pqKntalRN2"
+      - rank: 20
+        artist: "Candelabrum"
+        album: "Nocturnal Trance"
+        country: "Portugal"
+        genres: ["Raw black metal", "Symphonic black metal", "Dungeon synth"]
+        spotify: "1afTcJOyxyMgC84YC4kfcH"
+  - id: rewind
+    title: "Rewind in 2022: albums from before 2022"
+    albums:
+      - rank: 1
+        artist: "Future Crib"
+        album: "Full Time Smile"
+        country: "USA"
+        genres: ["Indie rock", "Power pop", "Indie folk"]
+        year: 2021
+        spotify: "75k4K8kBZDSnYxHtCczTUF"
+      - rank: 2
+        artist: "Snail Mail"
+        album: "Lush"
+        country: "USA"
+        genres: ["Indie rock", "Lo-fi"]
+        year: 2018
+        spotify: "2ZlrWJ4Ev4DhG6mRo5h1AP"
+      - rank: 3
+        artist: "Low"
+        album: "Long Division"
+        country: "USA"
+        genres: ["Slowcore"]
+        year: 1995
+        cover: "low-long-division"
+      - rank: 4
+        artist: "Beach House"
+        album: "Depression Cherry"
+        country: "USA"
+        genres: ["Dream pop", "Shoegaze"]
+        year: 2015
+        spotify: "194CqC2Zi0kUFEPWedb3qr"
+      - rank: 5
+        artist: "Aphrodite's Child"
+        album: "666"
+        country: "Greece"
+        genres: ["Progressive rock", "Psychedelic rock"]
+        year: 1972
+        cover: "aphrodites-child-666"
+      - rank: 6
+        artist: "HYUKOH"
+        album: "22"
+        country: "South Korea"
+        genres: ["Indie rock", "Indie pop", "Neo-soul"]
+        year: 2015
+        spotify: "5JMSzU0FPsOut85jmhHbfw"
+      - rank: 7
+        artist: "Morphine"
+        album: "Cure for Pain"
+        country: "USA"
+        genres: ["Jazz-rock", "Alternative rock", "Blues rock"]
+        year: 1993
+        spotify: "0FocpOyE7RnaNsiaEhSbp6"
+      - rank: 8
+        artist: "Ariel Pink"
+        album: "pom pom"
+        country: "USA"
+        genres: ["Hypnagogic pop", "Psychedelic pop", "Lo-fi"]
+        year: 2014
+        spotify: "1GDEy7JQHzOvAIucRlXtGL"
+      - rank: 9
+        artist: "Rishloo"
+        album: "Eidolon"
+        country: "USA"
+        genres: ["Progressive rock", "Alternative metal", "Art rock"]
+        year: 2007
+        spotify: "0voL6PmVkHip4kBCFmSWJ9"
+      - rank: 10
+        artist: "Steven Wilson"
+        album: "The Raven That Refused to Sing"
+        country: "UK"
+        genres: ["Progressive rock", "Jazz fusion", "Art rock"]
+        year: 2013
+        spotify: "2xJFvV7JzoYYMere5rqjVf"
+      - rank: 11
+        artist: "Mastodon"
+        album: "Hushed and Grim"
+        country: "USA"
+        genres: ["Progressive metal", "Sludge metal"]
+        year: 2021
+        spotify: "5xnZl7sdxxIb4rkDcbD4IC"
+      - rank: 12
+        artist: "Rishloo"
+        album: "Feathergun"
+        country: "USA"
+        genres: ["Progressive rock", "Alternative metal", "Art rock"]
+        year: 2009
+        spotify: "73oIK4HHBVaN4WNE8f3Jea"
+      - rank: 13
+        artist: "Ulcerate"
+        album: "Everything Is Fire"
+        country: "New Zealand"
+        genres: ["Dissonant death metal", "Technical death metal"]
+        year: 2009
+        cover: "ulcerate-everything-is-fire"
+        link: "https://ulcerate.bandcamp.com/album/everything-is-fire"
+      - rank: 14
+        artist: "Carcass"
+        album: "Surgical Steel"
+        country: "UK"
+        genres: ["Melodic death metal", "Death metal"]
+        year: 2013
+        spotify: "6TmU9I3z2UrcCYQgVeUUEc"
+      - rank: 15
+        artist: "Heaven in Her Arms"
+        album: "白暈 (White Halo)"
+        country: "Japan"
+        genres: ["Screamo", "Post-metal", "Blackgaze"]
+        year: 2017
+        spotify: "5fnAiOkdeb6OEeQOj0Zm0f"
+      - rank: 16
+        artist: "John Petrucci"
+        album: "Suspended Animation"
+        country: "USA"
+        genres: ["Progressive metal", "Instrumental rock", "Shred"]
+        year: 2005
+        spotify: "46UdW3NK9nvESBtOkFGgGr"
+      - rank: 17
+        artist: "Lethvm"
+        album: "Acedia"
+        country: "Belgium"
+        genres: ["Post-metal", "Sludge metal", "Doom metal"]
+        year: 2019
+        spotify: "2yA45UWzPXveCQsPbC4BXt"
+      - rank: 18
+        artist: "Year of No Light"
+        album: "Nord"
+        country: "France"
+        genres: ["Post-metal", "Sludge metal", "Shoegaze"]
+        year: 2006
+        spotify: "5aYEdxEgOgYmYjNMRSgMal"
+      - rank: 19
+        artist: "Agitation Free"
+        album: "2nd"
+        country: "Germany"
+        genres: ["Krautrock", "Space rock", "Psychedelic rock"]
+        year: 1973
+        spotify: "154vxWniqBPvABso6BPRgH"
+      - rank: 20
+        artist: "Jack White"
+        album: "Lazaretto"
+        country: "USA"
+        genres: ["Blues rock", "Garage rock", "Country rock"]
+        year: 2014
+        spotify: "36LXzRarDP8TU8K0REGpt6"

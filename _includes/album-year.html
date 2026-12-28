@@ -11,7 +11,7 @@
   <h1 class="page__title">{{ year }} Albums</h1>
 
   <div class="page__content">
-    <p class="cover-lede">Three lists from my year in music, each album with its genre and country of origin. Covers link to the album on Spotify where it is available.</p>
+    <p class="cover-lede">Three lists from my year in music, each album with its genre and country of origin. Covers link to the album on Bandcamp where it has a page there, otherwise on Spotify.</p>
 
     <p class="cover-jump">
       {% for list in lists %}<a href="#{{ list.id }}">{{ list.title | split: ":" | first }}</a>{% endfor %}
@@ -24,7 +24,7 @@
           {% capture art %}
             {% if a.covers %}
               <span class="cover-art cover-art--pair">
-                {% for c in a.covers %}{% assign pair_id = a.cover_spotify[forloop.index0] %}{% if pair_id %}<a class="cover-pair-item" href="https://open.spotify.com/album/{{ pair_id }}" aria-label="{{ a.artist | escape }}, album {{ forloop.index }} of {{ a.covers.size }} on Spotify"><img src="{{ covers }}/{{ c }}.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></a>{% else %}<span class="cover-pair-item"><img src="{{ covers }}/{{ c }}.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span>{% endif %}{% endfor %}
+                {% for c in a.covers %}<span class="cover-pair-item"><img src="{{ covers }}/{{ c }}.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span>{% endfor %}
               </span>
             {% else %}
               {% assign cover = a.cover | default: a.spotify %}
@@ -46,10 +46,10 @@
             </span>
           {% endcapture %}
           <li>
-            {% if a.spotify %}
-              <a class="cover-card" href="https://open.spotify.com/album/{{ a.spotify }}">{{ art }}{{ text }}</a>
-            {% elsif a.link %}
+            {% if a.link %}
               <a class="cover-card" href="{{ a.link }}">{{ art }}{{ text }}</a>
+            {% elsif a.spotify %}
+              <a class="cover-card" href="https://open.spotify.com/album/{{ a.spotify }}">{{ art }}{{ text }}</a>
             {% else %}
               <span class="cover-card">{{ art }}{{ text }}</span>
             {% endif %}

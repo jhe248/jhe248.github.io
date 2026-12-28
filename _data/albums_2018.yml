@@ -1,9 +1,9 @@
 # Album lists for the 2018 page (/albums/2018/).
 # Each album: rank, artist, album, country, genres (a list, most defining first), and
-# optionally year, note, spotify (album ID) and covers (file names in
-# images/albums/2018/, without ".webp"). When "covers" is left out, the cover file is
-# named after the Spotify ID. cover_spotify gives each of the covers its own Spotify
-# album ID.
+# optionally year, note, link (the album's Bandcamp page), spotify (album ID, for an
+# album with no Bandcamp page), cover (file name in images/albums/2018/, without
+# ".webp") or covers (two file names). When "cover" is left out, the cover file is named
+# after the Spotify ID.
 lists:
   - id: top
     title: "Top 20 of 2018"
@@ -45,7 +45,6 @@ lists:
         genres: ["Progressive metal", "Progressive metalcore"]
         note: "Two albums counted as one"
         covers: ["btbam-automata-1", "btbam-automata-2"]
-        cover_spotify: ["4VHoSlDh9sa2VLTGeMOkwF", "0IwxzTQlZdpwENSg05bcVN"]
       - rank: 7
         artist: "The Ocean"
         album: "Phanerozoic I: Palaeozoic"
@@ -111,7 +110,8 @@ lists:
         album: "The Blind Leading the Blind"
         country: "Ukraine"
         genres: ["Blackened death metal", "Death-doom metal"]
-        spotify: "7lJwinUAQBKqF4gi1cQFoZ"
+        cover: "7lJwinUAQBKqF4gi1cQFoZ"
+        link: "https://x1914x.bandcamp.com/album/the-blind-leading-the-blind"
       - rank: 18
         artist: "Unreqvited"
         album: "Mosaic I: l'amour et l'ardeur"

@@ -1,8 +1,8 @@
 # Album lists for the 2026 page (/albums/2026/).
 # Each album: rank, artist, album, country, genres (a list, most defining first), and
-# optionally year, note, spotify (album ID), link (used when there is no Spotify ID) and
-# cover (file name in images/albums/2026/, without ".webp"). When "cover" is left out,
-# the cover file is named after the Spotify ID.
+# optionally year, note, link (the album's Bandcamp page), spotify (album ID, for an
+# album with no Bandcamp page) and cover (file name in images/albums/2026/, without ".webp").
+# When "cover" is left out, the cover file is named after the Spotify ID.
 lists:
   - id: top
     title: "Top 20 of 2026"
@@ -122,7 +122,7 @@ lists:
         album: "Empty Hands"
         country: "USA"
         genres: ["Alternative metal", "Metalcore", "Industrial metal"]
-        spotify: "5lBm36eO5Us3NpTXaA9t9C"
+        cover: "5lBm36eO5Us3NpTXaA9t9C"
       - rank: 20
         artist: "Mental Cruelty"
         album: "Echoes of a Forlorn Land"
@@ -185,13 +185,15 @@ lists:
         album: "Marrow Deep"
         country: "USA"
         genres: ["Progressive metal", "Sludge metal"]
-        spotify: "0vg1J7pmgC1X7ZeGllEQGz"
+        cover: "0vg1J7pmgC1X7ZeGllEQGz"
+        link: "https://mastodon.bandcamp.com/album/marrow-deep"
       - rank: 10
         artist: "Khemmis"
         album: "Khemmis"
         country: "USA"
         genres: ["Epic doom metal", "Traditional heavy metal"]
-        spotify: "3URNb5sZLkoQqJeorWjEVK"
+        cover: "3URNb5sZLkoQqJeorWjEVK"
+        link: "https://khemmis.bandcamp.com/album/khemmis-2"
       - rank: 11
         artist: "Insomnium"
         album: "Netherworlds"
@@ -234,7 +236,7 @@ lists:
         album: "Megadeth"
         country: "USA"
         genres: ["Thrash metal", "Heavy metal"]
-        spotify: "6ouAFvDtaYWB7PdGaRtJGq"
+        cover: "6ouAFvDtaYWB7PdGaRtJGq"
       - rank: 18
         artist: "Fen"
         album: "Elemental Part One: Mourning Earth"
@@ -391,6 +393,7 @@ lists:
         genres: ["War metal", "Blackened grindcore"]
         year: 2018
         cover: "knelt-rote-alterity"
+        link: "https://nuclearwarnowproductions.bandcamp.com/album/alterity"
       - rank: 20
         artist: "Demigod"
         album: "Slumber of Sullen Eyes"

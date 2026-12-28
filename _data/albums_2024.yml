@@ -1,8 +1,8 @@
 # Album lists for the 2024 page (/albums/2024/).
 # Each album: rank, artist, album, country, genres (a list, most defining first), and
-# optionally year, note, spotify (album ID), link (used when there is no Spotify ID) and
-# cover (file name in images/albums/2024/, without ".webp"). When "cover" is left out,
-# the cover file is named after the Spotify ID.
+# optionally year, note, link (the album's Bandcamp page), spotify (album ID, for an
+# album with no Bandcamp page) and cover (file name in images/albums/2024/, without ".webp").
+# When "cover" is left out, the cover file is named after the Spotify ID.
 lists:
   - id: top
     title: "Top 20 of 2024"
@@ -149,7 +149,7 @@ lists:
         album: "HYDE [INSIDE]"
         country: "Japan"
         genres: ["Alternative metal", "Metalcore", "J-rock"]
-        spotify: "10G25Djhchlk7HbV4rNdL2"
+        cover: "10G25Djhchlk7HbV4rNdL2"
       - rank: 4
         artist: "The Smile"
         album: "Wall of Eyes"
@@ -215,7 +215,7 @@ lists:
         album: "Múr"
         country: "Iceland"
         genres: ["Progressive metal", "Post-metal", "Sludge metal"]
-        spotify: "7sDMrZjpctJuxpRNBN1KdU"
+        cover: "7sDMrZjpctJuxpRNBN1KdU"
       - rank: 15
         artist: "Leprous"
         album: "Melodies of Atonement"
