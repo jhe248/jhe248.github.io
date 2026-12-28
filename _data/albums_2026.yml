@@ -100,36 +100,35 @@ lists:
         note: "EP"
         spotify: "33VMBek3wWJyMc3fXxsPWG"
       - rank: 16
-        artist: "American Football"
-        album: "LP4"
-        country: "USA"
-        genres: ["Midwest emo", "Math rock", "Dream pop"]
-        spotify: "3fhKJU3nUfduKj9YhEAoGf"
-      - rank: 17
-        artist: "Jason Moran"
-        album: "Plays Duke Ellington"
-        country: "USA"
-        genres: ["Solo piano jazz", "Post-bop"]
-        cover: "jason-moran-ellington"
-        link: "https://jasonmoran.bandcamp.com/album/jason-moran-plays-duke-ellington"
-      - rank: 18
         artist: "Russian Circles"
         album: "Nine"
         country: "USA"
         genres: ["Instrumental post-metal", "Post-rock"]
         spotify: "7tt3vmIfxLV30N1UJPmTNf"
-      - rank: 19
+      - rank: 17
         artist: "Puscifer"
         album: "Normal Isn't"
         country: "USA"
         genres: ["Post-industrial", "Electronic rock", "Art rock"]
         spotify: "4iFytIyjG6Irorn84cgsKa"
-      - rank: 20
+      - rank: 18
         artist: "Rosetta"
         album: "Temporal Lapse"
         country: "USA"
         genres: ["Post-metal", "Shoegaze"]
         spotify: "2OdFWXIrpAc4p0wQEzJNsJ"
+      - rank: 19
+        artist: "Poppy"
+        album: "Empty Hands"
+        country: "USA"
+        genres: ["Alternative metal", "Metalcore", "Industrial metal"]
+        cover: "poppy-empty-hands"
+      - rank: 20
+        artist: "Mental Cruelty"
+        album: "Echoes of a Forlorn Land"
+        country: "Germany"
+        genres: ["Symphonic deathcore", "Blackened deathcore"]
+        spotify: "7lfUw2CffJEMZncAgSUaxC"
   - id: other
     title: "20 other good albums of 2026"
     albums:
@@ -182,78 +181,79 @@ lists:
         genres: ["Metalcore", "Mathcore", "Hardcore punk"]
         spotify: "1ZiHuZUECf9saUhmv8vYxm"
       - rank: 9
-        artist: "Behemoth"
-        album: "I, Scvlptor"
-        country: "Poland"
-        genres: ["Blackened death metal"]
-        spotify: "698LuxIW93WIjcIT3W21Zm"
-      - rank: 10
         artist: "Mastodon"
         album: "Marrow Deep"
         country: "USA"
         genres: ["Progressive metal", "Sludge metal"]
         cover: "mastodon-marrow-deep"
-      - rank: 11
+      - rank: 10
         artist: "Khemmis"
         album: "Khemmis"
         country: "USA"
         genres: ["Epic doom metal", "Traditional heavy metal"]
         spotify: "3URNb5sZLkoQqJeorWjEVK"
-      - rank: 12
-        artist: "Plini"
-        album: "An Unnameable Desire"
-        country: "Australia"
-        genres: ["Progressive metal", "Jazz fusion"]
-        spotify: "2xo56fFD2xGwGQLXDXdYaS"
-      - rank: 13
+      - rank: 11
         artist: "Insomnium"
         album: "Netherworlds"
         country: "Finland"
         genres: ["Melodic death metal"]
         spotify: "4951xpcIwMAPnhBzCY47dn"
-      - rank: 14
+      - rank: 12
         artist: "Pelican"
         album: "Ascending"
         country: "USA"
         genres: ["Instrumental post-metal"]
         note: "EP"
         spotify: "6EqCq4UyLnOvSBCY0x9Ms9"
-      - rank: 15
+      - rank: 13
         artist: "Sigh"
         album: "Goh-ka"
         country: "Japan"
         genres: ["Avant-garde black metal", "Symphonic metal"]
         spotify: "1c8i8e2R9qdxr0JznsHi2q"
-      - rank: 16
+      - rank: 14
         artist: "Periphery"
         album: "A Pale White Dot"
         country: "USA"
         genres: ["Progressive metal", "Djent"]
         spotify: "3fCeSYZN3kgerwF2Tf87WX"
-      - rank: 17
+      - rank: 15
         artist: "Crippled Black Phoenix"
         album: "Sceaduhelm"
         country: "UK"
         genres: ["Progressive rock", "Post-rock"]
         spotify: "0b3EGcRLGcbnXAaB2MPez3"
-      - rank: 18
+      - rank: 16
         artist: "Imperial Triumphant"
         album: "Live at Olympia"
         country: "USA"
         genres: ["Avant-garde black metal", "Dissonant death metal"]
         spotify: "1nj7hS0OW5KVDBYVdmaP7J"
-      - rank: 19
+      - rank: 17
         artist: "Megadeth"
         album: "Megadeth"
         country: "USA"
         genres: ["Thrash metal", "Heavy metal"]
         spotify: "6ouAFvDtaYWB7PdGaRtJGq"
-      - rank: 20
+      - rank: 18
         artist: "Fen"
         album: "Elemental Part One: Mourning Earth"
         country: "UK"
         genres: ["Atmospheric black metal", "Post-black metal"]
         spotify: "79lEcVacCk4wmPtxFmcajJ"
+      - rank: 19
+        artist: "Jason Moran"
+        album: "Plays Duke Ellington"
+        country: "USA"
+        genres: ["Solo piano jazz", "Post-bop"]
+        cover: "jason-moran-ellington"
+        link: "https://jasonmoran.bandcamp.com/album/jason-moran-plays-duke-ellington"
+      - rank: 20
+        artist: "American Football"
+        album: "LP4"
+        country: "USA"
+        genres: ["Midwest emo", "Math rock", "Dream pop"]
+        spotify: "3fhKJU3nUfduKj9YhEAoGf"
   - id: rewind
     title: "Rewind in 2026: 20 albums from before 2026"
     albums:
