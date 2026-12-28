@@ -79,6 +79,7 @@ lists:
         country: "France"
         genres: ["Post-rock", "Modern classical"]
         cover: "bruit-age-of-ephemerality"
+        link: "https://bruitofficial.bandcamp.com/album/the-age-of-ephemerality-2"
       - rank: 13
         artist: "In Mourning"
         album: "The Immortal"
@@ -231,7 +232,7 @@ lists:
         album: "MAYHEM"
         country: "USA"
         genres: ["Dance-pop", "Electropop", "Synth-pop"]
-        cover: "lady-gaga-mayhem"
+        spotify: "2MHUaRi9OCyTN02SoyRRBJ"
       - rank: 18
         artist: "Maud the Moth"
         album: "The Distaff"

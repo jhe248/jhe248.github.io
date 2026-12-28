@@ -1,0 +1,397 @@
+# Album lists for the 2024 page (/albums/2024/).
+# Each album: rank, artist, album, country, genres (a list, most defining first), and
+# optionally year, note, spotify (album ID), link (used when there is no Spotify ID) and
+# cover (file name in images/albums/2024/, without ".webp"). When "cover" is left out,
+# the cover file is named after the Spotify ID.
+lists:
+  - id: top
+    title: "Top 20 of 2024"
+    albums:
+      - rank: 1
+        artist: "Godspeed You! Black Emperor"
+        album: "\"No Title as of 13 February 2024 28,340 Dead\""
+        country: "Canada"
+        genres: ["Orchestral post-rock", "Drone"]
+        cover: "gybe-no-title"
+        link: "https://godspeedyoublackemperor.bandcamp.com/album/no-title-as-of-13-february-2024-28340-dead"
+      - rank: 2
+        artist: "Midnight"
+        album: "Hellish Expectations"
+        country: "USA"
+        genres: ["Blackened speed metal", "Black 'n' roll"]
+        spotify: "32YW1L7tVKLLQxYyRPg6ck"
+      - rank: 3
+        artist: "Alcest"
+        album: "Les Chants de l'Aurore"
+        country: "France"
+        genres: ["Blackgaze", "Shoegaze", "Post-metal"]
+        spotify: "24nGcIMJdnThRbgxpovlpy"
+      - rank: 4
+        artist: "Blood Incantation"
+        album: "Absolute Elsewhere"
+        country: "USA"
+        genres: ["Progressive death metal", "Space rock", "Krautrock"]
+        spotify: "7hriIeLMviZKpNfcXgpsd8"
+      - rank: 5
+        artist: "Opeth"
+        album: "The Last Will and Testament"
+        country: "Sweden"
+        genres: ["Progressive metal", "Progressive death metal"]
+        spotify: "1f2Q8urIhVZiuPSiNLcQG6"
+      - rank: 6
+        artist: "Gaerea"
+        album: "Coma"
+        country: "Portugal"
+        genres: ["Post-black metal", "Melodic black metal"]
+        spotify: "4i9i7I98VBon2pJOWBtbX1"
+      - rank: 7
+        artist: "Ὁπλίτης (Hoplites)"
+        album: "Παραμαινομένη"
+        country: "China"
+        genres: ["Avant-garde black metal", "Dissonant black metal", "Mathcore"]
+        cover: "hoplites-paramainomeni"
+        link: "https://hoplites.bandcamp.com/album/--8"
+      - rank: 8
+        artist: "Five the Hierophant"
+        album: "Apeiron"
+        country: "UK"
+        genres: ["Psychedelic doom metal", "Dark jazz", "Post-metal"]
+        spotify: "4DLUqazvGosmeJyYWM997y"
+      - rank: 9
+        artist: "Necrowretch"
+        album: "Swords of Dajjal"
+        country: "France"
+        genres: ["Blackened death metal"]
+        spotify: "0GECk0nsHykCCee1GaGa8f"
+      - rank: 10
+        artist: "Dark Tranquillity"
+        album: "Endtime Signals"
+        country: "Sweden"
+        genres: ["Melodic death metal"]
+        spotify: "23iJlCpjOvLgha8xkOkJBI"
+      - rank: 11
+        artist: "Árstíðir lífsins"
+        album: "Aldrlok"
+        country: "Iceland"
+        genres: ["Pagan black metal", "Atmospheric black metal"]
+        spotify: "4FLKgLHXV2zOwh4MxFuTsK"
+      - rank: 12
+        artist: "Sungazer"
+        album: "Against the Fall of Night"
+        country: "USA"
+        genres: ["Jazz fusion", "Electronic jazz", "Progressive rock"]
+        spotify: "1dixxA709bADWmK1rxnvug"
+      - rank: 13
+        artist: "Mesarthim"
+        album: "Anthropic Bias / Departure"
+        country: "Australia"
+        genres: ["Cosmic black metal", "Atmospheric black metal", "Trance"]
+        spotify: "6QvI9Ey2AWnPtiVKU0jP2x"
+      - rank: 14
+        artist: "Verwoed"
+        album: "The Mother"
+        country: "Netherlands"
+        genres: ["Psychedelic black metal", "Atmospheric black metal"]
+        spotify: "1fr7ZmDkcVJ1wLNBRPcjNP"
+      - rank: 15
+        artist: "Mary Halvorson"
+        album: "Cloudward"
+        country: "USA"
+        genres: ["Avant-garde jazz", "Chamber jazz"]
+        spotify: "7pyMVbIw7GW24pEge8ufbC"
+      - rank: 16
+        artist: "Sólstafir"
+        album: "Hin helga kvöl"
+        country: "Iceland"
+        genres: ["Post-metal", "Atmospheric rock"]
+        spotify: "1Ugh6SWOXDJQq6yy2ruaSr"
+      - rank: 17
+        artist: "Oranssi Pazuzu"
+        album: "Muuntautuja"
+        country: "Finland"
+        genres: ["Psychedelic black metal", "Industrial", "Avant-garde metal"]
+        spotify: "6cRCD79pIJvu5aeKWVtskd"
+      - rank: 18
+        artist: "Ulcerate"
+        album: "Cutting the Throat of God"
+        country: "New Zealand"
+        genres: ["Dissonant death metal", "Post-metal"]
+        spotify: "2QNcQNDeIvL0EWOSP87iSm"
+      - rank: 19
+        artist: "envy"
+        album: "Eunoia"
+        country: "Japan"
+        genres: ["Screamo", "Post-rock", "Post-hardcore"]
+        spotify: "0ENNpHzXuTcJ2rOHQuEzTx"
+      - rank: 20
+        artist: "夢遊病者 (Sleepwalker)"
+        album: "Delirium Pathomutageno Adductum"
+        country: "International"
+        genres: ["Avant-garde black metal", "Psychedelic rock", "Jazz fusion"]
+        spotify: "541mmxFTQytRVJ6O7wA2dS"
+  - id: other
+    title: "20 other good albums of 2024"
+    albums:
+      - rank: 1
+        artist: "Orville Peck"
+        album: "Stampede"
+        country: "South Africa"
+        genres: ["Alternative country", "Country pop"]
+        spotify: "3vi7hLbbjQBJypfAA2gafE"
+      - rank: 2
+        artist: "MONO"
+        album: "OATH"
+        country: "Japan"
+        genres: ["Instrumental post-rock", "Modern classical"]
+        spotify: "47NAbGXCzw1BjNMNjmYmm5"
+      - rank: 3
+        artist: "HYDE"
+        album: "HYDE [INSIDE]"
+        country: "Japan"
+        genres: ["Alternative metal", "Metalcore", "J-rock"]
+        spotify: "10G25Djhchlk7HbV4rNdL2"
+      - rank: 4
+        artist: "The Smile"
+        album: "Wall of Eyes"
+        country: "UK"
+        genres: ["Art rock", "Post-rock", "Jazz-rock"]
+        spotify: "6PdPOv5ybKZ9ZuGMk5iGZd"
+      - rank: 5
+        artist: "Dua Lipa"
+        album: "Radical Optimism"
+        country: "UK"
+        genres: ["Dance-pop", "Psychedelic pop"]
+        spotify: "1Mo92916G2mmG7ajpmSVrc"
+      - rank: 6
+        artist: "The Pineapple Thief"
+        album: "It Leads to This"
+        country: "UK"
+        genres: ["Progressive rock", "Alternative rock"]
+        spotify: "2Dv8t4eIELlC1oiuaQ5jVn"
+      - rank: 7
+        artist: "Zeal & Ardor"
+        album: "GREIF"
+        country: "Switzerland"
+        genres: ["Avant-garde metal", "Alternative rock", "Gospel blues"]
+        spotify: "1chw1DFmefTueG1VbNVoGN"
+      - rank: 8
+        artist: "Caligula's Horse"
+        album: "Charcoal Grace"
+        country: "Australia"
+        genres: ["Progressive metal", "Progressive rock"]
+        spotify: "2XZiBGEBzo5PqSMjgGV6IS"
+      - rank: 9
+        artist: "The WAEVE"
+        album: "City Lights"
+        country: "UK"
+        genres: ["Art rock", "Post-punk", "Folk rock"]
+        spotify: "2mc8z8p5BSchhpD6wBcpEw"
+      - rank: 10
+        artist: "Pijn"
+        album: "From Low Beams of Hope"
+        country: "UK"
+        genres: ["Post-metal", "Post-rock"]
+        spotify: "6WRAeqG51NJwHm9qyNIiMV"
+      - rank: 11
+        artist: "Ætheria Conscientia"
+        album: "The Blossoming"
+        country: "France"
+        genres: ["Progressive black metal", "Psychedelic black metal"]
+        spotify: "6tDTdPUAESjY7W7XXHQluY"
+      - rank: 12
+        artist: "Botanist"
+        album: "Paleobotany"
+        country: "USA"
+        genres: ["Avant-garde black metal", "Progressive metal"]
+        spotify: "1E7lgiCgkepRxaN0GLqBmV"
+      - rank: 13
+        artist: "Oh Hiroshima"
+        album: "All Things Shining"
+        country: "Sweden"
+        genres: ["Post-rock", "Shoegaze"]
+        spotify: "6Fe24gOuqBwxbLhFaQ0tB9"
+      - rank: 14
+        artist: "Múr"
+        album: "Múr"
+        country: "Iceland"
+        genres: ["Progressive metal", "Post-metal", "Sludge metal"]
+        spotify: "7sDMrZjpctJuxpRNBN1KdU"
+      - rank: 15
+        artist: "Leprous"
+        album: "Melodies of Atonement"
+        country: "Norway"
+        genres: ["Progressive metal", "Art rock"]
+        spotify: "7che370riS3bsNt3wKq0sI"
+      - rank: 16
+        artist: "Aara"
+        album: "Eiger"
+        country: "Switzerland"
+        genres: ["Atmospheric black metal", "Melodic black metal"]
+        spotify: "7JR5ImZkmGHe5wHPLPFDDy"
+      - rank: 17
+        artist: "Raat"
+        album: "Enchantment"
+        country: "India"
+        genres: ["Blackgaze", "Atmospheric black metal"]
+        spotify: "6At3RHfLixN3aNbM05YAVl"
+      - rank: 18
+        artist: "SUMAC"
+        album: "The Healer"
+        country: "USA / Canada"
+        genres: ["Post-metal", "Atmospheric sludge metal", "Free improvisation"]
+        spotify: "6TXXYxBQI5aUkkaMzxRZuh"
+      - rank: 19
+        artist: "Saidan"
+        album: "Visual Kill: The Blossoming of Psychotic Depravity"
+        country: "USA"
+        genres: ["Melodic black metal", "Blackened punk"]
+        spotify: "3GRCZH5yCGXRftwsYOhR5y"
+      - rank: 20
+        artist: "Spectral Wound"
+        album: "Songs of Blood and Mire"
+        country: "Canada"
+        genres: ["Melodic black metal", "Raw black metal"]
+        spotify: "2AljWxmNh0mQPFAKAwKlIt"
+  - id: rewind
+    title: "Rewind in 2024: albums from before 2024"
+    albums:
+      - rank: 1
+        artist: "ALL HANDS_MAKE LIGHT"
+        album: "\"Darling the Dawn\""
+        country: "Canada"
+        genres: ["Ambient", "Drone", "Post-rock"]
+        year: 2023
+        spotify: "58FTPl4ad9kpOGT4rZJivj"
+      - rank: 2
+        artist: "Dirty Three"
+        album: "Cinder"
+        country: "Australia"
+        genres: ["Instrumental post-rock", "Chamber rock"]
+        year: 2005
+        spotify: "36e0OmjhsHRf8I5Reos46H"
+      - rank: 3
+        artist: "Boris"
+        album: "Amplifier Worship"
+        country: "Japan"
+        genres: ["Drone metal", "Sludge metal", "Stoner doom"]
+        year: 1998
+        spotify: "7KdRRjpCD3knHBW14lkM8R"
+      - rank: 4
+        artist: "Loathe"
+        album: "I Let It In and It Took Everything"
+        country: "UK"
+        genres: ["Metalcore", "Shoegaze", "Alternative metal"]
+        year: 2020
+        spotify: "6nUUV3haj8ug8okTmOyIU2"
+      - rank: 5
+        artist: "The Left Banke"
+        album: "The Left Banke Too"
+        country: "USA"
+        genres: ["Baroque pop", "Sunshine pop"]
+        year: 1968
+        cover: "left-banke-too"
+      - rank: 6
+        artist: "The Left Banke"
+        album: "Walk Away Renée/Pretty Ballerina"
+        country: "USA"
+        genres: ["Baroque pop"]
+        year: 1967
+        cover: "left-banke-walk-away"
+      - rank: 7
+        artist: "Deerhunter"
+        album: "Fading Frontier"
+        country: "USA"
+        genres: ["Indie rock", "Dream pop", "Neo-psychedelia"]
+        year: 2015
+        spotify: "7tok2dhbMVrWGgnAaC08QE"
+      - rank: 8
+        artist: "Grizzly Bear"
+        album: "Painted Ruins"
+        country: "USA"
+        genres: ["Indie rock", "Art rock", "Chamber pop"]
+        year: 2017
+        spotify: "3QOXA8bqsml8CslUdgHXrW"
+      - rank: 9
+        artist: "Mansun"
+        album: "Attack of the Grey Lantern"
+        country: "UK"
+        genres: ["Britpop", "Art rock", "Progressive pop"]
+        year: 1997
+        spotify: "7v04VQBNE3VmBxf7vbnpnL"
+      - rank: 10
+        artist: "Puscifer"
+        album: "Money Shot"
+        country: "USA"
+        genres: ["Art rock", "Electronic rock", "Post-industrial"]
+        year: 2015
+        spotify: "5Eq7sXh2Ifa9mp2ry25lxn"
+      - rank: 11
+        artist: "Johnny Thunders"
+        album: "Hurt Me"
+        country: "USA"
+        genres: ["Acoustic punk", "Singer-songwriter"]
+        year: 1983
+        spotify: "79lao1O7d3LWQlNZKr6JyW"
+      - rank: 12
+        artist: "Kreator"
+        album: "Pleasure to Kill"
+        country: "Germany"
+        genres: ["Teutonic thrash metal"]
+        year: 1986
+        spotify: "1YTYZUIr11BAcbNzD7g3hd"
+      - rank: 13
+        artist: "Tribulation"
+        album: "The Children of the Night"
+        country: "Sweden"
+        genres: ["Gothic metal", "Blackened heavy metal"]
+        year: 2015
+        spotify: "4whOD3w1OmMhEcv54ai3Ju"
+      - rank: 14
+        artist: "Mgła"
+        album: "Exercises in Futility"
+        country: "Poland"
+        genres: ["Melodic black metal"]
+        year: 2015
+        spotify: "453zAaME9iOeCQ5B7SfkDM"
+      - rank: 15
+        artist: "Leviathan"
+        album: "The Tenth Sub Level of Suicide"
+        country: "USA"
+        genres: ["Depressive black metal", "Dark ambient"]
+        year: 2003
+        spotify: "1a08Kc3CmrsUbCxEibttUx"
+      - rank: 16
+        artist: "Rotting Christ"
+        album: "Thy Mighty Contract"
+        country: "Greece"
+        genres: ["Hellenic black metal", "Melodic black metal"]
+        year: 1993
+        spotify: "4bata8AhdwmbOxMmZw61a2"
+      - rank: 17
+        artist: "Kanonenfieber"
+        album: "Menschenmühle"
+        country: "Germany"
+        genres: ["Blackened death metal", "Melodic black metal"]
+        year: 2021
+        spotify: "7wpJO4Bf6H6V6FuMgTdrhj"
+      - rank: 18
+        artist: "Captain Beefheart & His Magic Band"
+        album: "Safe as Milk"
+        country: "USA"
+        genres: ["Blues rock", "Psychedelic rock", "Garage rock"]
+        year: 1967
+        spotify: "0DFhGsFKG7G58cke33GlAh"
+      - rank: 19
+        artist: "Mastodon"
+        album: "Crack the Skye"
+        country: "USA"
+        genres: ["Progressive metal", "Sludge metal"]
+        year: 2009
+        spotify: "2W2nqEKXWBorbq5yvm3jZg"
+      - rank: 20
+        artist: "Katatonia"
+        album: "Viva Emptiness"
+        country: "Sweden"
+        genres: ["Alternative metal", "Gothic metal"]
+        year: 2003
+        spotify: "1bpHfzPfbM3vdcVRLIJXvf"

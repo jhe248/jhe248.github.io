@@ -2,7 +2,8 @@
 # Each album: rank, artist, album, country, genres (a list, most defining first), and
 # optionally year, note, spotify (album ID) and covers (file names in
 # images/albums/2018/, without ".webp"). When "covers" is left out, the cover file is
-# named after the Spotify ID.
+# named after the Spotify ID. cover_spotify gives each of the covers its own Spotify
+# album ID.
 lists:
   - id: top
     title: "Top 20 of 2018"
@@ -44,6 +45,7 @@ lists:
         genres: ["Progressive metal", "Progressive metalcore"]
         note: "Two albums counted as one"
         covers: ["btbam-automata-1", "btbam-automata-2"]
+        cover_spotify: ["4VHoSlDh9sa2VLTGeMOkwF", "0IwxzTQlZdpwENSg05bcVN"]
       - rank: 7
         artist: "The Ocean"
         album: "Phanerozoic I: Palaeozoic"
