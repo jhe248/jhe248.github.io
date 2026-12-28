@@ -1,0 +1,396 @@
+# Album lists for the 2025 page (/albums/2025/).
+# Each album: rank, artist, album, country, genres (a list, most defining first), and
+# optionally year, note, spotify (album ID), link (used when there is no Spotify ID) and
+# cover (file name in images/albums/2025/, without ".webp"). When "cover" is left out,
+# the cover file is named after the Spotify ID.
+lists:
+  - id: top
+    title: "Top 20 of 2025"
+    albums:
+      - rank: 1
+        artist: "Avatar"
+        album: "Don't Go in the Forest"
+        country: "Sweden"
+        genres: ["Alternative metal", "Groove metal", "Heavy metal"]
+        spotify: "2YMsJDgdWSmK85B2FnvjXh"
+      - rank: 2
+        artist: "Obscura"
+        album: "A Sonication"
+        country: "Germany"
+        genres: ["Technical death metal", "Progressive death metal"]
+        spotify: "3OitUKoRFCHxhcDlNpo6om"
+      - rank: 3
+        artist: "Sleep Token"
+        album: "Even in Arcadia"
+        country: "UK"
+        genres: ["Alternative metal", "Progressive metal", "Alt-pop"]
+        spotify: "1lS7FeRcSUuIGqyg99UGpj"
+      - rank: 4
+        artist: "Imperial Triumphant"
+        album: "Goldstar"
+        country: "USA"
+        genres: ["Avant-garde black metal", "Dissonant death metal"]
+        spotify: "2jbYQIDVjx3cWz9yoDmkkU"
+      - rank: 5
+        artist: "Mogwai"
+        album: "The Bad Fire"
+        country: "UK"
+        genres: ["Post-rock", "Shoegaze"]
+        spotify: "3wub9ovkqCGHDDHkdhdh1I"
+      - rank: 6
+        artist: "Deafheaven"
+        album: "Lonely People with Power"
+        country: "USA"
+        genres: ["Blackgaze", "Post-black metal"]
+        spotify: "5Eh3xMVdGFAUiYwuoPOzXc"
+      - rank: 7
+        artist: "Anna von Hausswolff"
+        album: "Iconoclasts"
+        country: "Sweden"
+        genres: ["Art rock", "Neoclassical darkwave"]
+        spotify: "20BKSOzIQSHI4kLQIzPslN"
+      - rank: 8
+        artist: "明日の叙景 (Asunojokei)"
+        album: "Think of You"
+        country: "Japan"
+        genres: ["Post-black metal", "Blackgaze", "J-rock"]
+        spotify: "1NbsQkDCOlQYvsqDL1ihCf"
+      - rank: 9
+        artist: "Dream Theater"
+        album: "Parasomnia"
+        country: "USA"
+        genres: ["Progressive metal"]
+        spotify: "0ER7sdwIe6mfM63TbWcHmd"
+      - rank: 10
+        artist: "Ghost Bath"
+        album: "Rose Thorn Necklace"
+        country: "USA"
+        genres: ["Depressive black metal", "Blackgaze"]
+        spotify: "4ReCpLHKiUSYoBYFBx2muU"
+      - rank: 11
+        artist: "Igorrr"
+        album: "Amen"
+        country: "France"
+        genres: ["Avant-garde metal", "Breakcore", "Baroque"]
+        spotify: "3Z3jBKhGEBX8axYEDfqhTX"
+      - rank: 12
+        artist: "BRUIT ≤"
+        album: "The Age of Ephemerality"
+        country: "France"
+        genres: ["Post-rock", "Modern classical"]
+        cover: "bruit-age-of-ephemerality"
+      - rank: 13
+        artist: "In Mourning"
+        album: "The Immortal"
+        country: "Sweden"
+        genres: ["Progressive death metal", "Melodic death metal"]
+        spotify: "5b33s7hfvIGobl5DdFXR1x"
+      - rank: 14
+        artist: "Testament"
+        album: "Para Bellum"
+        country: "USA"
+        genres: ["Bay Area thrash metal"]
+        spotify: "0ea7kKW9urApKz2E5MIgPW"
+      - rank: 15
+        artist: "Bell Witch & Aerial Ruin"
+        album: "Stygian Bough Volume II"
+        country: "USA"
+        genres: ["Funeral doom metal", "Dark folk"]
+        spotify: "5CuxQwnOGZ8U3bW3w4uKZ7"
+      - rank: 16
+        artist: "Pelican"
+        album: "Flickering Resonance"
+        country: "USA"
+        genres: ["Instrumental post-metal"]
+        spotify: "6KMDgRONdi8wElXixvTFOV"
+      - rank: 17
+        artist: "Gaahls WYRD"
+        album: "Braiding the Stories"
+        country: "Norway"
+        genres: ["Progressive black metal", "Atmospheric black metal"]
+        spotify: "6qgnJw7X06FMjAnBg7amsD"
+      - rank: 18
+        artist: "Between the Buried and Me"
+        album: "The Blue Nowhere"
+        country: "USA"
+        genres: ["Progressive metal", "Progressive metalcore"]
+        spotify: "7qy9gnX5SXAeW9fO6pzwTh"
+      - rank: 19
+        artist: "Rivers of Nihil"
+        album: "Rivers of Nihil"
+        country: "USA"
+        genres: ["Progressive death metal", "Technical death metal"]
+        spotify: "5qwj8HdGnmlctKKAzbbi9m"
+      - rank: 20
+        artist: "Raat"
+        album: "White Fire"
+        country: "India"
+        genres: ["Blackgaze", "Atmospheric black metal"]
+        spotify: "2pw8NzLepVZ8bOguqo2BqR"
+  - id: other
+    title: "20 other good albums of 2025"
+    albums:
+      - rank: 1
+        artist: "Arch Enemy"
+        album: "Blood Dynasty"
+        country: "Sweden"
+        genres: ["Melodic death metal"]
+        spotify: "0nHZFMlRozyRanBXUCBpp8"
+      - rank: 2
+        artist: "Hail the Sun"
+        album: "cut. turn. fade. back."
+        country: "USA"
+        genres: ["Post-hardcore", "Math rock"]
+        spotify: "5eXqtju6v2BZNIpiXLRabf"
+      - rank: 3
+        artist: "Djo"
+        album: "The Crux"
+        country: "USA"
+        genres: ["Psychedelic pop", "Indie rock"]
+        spotify: "1xQGeKOIMZrPBUlDJuqZGQ"
+      - rank: 4
+        artist: "Yellow Eyes"
+        album: "Confusion Gate"
+        country: "USA"
+        genres: ["Atmospheric black metal", "Dark folk"]
+        spotify: "4bdSheKbIbek2iAxdDLYUY"
+      - rank: 5
+        artist: "Dance Gavin Dance"
+        album: "Pantheon"
+        country: "USA"
+        genres: ["Post-hardcore", "Math rock"]
+        spotify: "4pOEtwmUG4PBP47SbdGzC5"
+      - rank: 6
+        artist: "Amorphis"
+        album: "Borderland"
+        country: "Finland"
+        genres: ["Melodic death metal", "Progressive metal"]
+        spotify: "3sJNIoRnixgbSkSSDbE830"
+      - rank: 7
+        artist: "Katatonia"
+        album: "Nightmares as Extensions of the Waking State"
+        country: "Sweden"
+        genres: ["Progressive metal", "Alternative metal"]
+        spotify: "1HOjUmdJsbyvFZtAB8G7kP"
+      - rank: 8
+        artist: "Abigail Williams"
+        album: "A Void Within Existence"
+        country: "USA"
+        genres: ["Atmospheric black metal", "Post-black metal"]
+        spotify: "7oIuED1EVw5vL4dHG7SaU6"
+      - rank: 9
+        artist: "We Lost the Sea"
+        album: "A Single Flower"
+        country: "Australia"
+        genres: ["Instrumental post-rock", "Post-metal"]
+        spotify: "7rey4d8RBJj7nCKO4vzQbM"
+      - rank: 10
+        artist: "1914"
+        album: "Viribus Unitis"
+        country: "Ukraine"
+        genres: ["Blackened death metal", "Death-doom metal"]
+        spotify: "7qzCmpi5YBUt8Wcug8Kiz7"
+      - rank: 11
+        artist: "Unreqvited"
+        album: "A Pathway to the Moon"
+        country: "Canada"
+        genres: ["Blackgaze", "Post-rock"]
+        spotify: "5SJ8nVyHXWiNBtAsl6rqXW"
+      - rank: 12
+        artist: "Cult of Fire"
+        album: "The One, Who Is Made of Smoke"
+        country: "Czechia"
+        genres: ["Atmospheric black metal"]
+        spotify: "2AzNfQjO8Cj6T7eW5mhHS1"
+      - rank: 13
+        artist: "Martröð"
+        album: "Draumsýnir eldsins"
+        country: "Iceland"
+        genres: ["Dissonant black metal", "Psychedelic black metal"]
+        spotify: "0xqIq6SHvbDttJr73Oor7e"
+      - rank: 14
+        artist: "Cryptopsy"
+        album: "An Insatiable Violence"
+        country: "Canada"
+        genres: ["Technical death metal", "Brutal death metal"]
+        spotify: "6ARvfauXC8fWRUnL1Ma8BJ"
+      - rank: 15
+        artist: "Revocation"
+        album: "New Gods, New Masters"
+        country: "USA"
+        genres: ["Technical death metal", "Thrash metal"]
+        spotify: "2CJX0epUxqw9pAX223BKIm"
+      - rank: 16
+        artist: "Steven Wilson"
+        album: "The Overview"
+        country: "UK"
+        genres: ["Progressive rock", "Space rock", "Art rock"]
+        spotify: "3xOcExpIWzroZldcdc212q"
+      - rank: 17
+        artist: "Lady Gaga"
+        album: "MAYHEM"
+        country: "USA"
+        genres: ["Dance-pop", "Electropop", "Synth-pop"]
+        cover: "lady-gaga-mayhem"
+      - rank: 18
+        artist: "Maud the Moth"
+        album: "The Distaff"
+        country: "Spain"
+        genres: ["Art pop", "Neoclassical darkwave", "Chamber folk"]
+        spotify: "3E2QYLE1CNIETpEmDQfP0P"
+      - rank: 19
+        artist: "Messa"
+        album: "The Spin"
+        country: "Italy"
+        genres: ["Doom metal", "Gothic rock", "Post-punk"]
+        spotify: "0jurOscZOHpLilkFiiGZIX"
+      - rank: 20
+        artist: "Blackbraid"
+        album: "Blackbraid III"
+        country: "USA"
+        genres: ["Melodic black metal", "Atmospheric black metal"]
+        spotify: "347MFgVMqlszWyQZmrciT2"
+  - id: rewind
+    title: "Rewind in 2025: albums from before 2025"
+    albums:
+      - rank: 1
+        artist: "Alice Cooper"
+        album: "Trash"
+        country: "USA"
+        genres: ["Glam metal", "Hard rock"]
+        year: 1989
+        spotify: "033cvSPAuSU5ArRfIgQSDU"
+      - rank: 2
+        artist: "Hail the Sun"
+        album: "Wake"
+        country: "USA"
+        genres: ["Post-hardcore", "Math rock"]
+        year: 2014
+        spotify: "2JFWoVEDxlTxI3jcdU6cG3"
+      - rank: 3
+        artist: "A Perfect Circle"
+        album: "Stone and Echo: Live at Red Rocks"
+        country: "USA"
+        genres: ["Alternative rock", "Art rock"]
+        year: 2013
+        spotify: "05ghFLMEOZqBJdS76hws7F"
+      - rank: 4
+        artist: "The Lemon Twigs"
+        album: "A Dream Is All We Know"
+        country: "USA"
+        genres: ["Power pop", "Baroque pop", "Sunshine pop"]
+        year: 2024
+        spotify: "3S9eTFtpY1fzODkFj7h2rR"
+      - rank: 5
+        artist: "Megadeth"
+        album: "That One Night: Live in Buenos Aires"
+        country: "USA"
+        genres: ["Thrash metal", "Heavy metal"]
+        year: 2007
+        spotify: "3ALthL9fEWggZRgRklZeEf"
+      - rank: 6
+        artist: "松原みき (Miki Matsubara)"
+        album: "Pocket Park"
+        country: "Japan"
+        genres: ["City pop"]
+        year: 1980
+        spotify: "48I17j8JwxGEe2FQAiQ75P"
+      - rank: 7
+        artist: "Isis"
+        album: "Oceanic"
+        country: "USA"
+        genres: ["Post-metal", "Atmospheric sludge metal"]
+        year: 2002
+        spotify: "7nPuRXsCOksb1n6l2y8gHt"
+      - rank: 8
+        artist: "Portal"
+        album: "Ion"
+        country: "Australia"
+        genres: ["Dissonant death metal", "Avant-garde death metal"]
+        year: 2018
+        spotify: "3Ah46ts0j8wOr4lG73e346"
+      - rank: 9
+        artist: "Primitive Man"
+        album: "Scorn"
+        country: "USA"
+        genres: ["Blackened sludge metal", "Doom metal"]
+        year: 2013
+        spotify: "1jWnALh48XShJomBdM6pYD"
+      - rank: 10
+        artist: "Funeral Mist"
+        album: "Maranatha"
+        country: "Sweden"
+        genres: ["Orthodox black metal", "Avant-garde black metal"]
+        year: 2009
+        spotify: "76grWGMJDGOG6WXMAD523s"
+      - rank: 11
+        artist: "Atheist"
+        album: "Unquestionable Presence"
+        country: "USA"
+        genres: ["Technical death metal", "Jazz fusion"]
+        year: 1991
+        spotify: "2JMEuDyva5OlVX1LU894vt"
+      - rank: 12
+        artist: "Ne Obliviscaris"
+        album: "Citadel"
+        country: "Australia"
+        genres: ["Progressive death metal", "Melodic black metal"]
+        year: 2014
+        spotify: "4BX2URR8ee6P2aQFvee2yF"
+      - rank: 13
+        artist: "Control Denied"
+        album: "The Fragile Art of Existence"
+        country: "USA"
+        genres: ["Progressive metal", "Power metal"]
+        year: 1999
+        spotify: "7BGghWf6CbTHuhTu36nH5i"
+      - rank: 14
+        artist: "Katatonia"
+        album: "The Great Cold Distance"
+        country: "Sweden"
+        genres: ["Alternative metal", "Gothic metal"]
+        year: 2006
+        spotify: "3FKvu05whTUtsoMwnXEQ10"
+      - rank: 15
+        artist: "Casiopea"
+        album: "Mint Jams"
+        country: "Japan"
+        genres: ["Jazz fusion", "Jazz-funk"]
+        year: 1982
+        spotify: "5omZBDcrKx6gipquZKdkwa"
+      - rank: 16
+        artist: "Boris"
+        album: "Pink"
+        country: "Japan"
+        genres: ["Stoner rock", "Noise rock", "Shoegaze"]
+        year: 2005
+        spotify: "0L7mC9kTa31p3cEaFwHIgD"
+      - rank: 17
+        artist: "Glass Beams"
+        album: "Mahal"
+        country: "Australia"
+        genres: ["Psychedelic funk", "Raga rock"]
+        year: 2024
+        note: "EP"
+        spotify: "32yQDx3IeVTHLPxT07PFDy"
+      - rank: 18
+        artist: "Yellow Eyes"
+        album: "Master's Murmur"
+        country: "USA"
+        genres: ["Experimental black metal", "Dark folk", "Industrial"]
+        year: 2023
+        spotify: "7uR0q7HSOuK473nOEfY4FP"
+      - rank: 19
+        artist: "The Flower Kings"
+        album: "Desolation Rose"
+        country: "Sweden"
+        genres: ["Symphonic progressive rock"]
+        year: 2013
+        spotify: "02kZ2Kw6DxlfaebRBVAKLR"
+      - rank: 20
+        artist: "Akhlys"
+        album: "The Dreaming I"
+        country: "USA"
+        genres: ["Atmospheric black metal", "Dark ambient"]
+        year: 2015
+        spotify: "1w79KGZRlN89OFwtQcu9b3"
