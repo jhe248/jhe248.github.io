@@ -19,7 +19,8 @@ lists:
         album: "Hellish Expectations"
         country: "USA"
         genres: ["Blackened speed metal", "Black 'n' roll"]
-        spotify: "32YW1L7tVKLLQxYyRPg6ck"
+        cover: "32YW1L7tVKLLQxYyRPg6ck"
+        link: "https://midnight-ohio.bandcamp.com/album/hellish-expectations"
       - rank: 3
         artist: "Alcest"
         album: "Les Chants de l'Aurore"
@@ -31,7 +32,8 @@ lists:
         album: "Absolute Elsewhere"
         country: "USA"
         genres: ["Progressive death metal", "Space rock", "Krautrock"]
-        spotify: "7hriIeLMviZKpNfcXgpsd8"
+        cover: "7hriIeLMviZKpNfcXgpsd8"
+        link: "https://bloodincantation.bandcamp.com/album/absolute-elsewhere"
       - rank: 5
         artist: "Opeth"
         album: "The Last Will and Testament"
@@ -43,7 +45,8 @@ lists:
         album: "Coma"
         country: "Portugal"
         genres: ["Post-black metal", "Melodic black metal"]
-        spotify: "4i9i7I98VBon2pJOWBtbX1"
+        cover: "4i9i7I98VBon2pJOWBtbX1"
+        link: "https://gaerea.bandcamp.com/album/coma"
       - rank: 7
         artist: "Ὁπλίτης (Hoplites)"
         album: "Παραμαινομένη"
@@ -56,25 +59,29 @@ lists:
         album: "Apeiron"
         country: "UK"
         genres: ["Psychedelic doom metal", "Dark jazz", "Post-metal"]
-        spotify: "4DLUqazvGosmeJyYWM997y"
+        cover: "4DLUqazvGosmeJyYWM997y"
+        link: "https://agoniarecords.bandcamp.com/album/apeiron"
       - rank: 9
         artist: "Necrowretch"
         album: "Swords of Dajjal"
         country: "France"
         genres: ["Blackened death metal"]
-        spotify: "0GECk0nsHykCCee1GaGa8f"
+        cover: "0GECk0nsHykCCee1GaGa8f"
+        link: "https://necrowretch.bandcamp.com/album/swords-of-dajjal"
       - rank: 10
         artist: "Dark Tranquillity"
         album: "Endtime Signals"
         country: "Sweden"
         genres: ["Melodic death metal"]
-        spotify: "23iJlCpjOvLgha8xkOkJBI"
+        cover: "23iJlCpjOvLgha8xkOkJBI"
+        link: "https://darktranquillity.bandcamp.com/album/endtime-signals"
       - rank: 11
         artist: "Árstíðir lífsins"
         album: "Aldrlok"
         country: "Iceland"
         genres: ["Pagan black metal", "Atmospheric black metal"]
-        spotify: "4FLKgLHXV2zOwh4MxFuTsK"
+        cover: "4FLKgLHXV2zOwh4MxFuTsK"
+        link: "https://arstidirlifsins.bandcamp.com/album/aldrlok"
       - rank: 12
         artist: "Sungazer"
         album: "Against the Fall of Night"
@@ -86,7 +93,8 @@ lists:
         album: "Anthropic Bias / Departure"
         country: "Australia"
         genres: ["Cosmic black metal", "Atmospheric black metal", "Trance"]
-        spotify: "6QvI9Ey2AWnPtiVKU0jP2x"
+        cover: "6QvI9Ey2AWnPtiVKU0jP2x"
+        link: "https://avantgardemusic.bandcamp.com/album/anthropic-bias-departure"
       - rank: 14
         artist: "Verwoed"
         album: "The Mother"
@@ -98,7 +106,8 @@ lists:
         album: "Cloudward"
         country: "USA"
         genres: ["Avant-garde jazz", "Chamber jazz"]
-        spotify: "7pyMVbIw7GW24pEge8ufbC"
+        cover: "7pyMVbIw7GW24pEge8ufbC"
+        link: "https://maryhalvorson.bandcamp.com/album/cloudward"
       - rank: 16
         artist: "Sólstafir"
         album: "Hin helga kvöl"
@@ -110,25 +119,29 @@ lists:
         album: "Muuntautuja"
         country: "Finland"
         genres: ["Psychedelic black metal", "Industrial", "Avant-garde metal"]
-        spotify: "6cRCD79pIJvu5aeKWVtskd"
+        cover: "6cRCD79pIJvu5aeKWVtskd"
+        link: "https://oranssipazuzu.bandcamp.com/album/muuntautuja"
       - rank: 18
         artist: "Ulcerate"
         album: "Cutting the Throat of God"
         country: "New Zealand"
         genres: ["Dissonant death metal", "Post-metal"]
-        spotify: "2QNcQNDeIvL0EWOSP87iSm"
+        cover: "2QNcQNDeIvL0EWOSP87iSm"
+        link: "https://ulcerate.bandcamp.com/album/cutting-the-throat-of-god"
       - rank: 19
         artist: "envy"
         album: "Eunoia"
         country: "Japan"
         genres: ["Screamo", "Post-rock", "Post-hardcore"]
-        spotify: "0ENNpHzXuTcJ2rOHQuEzTx"
+        cover: "0ENNpHzXuTcJ2rOHQuEzTx"
+        link: "https://envy.bandcamp.com/album/eunoia"
       - rank: 20
         artist: "夢遊病者 (Sleepwalker)"
         album: "Delirium Pathomutageno Adductum"
         country: "International"
         genres: ["Avant-garde black metal", "Psychedelic rock", "Jazz fusion"]
-        spotify: "541mmxFTQytRVJ6O7wA2dS"
+        cover: "541mmxFTQytRVJ6O7wA2dS"
+        link: "https://vnkv.bandcamp.com/album/delirium-pathomutageno-adductum"
   - id: other
     title: "20 other good albums of 2024"
     albums:
@@ -143,7 +156,8 @@ lists:
         album: "OATH"
         country: "Japan"
         genres: ["Instrumental post-rock", "Modern classical"]
-        spotify: "47NAbGXCzw1BjNMNjmYmm5"
+        cover: "47NAbGXCzw1BjNMNjmYmm5"
+        link: "https://monoofjapan.bandcamp.com/album/oath"
       - rank: 3
         artist: "HYDE"
         album: "HYDE [INSIDE]"
@@ -173,7 +187,8 @@ lists:
         album: "GREIF"
         country: "Switzerland"
         genres: ["Avant-garde metal", "Alternative rock", "Gospel blues"]
-        spotify: "1chw1DFmefTueG1VbNVoGN"
+        cover: "1chw1DFmefTueG1VbNVoGN"
+        link: "https://zealandardor.bandcamp.com/album/greif"
       - rank: 8
         artist: "Caligula's Horse"
         album: "Charcoal Grace"
@@ -191,25 +206,29 @@ lists:
         album: "From Low Beams of Hope"
         country: "UK"
         genres: ["Post-metal", "Post-rock"]
-        spotify: "6WRAeqG51NJwHm9qyNIiMV"
+        cover: "6WRAeqG51NJwHm9qyNIiMV"
+        link: "https://pijn.bandcamp.com/album/from-low-beams-of-hope"
       - rank: 11
         artist: "Ætheria Conscientia"
         album: "The Blossoming"
         country: "France"
         genres: ["Progressive black metal", "Psychedelic black metal"]
-        spotify: "6tDTdPUAESjY7W7XXHQluY"
+        cover: "6tDTdPUAESjY7W7XXHQluY"
+        link: "https://aetheriaconscientia.bandcamp.com/album/the-blossoming"
       - rank: 12
         artist: "Botanist"
         album: "Paleobotany"
         country: "USA"
         genres: ["Avant-garde black metal", "Progressive metal"]
-        spotify: "1E7lgiCgkepRxaN0GLqBmV"
+        cover: "1E7lgiCgkepRxaN0GLqBmV"
+        link: "https://verdant-realm-botanist.bandcamp.com/album/paleobotany"
       - rank: 13
         artist: "Oh Hiroshima"
         album: "All Things Shining"
         country: "Sweden"
         genres: ["Post-rock", "Shoegaze"]
-        spotify: "6Fe24gOuqBwxbLhFaQ0tB9"
+        cover: "6Fe24gOuqBwxbLhFaQ0tB9"
+        link: "https://ohhiroshima.bandcamp.com/album/all-things-shining"
       - rank: 14
         artist: "Múr"
         album: "Múr"
@@ -221,37 +240,43 @@ lists:
         album: "Melodies of Atonement"
         country: "Norway"
         genres: ["Progressive metal", "Art rock"]
-        spotify: "7che370riS3bsNt3wKq0sI"
+        cover: "7che370riS3bsNt3wKq0sI"
+        link: "https://insideoutmusic.bandcamp.com/album/melodies-of-atonement"
       - rank: 16
         artist: "Aara"
         album: "Eiger"
         country: "Switzerland"
         genres: ["Atmospheric black metal", "Melodic black metal"]
-        spotify: "7JR5ImZkmGHe5wHPLPFDDy"
+        cover: "7JR5ImZkmGHe5wHPLPFDDy"
+        link: "https://aara.bandcamp.com/album/eiger"
       - rank: 17
         artist: "Raat"
         album: "Enchantment"
         country: "India"
         genres: ["Blackgaze", "Atmospheric black metal"]
-        spotify: "6At3RHfLixN3aNbM05YAVl"
+        cover: "6At3RHfLixN3aNbM05YAVl"
+        link: "https://raat.bandcamp.com/album/enchantment"
       - rank: 18
         artist: "SUMAC"
         album: "The Healer"
         country: "USA / Canada"
         genres: ["Post-metal", "Atmospheric sludge metal", "Free improvisation"]
-        spotify: "6TXXYxBQI5aUkkaMzxRZuh"
+        cover: "6TXXYxBQI5aUkkaMzxRZuh"
+        link: "https://sumac.bandcamp.com/album/the-healer"
       - rank: 19
         artist: "Saidan"
         album: "Visual Kill: The Blossoming of Psychotic Depravity"
         country: "USA"
         genres: ["Melodic black metal", "Blackened punk"]
-        spotify: "3GRCZH5yCGXRftwsYOhR5y"
+        cover: "3GRCZH5yCGXRftwsYOhR5y"
+        link: "https://saidan.bandcamp.com/album/visual-kill-the-blossoming-of-psychotic-depravity"
       - rank: 20
         artist: "Spectral Wound"
         album: "Songs of Blood and Mire"
         country: "Canada"
         genres: ["Melodic black metal", "Raw black metal"]
-        spotify: "2AljWxmNh0mQPFAKAwKlIt"
+        cover: "2AljWxmNh0mQPFAKAwKlIt"
+        link: "https://spectralwound.bandcamp.com/album/songs-of-blood-and-mire"
   - id: rewind
     title: "Rewind in 2024: albums from before 2024"
     albums:
@@ -275,7 +300,8 @@ lists:
         country: "Japan"
         genres: ["Drone metal", "Sludge metal", "Stoner doom"]
         year: 1998
-        spotify: "7KdRRjpCD3knHBW14lkM8R"
+        cover: "7KdRRjpCD3knHBW14lkM8R"
+        link: "https://boris.bandcamp.com/album/amplifier-worship"
       - rank: 4
         artist: "Loathe"
         album: "I Let It In and It Took Everything"
@@ -352,7 +378,8 @@ lists:
         country: "Poland"
         genres: ["Melodic black metal"]
         year: 2015
-        spotify: "453zAaME9iOeCQ5B7SfkDM"
+        cover: "453zAaME9iOeCQ5B7SfkDM"
+        link: "https://no-solace.bandcamp.com/album/exercises-in-futility-lp-2015"
       - rank: 15
         artist: "Leviathan"
         album: "The Tenth Sub Level of Suicide"
@@ -373,7 +400,8 @@ lists:
         country: "Germany"
         genres: ["Blackened death metal", "Melodic black metal"]
         year: 2021
-        spotify: "7wpJO4Bf6H6V6FuMgTdrhj"
+        cover: "7wpJO4Bf6H6V6FuMgTdrhj"
+        link: "https://noisebringer-records.bandcamp.com/album/menschenm-hle"
       - rank: 18
         artist: "Captain Beefheart & His Magic Band"
         album: "Safe as Milk"
@@ -394,4 +422,5 @@ lists:
         country: "Sweden"
         genres: ["Alternative metal", "Gothic metal"]
         year: 2003
-        spotify: "1bpHfzPfbM3vdcVRLIJXvf"
+        cover: "1bpHfzPfbM3vdcVRLIJXvf"
+        link: "https://peaceville.bandcamp.com/album/viva-emptiness-2013-remaster"

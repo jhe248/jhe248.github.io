@@ -25,7 +25,8 @@ lists:
         album: "A Light for Attracting Attention"
         country: "UK"
         genres: ["Art rock", "Post-punk", "Jazz-rock"]
-        spotify: "009EjjwUjtdjvH7UP0wHzi"
+        cover: "009EjjwUjtdjvH7UP0wHzi"
+        link: "https://thesmile.bandcamp.com/album/a-light-for-attracting-attention"
       - rank: 4
         artist: "Porcupine Tree"
         album: "CLOSURE / CONTINUATION"
@@ -49,7 +50,8 @@ lists:
         album: "アイランド (Island)"
         country: "Japan"
         genres: ["Post-black metal", "Blackgaze", "J-rock"]
-        spotify: "1PddlbV2O6RL1Dfu670pYo"
+        cover: "1PddlbV2O6RL1Dfu670pYo"
+        link: "https://asunojokei.bandcamp.com/album/island"
       - rank: 8
         artist: "Imperial Triumphant"
         album: "Spirit of Ecstasy"
@@ -61,7 +63,8 @@ lists:
         album: "The Long Road North"
         country: "Sweden"
         genres: ["Post-metal", "Atmospheric sludge metal"]
-        spotify: "0mFOKK4EHSie3Hu1bhOiIB"
+        cover: "0mFOKK4EHSie3Hu1bhOiIB"
+        link: "https://cultofluna.bandcamp.com/album/the-long-road-north"
       - rank: 10
         artist: "Lorna Shore"
         album: "Pain Remains"
@@ -79,55 +82,64 @@ lists:
         album: "Ants from Up There"
         country: "UK"
         genres: ["Chamber pop", "Art rock", "Post-rock"]
-        spotify: "21xp7NdU1ajmO1CX0w2Egd"
+        cover: "21xp7NdU1ajmO1CX0w2Egd"
+        link: "https://blackcountrynewroad.bandcamp.com/album/ants-from-up-there"
       - rank: 13
         artist: "White Ward"
         album: "False Light"
         country: "Ukraine"
         genres: ["Post-black metal", "Dark jazz"]
-        spotify: "0IphrKSbGYqoAJFENobr8q"
+        cover: "0IphrKSbGYqoAJFENobr8q"
+        link: "https://whiteward.bandcamp.com/album/false-light"
       - rank: 14
         artist: "Zeal & Ardor"
         album: "Zeal & Ardor"
         country: "Switzerland"
         genres: ["Avant-garde metal", "Industrial metal", "Spirituals"]
-        spotify: "4lh0rl7eI2w9Rik8JECk9l"
+        cover: "4lh0rl7eI2w9Rik8JECk9l"
+        link: "https://zealandardor.bandcamp.com/album/zeal-ardor-3"
       - rank: 15
         artist: "Saor"
         album: "Origins"
         country: "UK"
         genres: ["Atmospheric black metal", "Celtic folk metal"]
-        spotify: "65pGS3n8vZvwLvY6CED7hY"
+        cover: "65pGS3n8vZvwLvY6CED7hY"
+        link: "https://saor.bandcamp.com/album/origins"
       - rank: 16
         artist: "La Femme"
         album: "Teatro Lúcido"
         country: "France"
         genres: ["Psychedelic pop", "Latin pop", "Synth-pop"]
-        spotify: "6x8QhgzstEOQZl50dvArzI"
+        cover: "6x8QhgzstEOQZl50dvArzI"
+        link: "https://lafemmeressort.bandcamp.com/album/teatro-lucido"
       - rank: 17
         artist: "Misþyrming"
         album: "Með hamri"
         country: "Iceland"
         genres: ["Melodic black metal"]
-        spotify: "7ElQKlJ86fFutJePL9P4bC"
+        cover: "7ElQKlJ86fFutJePL9P4bC"
+        link: "https://misthyrming.bandcamp.com/album/me-hamri"
       - rank: 18
         artist: "Kikagaku Moyo"
         album: "Kumoyo Island"
         country: "Japan"
         genres: ["Psychedelic rock", "Psychedelic folk", "Krautrock"]
-        spotify: "4GaP8n1AGGUMUxhFkHIEsC"
+        cover: "4GaP8n1AGGUMUxhFkHIEsC"
+        link: "https://kikagakumoyoggb.bandcamp.com/album/kumoyo-island"
       - rank: 19
         artist: "Midnight"
         album: "Let There Be Witchery"
         country: "USA"
         genres: ["Blackened speed metal", "Black 'n' roll"]
-        spotify: "7ukoQopDlqj04IVUr4kR1w"
+        cover: "7ukoQopDlqj04IVUr4kR1w"
+        link: "https://midnight-ohio.bandcamp.com/album/let-there-be-witchery"
       - rank: 20
         artist: "Korn"
         album: "Requiem"
         country: "USA"
         genres: ["Nu metal", "Alternative metal"]
         cover: "korn-requiem"
+        link: "https://kornofficial.bandcamp.com/album/requiem-deluxe"
   - id: other
     title: "20 other good albums of 2022"
     albums:
@@ -143,13 +155,15 @@ lists:
         album: "Banefyre"
         country: "UK"
         genres: ["Progressive rock", "Post-rock"]
-        spotify: "2qUu76qcYJEtd5F85BBi2E"
+        cover: "2qUu76qcYJEtd5F85BBi2E"
+        link: "https://crippledblackphoenixsom.bandcamp.com/album/banefyre"
       - rank: 3
         artist: "Ghost"
         album: "IMPERA"
         country: "Sweden"
         genres: ["Arena rock", "Hard rock", "Heavy metal"]
         cover: "ghost-impera"
+        link: "https://ghost.bandcamp.com/album/impera"
       - rank: 4
         artist: "Megadeth"
         album: "The Sick, the Dying… and the Dead!"
@@ -161,7 +175,8 @@ lists:
         album: "The Last Thing Left"
         country: "South Korea"
         genres: ["Indie rock", "Surf rock", "Jangle pop"]
-        spotify: "72cFlLceKsrnhEOMugnHNj"
+        cover: "72cFlLceKsrnhEOMugnHNj"
+        link: "https://saysueme.bandcamp.com/album/the-last-thing-left"
       - rank: 6
         artist: "CABAL"
         album: "Magno Interitus"
@@ -179,7 +194,8 @@ lists:
         album: "Zverstvá"
         country: "Slovakia"
         genres: ["Post-black metal", "Post-metal"]
-        spotify: "13acjexrusnZGM4dClZIaM"
+        cover: "13acjexrusnZGM4dClZIaM"
+        link: "https://besna.bandcamp.com/album/zverstv"
       - rank: 9
         artist: "Oceans of Slumber"
         album: "Starlight and Ash"
@@ -198,13 +214,15 @@ lists:
         album: "Shiki"
         country: "Japan"
         genres: ["Avant-garde black metal", "Progressive metal"]
-        spotify: "4RbsEs32Y34iOZvc3TnDTO"
+        cover: "4RbsEs32Y34iOZvc3TnDTO"
+        link: "https://peaceville.bandcamp.com/album/shiki"
       - rank: 12
         artist: "Ashenspire"
         album: "Hostile Architecture"
         country: "UK"
         genres: ["Avant-garde black metal", "Avant-prog"]
-        spotify: "3wF6Qmsj5GNCWRvwO9VzSx"
+        cover: "3wF6Qmsj5GNCWRvwO9VzSx"
+        link: "https://ashenspire.bandcamp.com/album/hostile-architecture"
       - rank: 13
         artist: "The Halo Effect"
         album: "Days of the Lost"
@@ -216,19 +234,22 @@ lists:
         album: "Acts of God"
         country: "USA"
         genres: ["Dissonant death metal"]
-        spotify: "1rGfm7jdqOjE2uMcbhbJsp"
+        cover: "1rGfm7jdqOjE2uMcbhbJsp"
+        link: "https://immolation.bandcamp.com/album/acts-of-god"
       - rank: 15
         artist: "Blood Incantation"
         album: "Timewave Zero"
         country: "USA"
         genres: ["Space ambient", "Berlin school", "Progressive electronic"]
-        spotify: "6MGQlAscBNKcBRX3VqkrvZ"
+        cover: "6MGQlAscBNKcBRX3VqkrvZ"
+        link: "https://bloodincantation.bandcamp.com/album/timewave-zero-2"
       - rank: 16
         artist: "Revocation"
         album: "Netherheaven"
         country: "USA"
         genres: ["Technical death metal", "Thrash metal"]
-        spotify: "1swdOihxBBv2mwFNtbD0xm"
+        cover: "1swdOihxBBv2mwFNtbD0xm"
+        link: "https://revocationband.bandcamp.com/album/netherheaven"
       - rank: 17
         artist: "Doldrum"
         album: "The Knocking, or the Story of the Sound That Preceded Their Disappearance"
@@ -252,7 +273,8 @@ lists:
         album: "Nocturnal Trance"
         country: "Portugal"
         genres: ["Raw black metal", "Symphonic black metal", "Dungeon synth"]
-        spotify: "1afTcJOyxyMgC84YC4kfcH"
+        cover: "1afTcJOyxyMgC84YC4kfcH"
+        link: "https://candelabrum-portugal.bandcamp.com/album/nocturnal-trance"
   - id: rewind
     title: "Rewind in 2022: albums from before 2022"
     albums:
@@ -262,14 +284,16 @@ lists:
         country: "USA"
         genres: ["Indie rock", "Power pop", "Indie folk"]
         year: 2021
-        spotify: "75k4K8kBZDSnYxHtCczTUF"
+        cover: "75k4K8kBZDSnYxHtCczTUF"
+        link: "https://futurecrib.bandcamp.com/album/full-time-smile"
       - rank: 2
         artist: "Snail Mail"
         album: "Lush"
         country: "USA"
         genres: ["Indie rock", "Lo-fi"]
         year: 2018
-        spotify: "2ZlrWJ4Ev4DhG6mRo5h1AP"
+        cover: "2ZlrWJ4Ev4DhG6mRo5h1AP"
+        link: "https://snailmail.bandcamp.com/album/lush"
       - rank: 3
         artist: "Low"
         album: "Long Division"
@@ -283,7 +307,8 @@ lists:
         country: "USA"
         genres: ["Dream pop", "Shoegaze"]
         year: 2015
-        spotify: "194CqC2Zi0kUFEPWedb3qr"
+        cover: "194CqC2Zi0kUFEPWedb3qr"
+        link: "https://beachhouse.bandcamp.com/album/depression-cherry"
       - rank: 5
         artist: "Aphrodite's Child"
         album: "666"
@@ -361,7 +386,8 @@ lists:
         country: "Japan"
         genres: ["Screamo", "Post-metal", "Blackgaze"]
         year: 2017
-        spotify: "5fnAiOkdeb6OEeQOj0Zm0f"
+        cover: "5fnAiOkdeb6OEeQOj0Zm0f"
+        link: "https://heaveninherarms.bandcamp.com/album/white-halo"
       - rank: 16
         artist: "John Petrucci"
         album: "Suspended Animation"
@@ -375,14 +401,16 @@ lists:
         country: "Belgium"
         genres: ["Post-metal", "Sludge metal", "Doom metal"]
         year: 2019
-        spotify: "2yA45UWzPXveCQsPbC4BXt"
+        cover: "2yA45UWzPXveCQsPbC4BXt"
+        link: "https://lethvm.bandcamp.com/album/acedia"
       - rank: 18
         artist: "Year of No Light"
         album: "Nord"
         country: "France"
         genres: ["Post-metal", "Sludge metal", "Shoegaze"]
         year: 2006
-        spotify: "5aYEdxEgOgYmYjNMRSgMal"
+        cover: "5aYEdxEgOgYmYjNMRSgMal"
+        link: "https://yearofnolight.bandcamp.com/album/nord-deluxe-edition"
       - rank: 19
         artist: "Agitation Free"
         album: "2nd"

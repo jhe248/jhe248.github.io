@@ -1,0 +1,429 @@
+# Album lists for the 2021 page (/albums/2021/).
+# Each album: rank, artist, album, country, genres (a list, most defining first), and
+# optionally year, note, link (the album's Bandcamp page), spotify (album ID, for an
+# album with no Bandcamp page) and cover (file name in images/albums/2021/, without ".webp").
+# When "cover" is left out, the cover file is named after the Spotify ID.
+lists:
+  - id: top
+    title: "Top 20 of 2021"
+    albums:
+      - rank: 1
+        artist: "So Hideous"
+        album: "None But a Pure Heart Can Sing"
+        country: "USA"
+        genres: ["Post-black metal", "Screamo", "Orchestral"]
+        cover: "5FBCSYdmBgbVH8FObmR789"
+        link: "https://silentpendulumrecords.bandcamp.com/album/none-but-a-pure-heart-can-sing"
+      - rank: 2
+        artist: "Between the Buried and Me"
+        album: "Colors II"
+        country: "USA"
+        genres: ["Progressive metal", "Progressive metalcore"]
+        cover: "btbam-colors-ii"
+      - rank: 3
+        artist: "Gojira"
+        album: "Fortitude"
+        country: "France"
+        genres: ["Progressive metal", "Groove metal"]
+        spotify: "3bmdzJRZ4DLRTiA6yBBQcI"
+      - rank: 4
+        artist: "Godspeed You! Black Emperor"
+        album: "G_d's Pee AT STATE'S END!"
+        country: "Canada"
+        genres: ["Orchestral post-rock", "Drone"]
+        spotify: "6gZsJeN8MdITXZMVDXrMk0"
+      - rank: 5
+        artist: "Obscura"
+        album: "A Valediction"
+        country: "Germany"
+        genres: ["Technical death metal", "Progressive death metal"]
+        spotify: "0i7ZHuCCPBo6CfV54I7IxO"
+      - rank: 6
+        artist: "Soen"
+        album: "Imperial"
+        country: "Sweden"
+        genres: ["Progressive metal", "Alternative metal"]
+        spotify: "49iLyqy5332uQV3q5qDmA2"
+      - rank: 7
+        artist: "Dream Theater"
+        album: "A View from the Top of the World"
+        country: "USA"
+        genres: ["Progressive metal"]
+        spotify: "5eukDoHISjksEavVxVKcXn"
+      - rank: 8
+        artist: "Lorna Shore"
+        album: "…And I Return to Nothingness"
+        country: "USA"
+        genres: ["Symphonic deathcore", "Blackened deathcore"]
+        cover: "0pt5jMdHTsMtlzpc4OMmAk"
+        link: "https://lornashore.bandcamp.com/album/and-i-return-to-nothingness"
+      - rank: 9
+        artist: "Amenra"
+        album: "De Doorn"
+        country: "Belgium"
+        genres: ["Post-metal", "Atmospheric sludge metal"]
+        cover: "67m7nmI8LrasciS5jHDVwx"
+        link: "https://amenra.bandcamp.com/album/de-doorn"
+      - rank: 10
+        artist: "The Silver"
+        album: "Ward of Roses"
+        country: "USA"
+        genres: ["Post-black metal", "Gothic rock"]
+        spotify: "4km4poQjeUCsfUhFlaK1BF"
+      - rank: 11
+        artist: "Unreqvited"
+        album: "Beautiful Ghosts"
+        country: "Canada"
+        genres: ["Blackgaze", "Post-rock"]
+        cover: "5dWysqp0RNJmFey3Jstsr4"
+        link: "https://unreqvited.bandcamp.com/album/beautiful-ghosts"
+      - rank: 12
+        artist: "Ghost Bath"
+        album: "Self Loather"
+        country: "USA"
+        genres: ["Depressive black metal", "Blackgaze"]
+        cover: "0UjZZgoxPxKn6AF5RteViO"
+        link: "https://ghostbath.bandcamp.com/album/self-loather"
+      - rank: 13
+        artist: "Cult of Luna"
+        album: "The Raging River"
+        country: "Sweden"
+        genres: ["Post-metal", "Atmospheric sludge metal"]
+        cover: "22TMQfglIw5zOMUICxCd9W"
+        link: "https://cultofluna.bandcamp.com/album/the-raging-river"
+      - rank: 14
+        artist: "Deafheaven"
+        album: "Infinite Granite"
+        country: "USA"
+        genres: ["Shoegaze", "Dream pop", "Post-rock"]
+        cover: "2ZvEzogRdY5zjlpVpaYx1w"
+        link: "https://deafheavens.bandcamp.com/album/infinite-granite"
+      - rank: 15
+        artist: "Violet Cold"
+        album: "Empire of Love"
+        country: "Azerbaijan"
+        genres: ["Blackgaze", "Post-black metal", "Electronica"]
+        spotify: "35R3czPAa5pZljGXpXCb6G"
+      - rank: 16
+        artist: "Jonny Greenwood"
+        album: "The Power of the Dog"
+        country: "UK"
+        genres: ["Film score", "Modern classical"]
+        cover: "6hWmVhmirxDxlfZAmtOZah"
+        link: "https://invada.bandcamp.com/album/the-power-of-the-dog-soundtrack-from-the-netflix-film"
+      - rank: 17
+        artist: "Liquid Tension Experiment"
+        album: "LTE3"
+        country: "USA"
+        genres: ["Progressive metal", "Jazz fusion"]
+        spotify: "6GDFV4kWsQDYuah6tSqmu2"
+      - rank: 18
+        artist: "Damon Albarn"
+        album: "The Nearer the Fountain, More Pure the Stream Flows"
+        country: "UK"
+        genres: ["Art pop", "Ambient pop", "Chamber pop"]
+        spotify: "6GPFSYXLhTPSPG3c8nuGxv"
+      - rank: 19
+        artist: "Fly Pan Am"
+        album: "Frontera"
+        country: "Canada"
+        genres: ["Post-rock", "Krautrock", "Electroacoustic"]
+        cover: "1GR5Ua7LO02OiwXvK2Kwtm"
+        link: "https://flypanam.bandcamp.com/album/frontera"
+      - rank: 20
+        artist: "Cynic"
+        album: "Ascension Codes"
+        country: "USA"
+        genres: ["Progressive metal", "Jazz fusion"]
+        cover: "3X6Y48lW0sNxNrLLfDdLP3"
+        link: "https://cyniconline.bandcamp.com/album/ascension-codes"
+  - id: other
+    title: "20 other good albums of 2021"
+    albums:
+      - rank: 1
+        artist: "MONO"
+        album: "Pilgrimage of the Soul"
+        country: "Japan"
+        genres: ["Instrumental post-rock", "Modern classical"]
+        cover: "6HiKIQqkJNKlL50VANpxYr"
+        link: "https://monoofjapan.bandcamp.com/album/pilgrimage-of-the-soul"
+      - rank: 2
+        artist: "Khemmis"
+        album: "Deceiver"
+        country: "USA"
+        genres: ["Epic doom metal", "Traditional heavy metal"]
+        cover: "6Cuy7vHasodpVWwo9fVs5B"
+        link: "https://khemmis.bandcamp.com/album/deceiver"
+      - rank: 3
+        artist: "Trna"
+        album: "Istok"
+        country: "Russia"
+        genres: ["Instrumental blackgaze", "Post-metal"]
+        cover: "5sl5wuKbVebYJR5a96gZg9"
+        link: "https://trnaband.bandcamp.com/album/istok"
+      - rank: 4
+        artist: "Archspire"
+        album: "Bleed the Future"
+        country: "Canada"
+        genres: ["Technical death metal"]
+        spotify: "5lWIRgkSy5WWOMrZ7xxygH"
+      - rank: 5
+        artist: "Whitechapel"
+        album: "Kin"
+        country: "USA"
+        genres: ["Deathcore", "Progressive metal", "Alternative metal"]
+        cover: "25ozhEOZbGRseRm8QSkfFL"
+        link: "https://whitechapelmetal.bandcamp.com/album/kin"
+      - rank: 6
+        artist: "Year of No Light"
+        album: "Consolamentum"
+        country: "France"
+        genres: ["Post-metal", "Doom metal", "Drone"]
+        cover: "1rlI8Ok2qcsM5mmMIcJ85d"
+        link: "https://yearofnolight.bandcamp.com/album/consolamentum-2"
+      - rank: 7
+        artist: "Snail Mail"
+        album: "Valentine"
+        country: "USA"
+        genres: ["Indie rock", "Indie pop"]
+        cover: "0zNWhYDalgisc4uweLIGZJ"
+        link: "https://snailmail.bandcamp.com/album/valentine"
+      - rank: 8
+        artist: "Japanese Breakfast"
+        album: "Jubilee"
+        country: "USA"
+        genres: ["Indie pop", "Chamber pop", "Dream pop"]
+        cover: "1uD1kdwTWH1DZQZqGKz6rY"
+        link: "https://michellezauner.bandcamp.com/album/jubilee"
+      - rank: 9
+        artist: "Glass Beams"
+        album: "Mirage"
+        country: "Australia"
+        genres: ["Psychedelic rock", "Raga rock", "Funk"]
+        cover: "6J58bVNNWydRT6P4wAoAOG"
+        link: "https://glassbeams.bandcamp.com/album/mirage"
+      - rank: 10
+        artist: "Low"
+        album: "HEY WHAT"
+        country: "USA"
+        genres: ["Experimental rock", "Glitch pop", "Slowcore"]
+        cover: "6S6jg2LuEwGdo9iYMSwCBS"
+        link: "https://lowtheband.bandcamp.com/album/hey-what"
+      - rank: 11
+        artist: "At the Gates"
+        album: "The Nightmare of Being"
+        country: "Sweden"
+        genres: ["Melodic death metal", "Progressive death metal"]
+        cover: "1JbiLW6thnXXgFBhxCR0EX"
+        link: "https://centurymedia.bandcamp.com/album/the-nightmare-of-being"
+      - rank: 12
+        artist: "vvilderness"
+        album: "As Above, So Below"
+        country: "Hungary"
+        genres: ["Post-black metal", "Blackgaze", "Post-rock"]
+        cover: "7mKlAvZR8m3t9zqDpt6TJU"
+        link: "https://vvilderness.bandcamp.com/album/as-above-so-below"
+      - rank: 13
+        artist: "Mogwai"
+        album: "As the Love Continues"
+        country: "UK"
+        genres: ["Post-rock", "Electronic rock"]
+        cover: "4LjNbxlMmWNn5Yky9bfxRm"
+        link: "https://mogwai.bandcamp.com/album/as-the-love-continues"
+      - rank: 14
+        artist: "BRUIT ≤"
+        album: "The Machine is burning and now everyone knows it could happen again"
+        country: "France"
+        genres: ["Post-rock", "Modern classical"]
+        cover: "bruit-machine-is-burning"
+        link: "https://bruitofficial.bandcamp.com/album/the-machine-is-burning-and-now-everyone-knows-it-could-happen-again"
+      - rank: 15
+        artist: "Harakiri for the Sky"
+        album: "Mære"
+        country: "Austria"
+        genres: ["Post-black metal", "Melodic black metal"]
+        cover: "4c32wkJFuLUKHueu8YlldK"
+        link: "https://artofpropaganda.bandcamp.com/album/maere"
+      - rank: 16
+        artist: "Portal"
+        album: "Avow"
+        country: "Australia"
+        genres: ["Dissonant death metal", "Avant-garde death metal"]
+        cover: "1V7usKn0ebZ9D4XtHw1JFy"
+        link: "https://profoundlorerecords.bandcamp.com/album/avow"
+      - rank: 17
+        artist: "Wolves in the Throne Room"
+        album: "Primordial Arcana"
+        country: "USA"
+        genres: ["Atmospheric black metal", "Cascadian black metal"]
+        cover: "6F3UlS1JBlGkzeTrYuJMiB"
+        link: "https://wolvesinthethroneroom.bandcamp.com/album/primordial-arcana"
+      - rank: 18
+        artist: "Efterklang"
+        album: "Windflowers"
+        country: "Denmark"
+        genres: ["Art pop", "Indie pop", "Chamber pop"]
+        cover: "291OVQbr2QTSvMOehCAQZp"
+        link: "https://efterklang.bandcamp.com/album/windflowers"
+      - rank: 19
+        artist: "Dave Holland"
+        album: "Another Land"
+        country: "UK"
+        genres: ["Jazz fusion", "Jazz-rock", "Post-bop"]
+        spotify: "7m0f9210yYIhCKDTf9FwnS"
+      - rank: 20
+        artist: "Cannibal Corpse"
+        album: "Violence Unimagined"
+        country: "USA"
+        genres: ["Brutal death metal"]
+        cover: "1OSmlc9qUXmCPzox9m9J3l"
+        link: "https://cannibalcorpse.bandcamp.com/album/violence-unimagined"
+  - id: rewind
+    title: "Rewind in 2021: albums from before 2021"
+    albums:
+      - rank: 1
+        artist: "Dream Theater"
+        album: "Once in a LIVEtime"
+        country: "USA"
+        genres: ["Progressive metal", "Progressive rock"]
+        year: 1998
+        spotify: "4vF1FkpZqNCykxTmw0gB60"
+      - rank: 2
+        artist: "蘇打綠 (sodagreen)"
+        album: "無與倫比的美麗"
+        country: "Taiwan"
+        genres: ["Mandopop", "Indie pop", "Folk rock"]
+        year: 2007
+        spotify: "6qNB0HMe9AoVBxsLn7CZPa"
+      - rank: 3
+        artist: "Ron Carter"
+        album: "All Blues"
+        country: "USA"
+        genres: ["Post-bop", "Hard bop"]
+        year: 1974
+        note: "Recorded 1973"
+        spotify: "5nEZ3hlaqqiQ9MQ4lFl16c"
+      - rank: 4
+        artist: "Tallah"
+        album: "Matriphagy"
+        country: "USA"
+        genres: ["Nu metal", "Metalcore"]
+        year: 2020
+        spotify: "0yitiPGlqUA6s5i3iQ6lAl"
+      - rank: 5
+        artist: "LUNA SEA"
+        album: "IMAGE"
+        country: "Japan"
+        genres: ["Gothic rock", "Alternative rock", "Post-punk"]
+        year: 1992
+        spotify: "50uvb7rvmQ6RzH1lOKOfdK"
+      - rank: 6
+        artist: "The Evpatoria Report"
+        album: "Golevka"
+        country: "Switzerland"
+        genres: ["Instrumental post-rock"]
+        year: 2005
+        cover: "66uCQxyHqHIObxRVdsV6Vf"
+        link: "https://the-evpatoria-report.bandcamp.com/album/golevka"
+      - rank: 7
+        artist: "Porcupine Tree"
+        album: "Deadwing"
+        country: "UK"
+        genres: ["Progressive rock", "Progressive metal", "Alternative rock"]
+        year: 2005
+        cover: "4KjiLTzsKesak66EAPLO36"
+        link: "https://kscopemusic.bandcamp.com/album/deadwing-2005-master"
+      - rank: 8
+        artist: "Sarah Vaughan"
+        album: "Sarah Vaughan"
+        country: "USA"
+        genres: ["Vocal jazz", "Bebop", "Cool jazz"]
+        year: 1955
+        cover: "sarah-vaughan-1955"
+      - rank: 9
+        artist: "Numenorean"
+        album: "Adore"
+        country: "Canada"
+        genres: ["Blackgaze", "Post-metal", "Post-hardcore"]
+        year: 2019
+        cover: "4Yf0HZRHPCZvRteeDMLcul"
+        link: "https://numenorean.bandcamp.com/album/adore"
+      - rank: 10
+        artist: "Obscura"
+        album: "Omnivium"
+        country: "Germany"
+        genres: ["Technical death metal", "Progressive death metal"]
+        year: 2011
+        spotify: "6EBxQ7W7up8Lm7axAEudb1"
+      - rank: 11
+        artist: "Slumber"
+        album: "Fallout"
+        country: "Sweden"
+        genres: ["Melodic death-doom", "Atmospheric doom metal"]
+        year: 2004
+        spotify: "0V6O9JhDIRzzHOzkllPS1O"
+      - rank: 12
+        artist: "Bloodbath"
+        album: "Nightmares Made Flesh"
+        country: "Sweden"
+        genres: ["Old-school death metal"]
+        year: 2004
+        spotify: "4qb67R7cFNvFi5jrpRIlkx"
+      - rank: 13
+        artist: "Blasphemy"
+        album: "Fallen Angel of Doom...."
+        country: "Canada"
+        genres: ["War metal", "Bestial black metal"]
+        year: 1990
+        spotify: "1Q2ejdiyusT1DLlDnggXp2"
+      - rank: 14
+        artist: "Devourment"
+        album: "Butcher the Weak"
+        country: "USA"
+        genres: ["Slam death metal", "Brutal death metal"]
+        year: 2005
+        spotify: "3n8DjYCi6GKLKatPqmmR4G"
+      - rank: 15
+        artist: "The Black Dahlia Murder"
+        album: "Nightbringers"
+        country: "USA"
+        genres: ["Melodic death metal"]
+        year: 2017
+        spotify: "3M9PaUc9DND0HiziKbnedS"
+      - rank: 16
+        artist: "Hrsta"
+        album: "Ghosts Will Come and Kiss Our Eyes"
+        country: "Canada"
+        genres: ["Post-rock", "Slowcore", "Psychedelic folk"]
+        year: 2007
+        spotify: "59bvXbFGwPSiHJjdEQ4z5Q"
+      - rank: 17
+        artist: "Omnium Gatherum"
+        album: "Beyond"
+        country: "Finland"
+        genres: ["Melodic death metal", "Progressive metal"]
+        year: 2013
+        spotify: "1kHaDapR7NE370HH6bIJr2"
+      - rank: 18
+        artist: "Windswept"
+        album: "The Onlooker"
+        country: "Ukraine"
+        genres: ["Atmospheric black metal", "Melodic black metal"]
+        year: 2019
+        cover: "0fWGR6LOpECQI5Hw6Ngm4i"
+        link: "https://windswept.bandcamp.com/album/the-onlooker"
+      - rank: 19
+        artist: "Hotel Books"
+        album: "I'm Almost Happy Here, But I Never Feel at Home"
+        country: "USA"
+        genres: ["Spoken word", "Post-hardcore", "Emo"]
+        year: 2014
+        cover: "3Y6XfoRQKbaVtYcdkhdLaR"
+        link: "https://invoguerecords.bandcamp.com/album/im-almost-happy-here-but-i-never-feel-at-home"
+      - rank: 20
+        artist: "葬尸湖 (Zuriaake)"
+        album: "深庭 (Resentment in the Ancient Courtyard)"
+        country: "China"
+        genres: ["Atmospheric black metal", "Depressive black metal", "Chinese folk"]
+        year: 2019
+        spotify: "61FTWEdte5s26CnQlj3CRY"
