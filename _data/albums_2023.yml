@@ -1,8 +1,8 @@
 # Album lists for the 2023 page (/albums/2023/).
 # Each album: rank, artist, album, country, genres (a list, most defining first), and
-# optionally year, note, spotify (album ID), link (used when there is no Spotify ID) and
-# cover (file name in images/albums/2023/, without ".webp"). When "cover" is left out,
-# the cover file is named after the Spotify ID.
+# optionally year, note, link (the album's Bandcamp page), spotify (album ID, for an
+# album with no Bandcamp page) and cover (file name in images/albums/2023/, without ".webp").
+# When "cover" is left out, the cover file is named after the Spotify ID.
 lists:
   - id: top
     title: "Top 20 of 2023"
@@ -153,7 +153,7 @@ lists:
         album: "The Harmony Codex"
         country: "UK"
         genres: ["Progressive rock", "Art pop", "Electronica"]
-        spotify: "0qEIPJU8WQdXpr3eIc6dHK"
+        cover: "0qEIPJU8WQdXpr3eIc6dHK"
       - rank: 5
         artist: "Squid"
         album: "O Monolith"
@@ -243,7 +243,8 @@ lists:
         album: "PetroDragonic Apocalypse"
         country: "Australia"
         genres: ["Thrash metal", "Progressive metal"]
-        spotify: "53X6xpjjMDMfZ5IWMyonvC"
+        cover: "53X6xpjjMDMfZ5IWMyonvC"
+        link: "https://kinggizzard.bandcamp.com/album/petrodragonic-apocalypse-or-dawn-of-eternal-night-an-annihilation-of-planet-earth-and-the-beginning-of-merciless-damnation"
       - rank: 20
         artist: "world's end girlfriend"
         album: "Resistance & The Blessing"
@@ -280,7 +281,7 @@ lists:
         country: "USA"
         genres: ["Pop rock", "Soft rock", "Indie pop"]
         year: 2020
-        spotify: "6NtEjhPWfZcvJQuvjGX4bk"
+        cover: "6NtEjhPWfZcvJQuvjGX4bk"
       - rank: 5
         artist: "Jason Richardson"
         album: "II"
@@ -386,7 +387,7 @@ lists:
         country: "USA"
         genres: ["Progressive metal", "Heavy metal"]
         year: 1989
-        spotify: "1AznpOdGM8OcHYmqOUBXy3"
+        cover: "1AznpOdGM8OcHYmqOUBXy3"
       - rank: 20
         artist: "The Stone Roses"
         album: "The Stone Roses"

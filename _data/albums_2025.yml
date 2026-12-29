@@ -1,8 +1,8 @@
 # Album lists for the 2025 page (/albums/2025/).
 # Each album: rank, artist, album, country, genres (a list, most defining first), and
-# optionally year, note, spotify (album ID), link (used when there is no Spotify ID) and
-# cover (file name in images/albums/2025/, without ".webp"). When "cover" is left out,
-# the cover file is named after the Spotify ID.
+# optionally year, note, link (the album's Bandcamp page), spotify (album ID, for an
+# album with no Bandcamp page) and cover (file name in images/albums/2025/, without ".webp").
+# When "cover" is left out, the cover file is named after the Spotify ID.
 lists:
   - id: top
     title: "Top 20 of 2025"
@@ -226,13 +226,13 @@ lists:
         album: "The Overview"
         country: "UK"
         genres: ["Progressive rock", "Space rock", "Art rock"]
-        spotify: "3xOcExpIWzroZldcdc212q"
+        cover: "3xOcExpIWzroZldcdc212q"
       - rank: 17
         artist: "Lady Gaga"
         album: "MAYHEM"
         country: "USA"
         genres: ["Dance-pop", "Electropop", "Synth-pop"]
-        spotify: "2MHUaRi9OCyTN02SoyRRBJ"
+        cover: "2MHUaRi9OCyTN02SoyRRBJ"
       - rank: 18
         artist: "Maud the Moth"
         album: "The Distaff"
@@ -250,7 +250,8 @@ lists:
         album: "Blackbraid III"
         country: "USA"
         genres: ["Melodic black metal", "Atmospheric black metal"]
-        spotify: "347MFgVMqlszWyQZmrciT2"
+        cover: "347MFgVMqlszWyQZmrciT2"
+        link: "https://blackbraid.bandcamp.com/album/blackbraid-iii"
   - id: rewind
     title: "Rewind in 2025: albums from before 2025"
     albums:
