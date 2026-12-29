@@ -1,0 +1,429 @@
+# Album lists for the 2019 page (/albums/2019/).
+# Each album: rank, artist, album, country, genres (a list, most defining first), and
+# optionally year, note, link (the album's Bandcamp page), spotify (album ID, for an
+# album with no Bandcamp page), covers with cover_links (two albums on one card) and cover (file name in images/albums/2019/, without ".webp").
+# When "cover" is left out, the cover file is named after the Spotify ID.
+lists:
+  - id: top
+    title: "Top 20 of 2019"
+    albums:
+      - rank: 1
+        artist: "TOOL"
+        album: "Fear Inoculum"
+        country: "USA"
+        genres: ["Progressive metal", "Alternative metal", "Art rock"]
+        spotify: "7acEciVtnuTzmwKptkjth5"
+      - rank: 2
+        artist: "Soen"
+        album: "Lotus"
+        country: "Sweden"
+        genres: ["Progressive metal", "Alternative metal"]
+        spotify: "16v3Ule2sTTWT37VKUsH6F"
+      - rank: 3
+        artist: "Orville Peck"
+        album: "Pony"
+        country: "South Africa / Canada"
+        genres: ["Alternative country", "Gothic country", "Shoegaze"]
+        cover: "3950FHVErcINW3tjRgjebQ"
+        link: "https://orvillepeck.bandcamp.com/album/pony"
+      - rank: 4
+        artist: "Slipknot"
+        album: "We Are Not Your Kind"
+        country: "USA"
+        genres: ["Nu metal", "Alternative metal", "Groove metal"]
+        spotify: "754RY5WpZ2LTUZsk8kDBju"
+      - rank: 5
+        artist: "Opeth"
+        album: "In Cauda Venenum"
+        country: "Sweden"
+        genres: ["Progressive rock", "Progressive metal"]
+        spotify: "5B0Q6E4cZWSMHebvceCcFx"
+      - rank: 6
+        artist: "Thank You Scientist"
+        album: "Terraformer"
+        country: "USA"
+        genres: ["Progressive rock", "Jazz fusion", "Post-hardcore"]
+        cover: "3PFkhX2C8E5tx3F2ML4ASG"
+        link: "https://thankyouscientist.bandcamp.com/album/terraformer"
+      - rank: 7
+        artist: "Cattle Decapitation"
+        album: "Death Atlas"
+        country: "USA"
+        genres: ["Progressive deathgrind", "Technical death metal"]
+        spotify: "7pp0eBrLEcmprISZOmY4ve"
+      - rank: 8
+        artist: "Alcest"
+        album: "Spiritual Instinct"
+        country: "France"
+        genres: ["Blackgaze", "Shoegaze", "Post-metal"]
+        cover: "6o13o3tlmwPYFnlIrVoRhh"
+        link: "https://alcest.bandcamp.com/album/spiritual-instinct"
+      - rank: 9
+        artist: "Misþyrming"
+        album: "Algleymi"
+        country: "Iceland"
+        genres: ["Melodic black metal", "Atmospheric black metal"]
+        cover: "4uWiO8kSwoVRt6tpb6TrgU"
+        link: "https://misthyrming.bandcamp.com/album/algleymi"
+      - rank: 10
+        artist: "Saor"
+        album: "Forgotten Paths"
+        country: "UK"
+        genres: ["Atmospheric black metal", "Celtic folk metal"]
+        cover: "1QC5qcCYUjOlnCUP41Lq1O"
+        link: "https://saor.bandcamp.com/album/forgotten-paths"
+      - rank: 11
+        artist: "Cult of Luna"
+        album: "A Dawn to Fear"
+        country: "Sweden"
+        genres: ["Post-metal", "Atmospheric sludge metal"]
+        cover: "5wF8QXoGV5Woz6EzfZjMZC"
+        link: "https://cultofluna.bandcamp.com/album/a-dawn-to-fear"
+      - rank: 12
+        artist: "Thom Yorke"
+        album: "ANIMA"
+        country: "UK"
+        genres: ["Art pop", "IDM", "Electronica"]
+        spotify: "5DDPFOJVHhc93OlqirbAtm"
+      - rank: 13
+        artist: "Dream Theater"
+        album: "Distance over Time"
+        country: "USA"
+        genres: ["Progressive metal"]
+        spotify: "1sRDi0MSGOy91fHhcpXIu4"
+      - rank: 14
+        artist: "Baroness"
+        album: "Gold & Grey"
+        country: "USA"
+        genres: ["Progressive sludge metal", "Alternative rock"]
+        cover: "6BK62pLb3I24L5zr2zaYoI"
+        link: "https://baroness.bandcamp.com/album/gold-grey"
+      - rank: 15
+        artist: "Dopamine"
+        album: "Dying Away in the Deep Fall"
+        country: "China"
+        genres: ["Blackgaze", "Post-rock", "Depressive black metal"]
+        spotify: "69j8KCELa1rV8bb5QLBbO3"
+      - rank: 16
+        artist: "Laster"
+        album: "Het wassen oog"
+        country: "Netherlands"
+        genres: ["Avant-garde black metal", "Post-punk"]
+        cover: "4SvmIZelrAGDFuy6os2ntB"
+        link: "https://laster.bandcamp.com/album/het-wassen-oog"
+      - rank: 17
+        artist: "sunn O)))"
+        album: "Life Metal"
+        country: "USA"
+        genres: ["Drone metal"]
+        cover: "7A10XxbkAl4hIQRMp4NyKO"
+        link: "https://sunn.bandcamp.com/album/life-metal"
+      - rank: 18
+        artist: "Alice Phoebe Lou"
+        album: "Paper Castles"
+        country: "South Africa"
+        genres: ["Indie pop", "Dream pop", "Indie folk"]
+        spotify: "6MFI6ay9tN2bR9tFCE19jH"
+      - rank: 19
+        artist: "PUP"
+        album: "Morbid Stuff"
+        country: "Canada"
+        genres: ["Punk rock", "Pop punk", "Post-hardcore"]
+        cover: "5bVJC9KPcUvQPcibNpjAk9"
+        link: "https://puptheband.bandcamp.com/album/morbid-stuff"
+      - rank: 20
+        artist: "Children of Bodom"
+        album: "Hexed"
+        country: "Finland"
+        genres: ["Melodic death metal", "Power metal"]
+        spotify: "4kUUIGSxPp2YOyJRGFZAWE"
+  - id: other
+    title: "20 other good albums of 2019"
+    albums:
+      - rank: 1
+        artist: "In Flames"
+        album: "I, the Mask"
+        country: "Sweden"
+        genres: ["Alternative metal", "Melodic death metal"]
+        spotify: "2nLTMIfQsiFEP3feSBVqks"
+      - rank: 2
+        artist: "Infant Annihilator"
+        album: "The Elysian Grandeval Galèriarch"
+        country: "UK"
+        genres: ["Technical deathcore", "Brutal death metal"]
+        cover: "3t1jvhjicanv8MtpRgOUr7"
+        link: "https://infantannihilator.bandcamp.com/album/the-elysian-grandeval-gal-riarch"
+      - rank: 3
+        artist: "The Dead South"
+        album: "Sugar & Joy"
+        country: "Canada"
+        genres: ["Progressive bluegrass", "Folk", "Alt-country"]
+        cover: "1WfWOhA1BNiEqrg7OwsOF2"
+        link: "https://thedeadsouth.bandcamp.com/album/sugar-joy"
+      - rank: 4
+        artist: "Duff McKagan"
+        album: "Tenderness"
+        country: "USA"
+        genres: ["Americana", "Country rock", "Folk rock"]
+        spotify: "7a2z7z6IULHn2Avs4jWwAG"
+      - rank: 5
+        artist: "Abigail Williams"
+        album: "Walk Beyond the Dark"
+        country: "USA"
+        genres: ["Atmospheric black metal", "Post-black metal"]
+        cover: "2opki3A3motjSWyiVfWQUu"
+        link: "https://abigailwilliams.bandcamp.com/album/walk-beyond-the-dark"
+      - rank: 6
+        artist: "Toxic Holocaust"
+        album: "Primal Future: 2019"
+        country: "USA"
+        genres: ["Thrash metal", "Crossover thrash"]
+        cover: "7rD2OTiSlJUmEnoXfwh7YX"
+        link: "https://toxicholocaust.bandcamp.com/album/primal-future-2019"
+      - rank: 7
+        artist: "We Lost the Sea"
+        album: "Triumph & Disaster"
+        country: "Australia"
+        genres: ["Instrumental post-rock", "Post-metal"]
+        cover: "5VbiQX9WB7ZDNvFOy3pY7J"
+        link: "https://welostthesea.bandcamp.com/album/triumph-disaster"
+      - rank: 8
+        artist: "Blood Incantation"
+        album: "Hidden History of the Human Race"
+        country: "USA"
+        genres: ["Progressive death metal", "Technical death metal"]
+        cover: "34U0n1oAE5mwgdaIBrcIck"
+        link: "https://centurymedia.bandcamp.com/album/hidden-history-of-the-human-race"
+      - rank: 9
+        artist: "Sadness"
+        album: "I Want to Be There"
+        country: "USA"
+        genres: ["Blackgaze", "Post-rock", "Shoegaze"]
+        cover: "6CgovAEZi7MSQJ79CDNzEb"
+        link: "https://sadnessmusic.bandcamp.com/album/i-want-to-be-there"
+      - rank: 10
+        artist: "Chinese Football"
+        album: "Continue?"
+        country: "China"
+        genres: ["Midwest emo", "Math rock", "Indie rock"]
+        cover: "1ia31zeJsYQ4jYLX16is04"
+        link: "https://chinesefootball.bandcamp.com/album/continue"
+      - rank: 11
+        artist: "Deerhunter"
+        album: "Why Hasn't Everything Already Disappeared?"
+        country: "USA"
+        genres: ["Art pop", "Neo-psychedelia", "Indie rock"]
+        spotify: "6jOYvP4lfjpLTfBZHyTzMM"
+      - rank: 12
+        artist: "White Ward"
+        album: "Love Exchange Failure"
+        country: "Ukraine"
+        genres: ["Post-black metal", "Dark jazz"]
+        cover: "6VHyhPNjGQRfrzy4TH1tFh"
+        link: "https://whiteward.bandcamp.com/album/love-exchange-failure"
+      - rank: 13
+        artist: "Devourment"
+        album: "Obscene Majesty"
+        country: "USA"
+        genres: ["Slam death metal", "Brutal death metal"]
+        cover: "03uVTpnqHffSGe9B8iF9yz"
+        link: "https://devourment.bandcamp.com/album/obscene-majesty"
+      - rank: 14
+        artist: "In Mourning"
+        album: "Garden of Storms"
+        country: "Sweden"
+        genres: ["Progressive death metal", "Melodic death metal"]
+        cover: "7w4RG0hOpB4NIyGzouOo6M"
+        link: "https://agoniarecords.bandcamp.com/album/garden-of-storms"
+      - rank: 15
+        artist: "Wilderun"
+        album: "Veil of Imagination"
+        country: "USA"
+        genres: ["Progressive metal", "Symphonic metal", "Folk metal"]
+        cover: "0KO9NudzozMdGwssikEcHz"
+        link: "https://wilderun.bandcamp.com/album/veil-of-imagination"
+      - rank: 16
+        artist: "Devin Townsend"
+        album: "Empath"
+        country: "Canada"
+        genres: ["Progressive metal", "Symphonic metal", "Avant-garde metal"]
+        cover: "7MPJRyMFbWbgezRP2Pj4TZ"
+        link: "https://devintownsend.bandcamp.com/album/empath-deluxe-edition"
+      - rank: 17
+        artist: "Pelican"
+        album: "Nighttime Stories"
+        country: "USA"
+        genres: ["Instrumental post-metal"]
+        cover: "7FoulKayGkND0UetxnbxXB"
+        link: "https://pelicansl.bandcamp.com/album/nighttime-stories"
+      - rank: 18
+        artist: "Big Thief"
+        album: "U.F.O.F."
+        country: "USA"
+        genres: ["Indie folk", "Indie rock"]
+        cover: "0sLnNGW4PzCYFQ4Pn7aVCP"
+        link: "https://bigthief.bandcamp.com/album/u-f-o-f"
+      - rank: 19
+        artist: "black midi"
+        album: "Schlagenheim"
+        country: "UK"
+        genres: ["Experimental rock", "Math rock", "Noise rock"]
+        cover: "5M9SijJoRgczSknq2LaHJN"
+        link: "https://bmblackmidi.bandcamp.com/album/schlagenheim"
+      - rank: 20
+        artist: "Disillusion"
+        album: "The Liberation"
+        country: "Germany"
+        genres: ["Progressive metal", "Melodic death metal"]
+        cover: "7sYKWCwRw2IUwoYD7fOo2z"
+        link: "https://disillusion-official.bandcamp.com/album/the-liberation"
+  - id: rewind
+    title: "Rewind in 2019: albums from before 2019"
+    albums:
+      - rank: 1
+        artist: "Dream Theater"
+        album: "Train of Thought"
+        country: "USA"
+        genres: ["Progressive metal", "Heavy metal"]
+        year: 2003
+        spotify: "1yAbzShRcY4muLKsX8UWxj"
+      - rank: 2
+        artist: "Sigur Rós"
+        album: "Valtari"
+        country: "Iceland"
+        genres: ["Ambient", "Post-rock"]
+        year: 2012
+        cover: "0ZHkshyLAi9f8DXdj3Z5ph"
+        link: "https://sigurros.bandcamp.com/album/valtari"
+      - rank: 3
+        artist: "Alcest"
+        album: "Kodama"
+        country: "France"
+        genres: ["Blackgaze", "Shoegaze", "Post-metal"]
+        year: 2016
+        cover: "7cf5MM7qQ6V0Petqr4aeZ2"
+        link: "https://alcest.bandcamp.com/album/kodama"
+      - rank: 4
+        artist: "Opeth"
+        album: "Pale Communion"
+        country: "Sweden"
+        genres: ["Progressive rock", "Jazz fusion"]
+        year: 2014
+        spotify: "0DLImjuzdrOBQKtYLlf3C5"
+      - rank: 5
+        artist: "Rush"
+        album: "Moving Pictures"
+        country: "Canada"
+        genres: ["Progressive rock", "Hard rock"]
+        year: 1981
+        cover: "rush-moving-pictures"
+      - rank: 6
+        artist: "Symphony X"
+        album: "The Odyssey"
+        country: "USA"
+        genres: ["Progressive power metal", "Neoclassical metal"]
+        year: 2002
+        spotify: "6DxbC5BG4iiktFTWbzqqIV"
+      - rank: 7
+        artist: "Hollywood Vampires"
+        album: "Hollywood Vampires"
+        country: "USA"
+        genres: ["Hard rock", "Glam rock"]
+        year: 2015
+        spotify: "1x1t8kWlpjrJhVbz7QbJpd"
+      - rank: 8
+        artist: "Burzum"
+        album: "The Ways of Yore"
+        country: "Norway"
+        genres: ["Dark ambient", "Neofolk", "Dungeon synth"]
+        year: 2014
+        spotify: "3DqKO2D2Rv9UL2OkriKk5a"
+      - rank: 9
+        artist: "The Doors"
+        album: "The Doors"
+        country: "USA"
+        genres: ["Psychedelic rock", "Blues rock", "Acid rock"]
+        year: 1967
+        spotify: "1jWmEhn3ggaL6isoyLfwBn"
+      - rank: 10
+        artist: "FareWell Poetry"
+        album: "Hoping for the Invisible to Ignite"
+        country: "France"
+        genres: ["Post-rock", "Spoken word", "Drone"]
+        year: 2011
+        cover: "2WlOcgEfpAaIKnj6N2O946"
+        link: "https://gizehrecords.bandcamp.com/album/hoping-for-the-invisible-to-ignite"
+      - rank: 11
+        artist: "Lucifer's Child"
+        album: "The Order"
+        country: "Greece"
+        genres: ["Melodic black metal"]
+        year: 2018
+        spotify: "1oSKUogWyKPvsITv2p5wtw"
+      - rank: 12
+        artist: "Gorod"
+        album: "Process of a New Decline"
+        country: "France"
+        genres: ["Technical death metal", "Progressive death metal"]
+        year: 2009
+        cover: "gorod-process-of-a-new-decline"
+      - rank: 13
+        artist: "Cacophony"
+        album: "Speed Metal Symphony"
+        country: "USA"
+        genres: ["Neoclassical metal", "Speed metal", "Shred"]
+        year: 1987
+        spotify: "10GSH4KBQnSbXtdrckvLw1"
+      - rank: 14
+        artist: "Agalloch"
+        album: "Marrow of the Spirit"
+        country: "USA"
+        genres: ["Atmospheric black metal", "Post-metal", "Folk metal"]
+        year: 2010
+        cover: "69dtvmEbd0xejAVrqOuzDO"
+        link: "https://agalloch.bandcamp.com/album/marrow-of-the-spirit"
+      - rank: 15
+        artist: "Seventh Wonder"
+        album: "The Great Escape"
+        country: "Sweden"
+        genres: ["Progressive metal", "Melodic power metal"]
+        year: 2010
+        spotify: "327qcuWZdB1Ft0MOFyCEMC"
+      - rank: 16
+        artist: "Storm Corrosion"
+        album: "Storm Corrosion"
+        country: "UK / Sweden"
+        genres: ["Experimental rock", "Progressive folk", "Ambient"]
+        year: 2012
+        spotify: "67fAkdenuGdegPxylyXJu2"
+      - rank: 17
+        artist: "Agalloch"
+        album: "Ashes Against the Grain"
+        country: "USA"
+        genres: ["Atmospheric folk metal", "Post-metal"]
+        year: 2006
+        spotify: "33yLuUJMwpcZmkAypX3IKp"
+      - rank: 18
+        artist: "Amesoeurs"
+        album: "Amesoeurs"
+        country: "France"
+        genres: ["Blackgaze", "Post-punk", "Shoegaze"]
+        year: 2009
+        cover: "2T5RxzYKDvWrx69EpUuqls"
+        link: "https://amesoeurs.bandcamp.com/album/amesoeurs"
+      - rank: 19
+        artist: "惘闻 (Wang Wen)"
+        album: "Invisible City"
+        country: "China"
+        genres: ["Instrumental post-rock"]
+        year: 2018
+        cover: "5pyhytSPcx6Y1aVydyBtph"
+        link: "https://wangwen.bandcamp.com/album/invisible-city"
+      - rank: 20
+        artist: "Jónsi"
+        album: "Go"
+        country: "Iceland"
+        genres: ["Art pop", "Baroque pop", "Indietronica"]
+        year: 2010
+        cover: "11v4o5zILuOA8h564zwI5w"
+        link: "https://jonsi.bandcamp.com/album/go"

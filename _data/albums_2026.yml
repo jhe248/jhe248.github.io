@@ -1,7 +1,7 @@
 # Album lists for the 2026 page (/albums/2026/).
 # Each album: rank, artist, album, country, genres (a list, most defining first), and
 # optionally year, note, link (the album's Bandcamp page), spotify (album ID, for an
-# album with no Bandcamp page) and cover (file name in images/albums/2026/, without ".webp").
+# album with no Bandcamp page), covers with cover_links (two albums on one card) and cover (file name in images/albums/2026/, without ".webp").
 # When "cover" is left out, the cover file is named after the Spotify ID.
 lists:
   - id: top

@@ -24,7 +24,7 @@
           {% capture art %}
             {% if a.covers %}
               <span class="cover-art cover-art--pair">
-                {% for c in a.covers %}<span class="cover-pair-item"><img src="{{ covers }}/{{ c }}.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span>{% endfor %}
+                {% for c in a.covers %}{% assign pair_link = a.cover_links[forloop.index0] %}{% if pair_link %}<a class="cover-pair-item" href="{{ pair_link }}" aria-label="{{ a.artist | escape }}, album {{ forloop.index }} of {{ a.covers.size }}"><img src="{{ covers }}/{{ c }}.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></a>{% else %}<span class="cover-pair-item"><img src="{{ covers }}/{{ c }}.webp" alt="" width="400" height="400" loading="lazy" decoding="async"></span>{% endif %}{% endfor %}
               </span>
             {% else %}
               {% assign cover = a.cover | default: a.spotify %}
