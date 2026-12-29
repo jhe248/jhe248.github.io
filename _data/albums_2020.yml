@@ -30,7 +30,8 @@ lists:
         album: "Hunter Gatherer"
         country: "Sweden"
         genres: ["Alternative metal", "Groove metal", "Melodic death metal"]
-        spotify: "0QxcDr69VuddbFCdvq1xHc"
+        cover: "0QxcDr69VuddbFCdvq1xHc"
+        link: "https://avatarmetal.bandcamp.com/album/hunter-gatherer"
       - rank: 5
         artist: "万能青年旅店 (Omnipotent Youth Society)"
         album: "冀西南林路行 (Inside the Cable Temple)"
@@ -42,13 +43,15 @@ lists:
         album: "Limbo"
         country: "Portugal"
         genres: ["Post-black metal", "Melodic black metal"]
-        spotify: "3de7oPmnHzjhKwWHqbxRI1"
+        cover: "3de7oPmnHzjhKwWHqbxRI1"
+        link: "https://gaerea.bandcamp.com/album/limbo"
       - rank: 7
         artist: "惘闻 (Wang Wen)"
         album: "十萬個為什麼 (100,000 Whys)"
         country: "China"
         genres: ["Instrumental post-rock", "Art rock"]
-        spotify: "4Zu6ZFdVNVMJ1gkItdRy6v"
+        cover: "4Zu6ZFdVNVMJ1gkItdRy6v"
+        link: "https://wangwen.bandcamp.com/album/100000-whys"
       - rank: 8
         artist: "Uada"
         album: "Djinn"
@@ -66,7 +69,8 @@ lists:
         album: "On Circles"
         country: "USA"
         genres: ["Instrumental post-rock", "Shoegaze"]
-        spotify: "2SCAxvAGQLWK3SwPsZyku1"
+        cover: "2SCAxvAGQLWK3SwPsZyku1"
+        link: "https://caspiantheband.bandcamp.com/album/on-circles"
       - rank: 11
         artist: "Imperial Triumphant"
         album: "Alphaville"
@@ -78,13 +82,15 @@ lists:
         album: "Origin of the Alimonies"
         country: "USA"
         genres: ["Avant-garde black metal", "Modern classical"]
-        spotify: "5Q84MVz6dS62QsAzBiFTwY"
+        cover: "5Q84MVz6dS62QsAzBiFTwY"
+        link: "https://liturgy.bandcamp.com/album/origin-of-the-alimonies-2"
       - rank: 13
         artist: "Midnight"
         album: "Rebirth by Blasphemy"
         country: "USA"
         genres: ["Blackened speed metal", "Black 'n' roll"]
-        spotify: "3GNV3XOndih9MWMtVNFwCy"
+        cover: "3GNV3XOndih9MWMtVNFwCy"
+        link: "https://midnight-ohio.bandcamp.com/album/rebirth-by-blasphemy"
       - rank: 14
         artist: "Cult of Fire"
         album: "Nirvana / Moksha"
@@ -98,7 +104,8 @@ lists:
         album: "Spirituality and Distortion"
         country: "France"
         genres: ["Avant-garde metal", "Breakcore", "Baroque"]
-        spotify: "4hl7ryP7L1SvblrcPRAkpQ"
+        cover: "4hl7ryP7L1SvblrcPRAkpQ"
+        link: "https://igorrr.bandcamp.com/album/spirituality-and-distortion"
       - rank: 16
         artist: "Havok"
         album: "V"
@@ -110,13 +117,15 @@ lists:
         album: "妖怪"
         country: "Argentina"
         genres: ["Atmospheric black metal", "Blackgaze", "Post-hardcore"]
-        spotify: "3zIMyOGP0L74gLhUbvTosF"
+        cover: "3zIMyOGP0L74gLhUbvTosF"
+        link: "https://ierdepression.bandcamp.com/album/--3"
       - rank: 18
         artist: "Sadness"
         album: "atna"
         country: "USA"
         genres: ["Blackgaze", "Depressive black metal"]
-        spotify: "0bYqfb4HV1NEv1frzDNumf"
+        cover: "0bYqfb4HV1NEv1frzDNumf"
+        link: "https://sadnessmusic.bandcamp.com/album/atna"
       - rank: 19
         artist: "Sólstafir"
         album: "Endless Twilight of Codependent Love"
@@ -128,7 +137,8 @@ lists:
         album: "The Fallen Crimson"
         country: "Japan"
         genres: ["Screamo", "Post-rock", "Post-hardcore"]
-        spotify: "4tGBmdoz3KeW654NKjLc7o"
+        cover: "4tGBmdoz3KeW654NKjLc7o"
+        link: "https://envy.bandcamp.com/album/the-fallen-crimson"
   - id: other
     title: "20 other good albums of 2020"
     albums:
@@ -137,19 +147,22 @@ lists:
         album: "Impulse Voices"
         country: "Australia"
         genres: ["Progressive rock", "Jazz fusion", "Djent"]
-        spotify: "36vhZCfOCcpgEk7tXWBUdZ"
+        cover: "36vhZCfOCcpgEk7tXWBUdZ"
+        link: "https://plini.bandcamp.com/album/impulse-voices"
       - rank: 2
         artist: "My Dying Bride"
         album: "The Ghost of Orion"
         country: "UK"
         genres: ["Death-doom", "Gothic doom metal"]
-        spotify: "6s3wQ8IVlICAX1nyRSn19w"
+        cover: "6s3wQ8IVlICAX1nyRSn19w"
+        link: "https://mydyingbrideofficial.bandcamp.com/album/the-ghost-of-orion"
       - rank: 3
         artist: "Selbst"
         album: "Relatos de angustia"
         country: "Venezuela / Chile"
         genres: ["Atmospheric black metal", "Dissonant black metal"]
-        spotify: "7IR3djhrrQUZJB5RXXFSXp"
+        cover: "7IR3djhrrQUZJB5RXXFSXp"
+        link: "https://selbst.bandcamp.com/album/relatos-de-angustia"
       - rank: 4
         artist: "Tennis"
         album: "Swimmer"
@@ -161,7 +174,8 @@ lists:
         album: "Oscillate"
         country: "Sweden"
         genres: ["Instrumental post-rock", "Post-metal"]
-        spotify: "1nsHYACVLo93RusBYHmPXV"
+        cover: "1nsHYACVLo93RusBYHmPXV"
+        link: "https://pglost.bandcamp.com/album/oscillate"
       - rank: 6
         artist: "Dark Tranquillity"
         album: "Moment"
@@ -179,19 +193,22 @@ lists:
         album: "Livslede"
         country: "Denmark"
         genres: ["Atmospheric black metal", "Post-black metal"]
-        spotify: "4M3FrU9INacGcx5H4HnPAm"
+        cover: "4M3FrU9INacGcx5H4HnPAm"
+        link: "https://sunkendenmark.bandcamp.com/album/livslede"
       - rank: 9
         artist: "Benighted"
         album: "Obscene Repressed"
         country: "France"
         genres: ["Brutal death metal", "Deathgrind"]
-        spotify: "3OHQxpmdK63VigYxacLXEg"
+        cover: "3OHQxpmdK63VigYxacLXEg"
+        link: "https://benighted.bandcamp.com/album/obscene-repressed"
       - rank: 10
         artist: "Touché Amoré"
         album: "Lament"
         country: "USA"
         genres: ["Post-hardcore", "Screamo", "Melodic hardcore"]
-        spotify: "6fA79mAHNeBhaUnuWBADwc"
+        cover: "6fA79mAHNeBhaUnuWBADwc"
+        link: "https://toucheamore.bandcamp.com/album/lament"
       - rank: 11
         artist: "Bloodwitch"
         album: "I Am Not Okay with This"
@@ -209,7 +226,8 @@ lists:
         album: "When I Die, Will I Get Better?"
         country: "UK"
         genres: ["Post-hardcore", "Blackgaze", "Post-metal"]
-        spotify: "1SqXRQXHJ3EJyDILbhlCjV"
+        cover: "1SqXRQXHJ3EJyDILbhlCjV"
+        link: "https://svalbard.bandcamp.com/album/when-i-die-will-i-get-better-2"
       - rank: 14
         artist: "殞煞 (Vengeful Spectre)"
         album: "殞煞"
@@ -240,20 +258,23 @@ lists:
         album: "Moveys"
         country: "USA"
         genres: ["Indie rock", "Shoegaze", "Dream pop"]
-        spotify: "5C66ZV77hQsUlhSIYJYcar"
+        cover: "5C66ZV77hQsUlhSIYJYcar"
+        link: "https://slowpulp.bandcamp.com/album/moveys"
       - rank: 19
         artist: "Khemmis"
         album: "Doomed Heavy Metal"
         country: "USA"
         genres: ["Epic doom metal", "Traditional heavy metal"]
         note: "EP"
-        spotify: "6VTtYJ1gXCbSqAa730Gw7O"
+        cover: "6VTtYJ1gXCbSqAa730Gw7O"
+        link: "https://khemmis.bandcamp.com/album/doomed-heavy-metal"
       - rank: 20
         artist: "Faceless Burial"
         album: "Speciation"
         country: "Australia"
         genres: ["Old-school death metal", "Technical death metal"]
-        spotify: "6j3StpTHmEd5UDcGYuldQg"
+        cover: "6j3StpTHmEd5UDcGYuldQg"
+        link: "https://mesacounojo.bandcamp.com/album/speciation"
   - id: rewind
     title: "Rewind in 2020: albums from before 2020"
     albums:
@@ -271,7 +292,8 @@ lists:
         country: "Canada"
         genres: ["Post-rock", "Chamber music", "Drone"]
         year: 2000
-        spotify: "298tKa2DPLT9GNmY8vsvLj"
+        cover: "298tKa2DPLT9GNmY8vsvLj"
+        link: "https://theesilvermtzion.bandcamp.com/album/he-has-left-us-alone-but-shafts-of-light-sometimes-grace-the-corner-of-our-rooms"
       - rank: 3
         artist: "Liminal"
         album: "Route One"
@@ -307,7 +329,8 @@ lists:
         country: "Switzerland"
         genres: ["Gothic doom metal", "Avant-garde metal", "Death-doom"]
         year: 2006
-        spotify: "3Jyy0CkiG9OkGDxQQGhMgy"
+        cover: "3Jyy0CkiG9OkGDxQQGhMgy"
+        link: "https://centurymedia.bandcamp.com/album/monotheist"
       - rank: 8
         artist: "Nile"
         album: "Annihilation of the Wicked"
@@ -328,14 +351,16 @@ lists:
         country: "Canada"
         genres: ["Progressive metalcore", "Mathcore"]
         year: 2005
-        spotify: "0MzJ4J7mJvXdyyDHHSjHEl"
+        cover: "0MzJ4J7mJvXdyyDHHSjHEl"
+        link: "https://protestthehero.bandcamp.com/album/kezia-remaster"
       - rank: 11
         artist: "Jordan Rudess"
         album: "Notes on a Dream"
         country: "USA"
         genres: ["Solo piano", "Neoclassical", "Progressive rock"]
         year: 2009
-        spotify: "4bZeuqhrYGGU4TsH8W6ECz"
+        cover: "4bZeuqhrYGGU4TsH8W6ECz"
+        link: "https://jordanrudess.bandcamp.com/album/notes-on-a-dream"
       - rank: 12
         artist: "OSI"
         album: "Blood"
@@ -349,7 +374,8 @@ lists:
         country: "UK"
         genres: ["Post-rock", "Chamber rock"]
         year: 2007
-        spotify: "3V2hqMSF0oUvqSbSOkcx4G"
+        cover: "3V2hqMSF0oUvqSbSOkcx4G"
+        link: "https://bsmrocks.bandcamp.com/album/enjoy-eternal-bliss"
       - rank: 14
         artist: "甜梅號 (Sugar Plum Ferry)"
         album: "金光之鄉"
@@ -363,14 +389,16 @@ lists:
         country: "Australia"
         genres: ["Industrial death metal", "Grindcore", "Speedcore"]
         year: 2002
-        spotify: "0RfnihTFV6nam9nXKCsjEB"
+        cover: "0RfnihTFV6nam9nXKCsjEB"
+        link: "https://theberzerker.bandcamp.com/album/dissimulate"
       - rank: 16
         artist: "Buckethead"
         album: "Crime Slunk Scene"
         country: "USA"
         genres: ["Instrumental rock", "Funk rock", "Shred"]
         year: 2006
-        spotify: "0Rw0SfgpXWwQEyA7zf2Ta0"
+        cover: "0Rw0SfgpXWwQEyA7zf2Ta0"
+        link: "https://bucketheadpikes.bandcamp.com/album/crime-slunk-scene"
       - rank: 17
         artist: "The Edgar Winter Group"
         album: "Shock Treatment"
@@ -384,18 +412,21 @@ lists:
         country: "USA"
         genres: ["Funeral doom metal", "Post-metal"]
         year: 2018
-        spotify: "0v8ztjx0cNNdZXq8ZsSS7T"
+        cover: "0v8ztjx0cNNdZXq8ZsSS7T"
+        link: "https://unbandtl.bandcamp.com/album/sentiment"
       - rank: 19
         artist: "KAUAN"
         album: "Sorni Nai"
         country: "Russia"
         genres: ["Post-rock", "Atmospheric doom metal", "Neofolk"]
         year: 2015
-        spotify: "3diiDwKpiuP9yWYXBm7Phe"
+        cover: "3diiDwKpiuP9yWYXBm7Phe"
+        link: "https://blood-music.bandcamp.com/album/sorni-nai"
       - rank: 20
         artist: "Do Make Say Think"
         album: "& Yet & Yet"
         country: "Canada"
         genres: ["Post-rock", "Jazz-rock"]
         year: 2002
-        spotify: "2AuDp37UITj9t7WYJyeVXS"
+        cover: "2AuDp37UITj9t7WYJyeVXS"
+        link: "https://domakesaythink.bandcamp.com/album/yet-yet"
