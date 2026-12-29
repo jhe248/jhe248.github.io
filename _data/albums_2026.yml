@@ -12,7 +12,8 @@ lists:
         album: "The Mountain"
         country: "UK"
         genres: ["Art pop", "Neo-psychedelia", "Indian classical"]
-        spotify: "1RvJmGd47lKS4XMXs9j8hD"
+        cover: "1RvJmGd47lKS4XMXs9j8hD"
+        link: "https://gorillaz.bandcamp.com/album/the-mountain"
       - rank: 2
         artist: "Orville Peck"
         album: "Mule"
@@ -24,13 +25,15 @@ lists:
         album: "Loss"
         country: "Portugal"
         genres: ["Post-black metal", "Melodic black metal"]
-        spotify: "5ovAepTJKbHCMupKixglTQ"
+        cover: "5ovAepTJKbHCMupKixglTQ"
+        link: "https://centurymedia.bandcamp.com/album/loss-24-bit-hd-audio"
       - rank: 4
         artist: "Heaven In Her Arms"
         album: "The End of Purification"
         country: "Japan"
         genres: ["Screamo", "Post-metal", "Post-rock"]
-        spotify: "3zsOkve87LPKU30Yr8E7T0"
+        cover: "3zsOkve87LPKU30Yr8E7T0"
+        link: "https://heaveninherarms.bandcamp.com/album/the-end-of-purification"
       - rank: 5
         artist: "Cult of Luna"
         album: "In the Shadow of Your Shadow"
@@ -48,7 +51,8 @@ lists:
         album: "An Undying Love for a Burning World"
         country: "USA"
         genres: ["Post-metal", "Atmospheric sludge metal"]
-        spotify: "6R9JG8pkMHdGz031ceugiM"
+        cover: "6R9JG8pkMHdGz031ceugiM"
+        link: "https://neurosis.bandcamp.com/album/an-undying-love-for-a-burning-world"
       - rank: 8
         artist: "Soen"
         album: "Reliance"
@@ -60,7 +64,8 @@ lists:
         album: "The Ghost of a Future Dead"
         country: "Sweden"
         genres: ["Melodic death metal"]
-        spotify: "2A2hiumM2pI9nyq0vTRG0C"
+        cover: "2A2hiumM2pI9nyq0vTRG0C"
+        link: "https://centurymedia.bandcamp.com/album/the-ghost-of-a-future-dead-24-bit-hd-audio"
       - rank: 10
         artist: "Haken"
         album: "in a fever dream"
@@ -79,32 +84,37 @@ lists:
         album: "Play Monk"
         country: "UK"
         genres: ["Free jazz", "Avant-garde jazz"]
-        spotify: "2ovPvdyMbLZ4XNbtED7S55"
+        cover: "2ovPvdyMbLZ4XNbtED7S55"
+        link: "https://ahmedquartet.bandcamp.com/album/play-monk"
       - rank: 13
         artist: "Caspian"
         album: "Caspian"
         country: "USA"
         genres: ["Instrumental post-rock", "Shoegaze"]
-        spotify: "4jK6fRarLkDV5sxXnjzBl0"
+        cover: "4jK6fRarLkDV5sxXnjzBl0"
+        link: "https://caspiantheband.bandcamp.com/album/caspian"
       - rank: 14
         artist: "Enslaved"
         album: "Mið"
         country: "Norway"
         genres: ["Progressive black metal", "Viking metal"]
-        spotify: "4YMrTpx1I30qGlSsRzzwMm"
+        cover: "4YMrTpx1I30qGlSsRzzwMm"
+        link: "https://enslaved.bandcamp.com/album/mi"
       - rank: 15
         artist: "Blackbraid"
         album: "Nocturnal Womb"
         country: "USA"
         genres: ["Melodic black metal", "Atmospheric black metal"]
         note: "EP"
-        spotify: "33VMBek3wWJyMc3fXxsPWG"
+        cover: "33VMBek3wWJyMc3fXxsPWG"
+        link: "https://blackbraid.bandcamp.com/album/nocturnal-womb"
       - rank: 16
         artist: "Russian Circles"
         album: "Nine"
         country: "USA"
         genres: ["Instrumental post-metal", "Post-rock"]
-        spotify: "7tt3vmIfxLV30N1UJPmTNf"
+        cover: "7tt3vmIfxLV30N1UJPmTNf"
+        link: "https://russiancircles.bandcamp.com/album/nine"
       - rank: 17
         artist: "Puscifer"
         album: "Normal Isn't"
@@ -116,7 +126,8 @@ lists:
         album: "Temporal Lapse"
         country: "USA"
         genres: ["Post-metal", "Shoegaze"]
-        spotify: "2OdFWXIrpAc4p0wQEzJNsJ"
+        cover: "2OdFWXIrpAc4p0wQEzJNsJ"
+        link: "https://theanaesthete.bandcamp.com/album/temporal-lapse-3"
       - rank: 19
         artist: "Poppy"
         album: "Empty Hands"
@@ -128,7 +139,8 @@ lists:
         album: "Echoes of a Forlorn Land"
         country: "Germany"
         genres: ["Symphonic deathcore", "Blackened deathcore"]
-        spotify: "7lfUw2CffJEMZncAgSUaxC"
+        cover: "7lfUw2CffJEMZncAgSUaxC"
+        link: "https://mentalcruelty.bandcamp.com/album/echoes-of-a-forlorn-land-24-bit-hd-audio"
   - id: other
     title: "20 other good albums of 2026"
     albums:
@@ -143,7 +155,8 @@ lists:
         album: "Solaris"
         country: "Germany"
         genres: ["Post-metal", "Progressive metal"]
-        spotify: "3uqhJyHsSPmCpm8dw9HbTL"
+        cover: "3uqhJyHsSPmCpm8dw9HbTL"
+        link: "https://theocean.bandcamp.com/album/solaris"
       - rank: 3
         artist: "Gorod"
         album: "The Ember Gone"
@@ -161,19 +174,22 @@ lists:
         album: "Dreamcrush"
         country: "Denmark"
         genres: ["Blackgaze", "Shoegaze"]
-        spotify: "7yhRQwh3CzBBrvPi5Xea22"
+        cover: "7yhRQwh3CzBBrvPi5Xea22"
+        link: "https://moeldk.bandcamp.com/album/dreamcrush"
       - rank: 6
         artist: "Sunn O)))"
         album: "sunn O)))"
         country: "USA"
         genres: ["Drone metal", "Dark ambient"]
-        spotify: "1grbT4stwprQnmPMxshbbI"
+        cover: "1grbT4stwprQnmPMxshbbI"
+        link: "https://sunn.bandcamp.com/album/sunn-o-2"
       - rank: 7
         artist: "Immolation"
         album: "Descent"
         country: "USA"
         genres: ["Dissonant death metal"]
-        spotify: "1mDaT2RNgf04P88aTEjTeL"
+        cover: "1mDaT2RNgf04P88aTEjTeL"
+        link: "https://immolation.bandcamp.com/album/descent"
       - rank: 8
         artist: "Converge"
         album: "Love Is Not Enough"
@@ -199,14 +215,16 @@ lists:
         album: "Netherworlds"
         country: "Finland"
         genres: ["Melodic death metal"]
-        spotify: "4951xpcIwMAPnhBzCY47dn"
+        cover: "4951xpcIwMAPnhBzCY47dn"
+        link: "https://centurymedia.bandcamp.com/album/netherworlds-24-bit-hd-audio"
       - rank: 12
         artist: "Pelican"
         album: "Ascending"
         country: "USA"
         genres: ["Instrumental post-metal"]
         note: "EP"
-        spotify: "6EqCq4UyLnOvSBCY0x9Ms9"
+        cover: "6EqCq4UyLnOvSBCY0x9Ms9"
+        link: "https://pelican.bandcamp.com/album/ascending-ep"
       - rank: 13
         artist: "Sigh"
         album: "Goh-ka"
@@ -224,13 +242,15 @@ lists:
         album: "Sceaduhelm"
         country: "UK"
         genres: ["Progressive rock", "Post-rock"]
-        spotify: "0b3EGcRLGcbnXAaB2MPez3"
+        cover: "0b3EGcRLGcbnXAaB2MPez3"
+        link: "https://crippledblackphoenixsom.bandcamp.com/album/sceaduhelm"
       - rank: 16
         artist: "Imperial Triumphant"
         album: "Live at Olympia"
         country: "USA"
         genres: ["Avant-garde black metal", "Dissonant death metal"]
-        spotify: "1nj7hS0OW5KVDBYVdmaP7J"
+        cover: "1nj7hS0OW5KVDBYVdmaP7J"
+        link: "https://imperialtriumphant.bandcamp.com/album/live-at-olympia"
       - rank: 17
         artist: "Megadeth"
         album: "Megadeth"
@@ -242,7 +262,8 @@ lists:
         album: "Elemental Part One: Mourning Earth"
         country: "UK"
         genres: ["Atmospheric black metal", "Post-black metal"]
-        spotify: "79lEcVacCk4wmPtxFmcajJ"
+        cover: "79lEcVacCk4wmPtxFmcajJ"
+        link: "https://fenuk.bandcamp.com/album/elemental-part-one-mourning-earth"
       - rank: 19
         artist: "Jason Moran"
         album: "Plays Duke Ellington"
@@ -314,7 +335,8 @@ lists:
         country: "USA"
         genres: ["Post-hardcore", "Experimental rock"]
         year: 2011
-        spotify: "00WQtQmL9Nh5E4MGwV5UC6"
+        cover: "00WQtQmL9Nh5E4MGwV5UC6"
+        link: "https://alotlikebirds.bandcamp.com/album/conversation-piece-2"
       - rank: 9
         artist: "Me and That Man"
         album: "Songs of Love and Death"
@@ -328,14 +350,16 @@ lists:
         country: "USA"
         genres: ["EBM", "Industrial hardcore"]
         year: 2014
-        spotify: "60JfFPZsFzPDGITqKhBGdb"
+        cover: "60JfFPZsFzPDGITqKhBGdb"
+        link: "https://youthcode.bandcamp.com/album/a-place-to-stand"
       - rank: 11
         artist: "Necrophagist"
         album: "Epitaph"
         country: "Germany"
         genres: ["Technical death metal"]
         year: 2004
-        spotify: "03i7Au8ht5adjNI3Us3ZFN"
+        cover: "03i7Au8ht5adjNI3Us3ZFN"
+        link: "https://necrophagist.bandcamp.com/album/epitaph"
       - rank: 12
         artist: "Deathspell Omega"
         album: "Paracletus"
@@ -349,14 +373,16 @@ lists:
         country: "Iceland"
         genres: ["Blackened death metal", "Post-metal"]
         year: 2016
-        spotify: "48ZEv5GfTeyBmdrXcNpzyT"
+        cover: "48ZEv5GfTeyBmdrXcNpzyT"
+        link: "https://zhrine.bandcamp.com/album/unortheta"
       - rank: 14
         artist: "Neurosis"
         album: "Through Silver in Blood"
         country: "USA"
         genres: ["Post-metal", "Atmospheric sludge metal", "Industrial"]
         year: 1996
-        spotify: "6HBRtTolIqgDVJXBwtyYPV"
+        cover: "6HBRtTolIqgDVJXBwtyYPV"
+        link: "https://relapsealumni.bandcamp.com/album/through-silver-in-blood"
       - rank: 15
         artist: "Failure"
         album: "Fantastic Planet"
@@ -377,7 +403,8 @@ lists:
         country: "Belgium"
         genres: ["Post-metal", "Atmospheric sludge metal"]
         year: 2012
-        spotify: "6nBHmBwszui8FuXAyAWFi3"
+        cover: "6nBHmBwszui8FuXAyAWFi3"
+        link: "https://amenra.bandcamp.com/album/mass-v"
       - rank: 18
         artist: "Profanatica"
         album: "Altar of the Virgin Whore"
@@ -400,4 +427,5 @@ lists:
         country: "Finland"
         genres: ["Old-school death metal"]
         year: 1992
-        spotify: "4ieCUll9NcfyA3gBc5lXJl"
+        cover: "4ieCUll9NcfyA3gBc5lXJl"
+        link: "https://xtreemmusic.bandcamp.com/album/slumber-of-sullen-eyes"

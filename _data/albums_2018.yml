@@ -13,7 +13,8 @@ lists:
         album: "わたしと私だったもの (Awakening)"
         country: "Japan"
         genres: ["Post-black metal", "Post-hardcore"]
-        spotify: "60egtoRg6DypQu5l3pr0n0"
+        cover: "60egtoRg6DypQu5l3pr0n0"
+        link: "https://asunojokei.bandcamp.com/album/awakening"
       - rank: 2
         artist: "A Perfect Circle"
         album: "Eat the Elephant"
@@ -31,7 +32,8 @@ lists:
         album: "Ordinary Corrupt Human Love"
         country: "USA"
         genres: ["Blackgaze", "Post-metal"]
-        spotify: "2iA7rzpQsOfAPkfH4Ekp7f"
+        cover: "2iA7rzpQsOfAPkfH4Ekp7f"
+        link: "https://deafheavens.bandcamp.com/album/ordinary-corrupt-human-love"
       - rank: 5
         artist: "Obscura"
         album: "Diluvium"
@@ -50,31 +52,36 @@ lists:
         album: "Phanerozoic I: Palaeozoic"
         country: "Germany"
         genres: ["Post-metal", "Progressive metal"]
-        spotify: "5wXk12dqhJZAxJSsMBUd6e"
+        cover: "5wXk12dqhJZAxJSsMBUd6e"
+        link: "https://theocean.bandcamp.com/album/phanerozoic-i-palaeozoic-2"
       - rank: 8
         artist: "Crippled Black Phoenix"
         album: "Great Escape"
         country: "UK"
         genres: ["Progressive rock", "Post-rock"]
-        spotify: "6F2EJ4TAUAyPShRxIa8EOj"
+        cover: "6F2EJ4TAUAyPShRxIa8EOj"
+        link: "https://crippledblackphoenixsom.bandcamp.com/album/great-escape"
       - rank: 9
         artist: "Emma Ruth Rundle"
         album: "On Dark Horses"
         country: "USA"
         genres: ["Dark folk", "Post-rock"]
-        spotify: "7upskpsFHIEKQgKyWrJK0g"
+        cover: "7upskpsFHIEKQgKyWrJK0g"
+        link: "https://emmaruthrundle.bandcamp.com/album/on-dark-horses"
       - rank: 10
         artist: "Uada"
         album: "Cult of a Dying Sun"
         country: "USA"
         genres: ["Melodic black metal"]
-        spotify: "7jicX1nk9u09qUm8RTHD7I"
+        cover: "7jicX1nk9u09qUm8RTHD7I"
+        link: "https://uada.bandcamp.com/album/cult-of-a-dying-sun"
       - rank: 11
         artist: "Bloodbath"
         album: "The Arrow of Satan Is Drawn"
         country: "Sweden"
         genres: ["Old-school death metal"]
-        spotify: "5UcDEyn2hBO0lmWaIBt2rc"
+        cover: "5UcDEyn2hBO0lmWaIBt2rc"
+        link: "https://peaceville.bandcamp.com/album/the-arrow-of-satan-is-drawn"
       - rank: 12
         artist: "Sigh"
         album: "Heir to Despair"
@@ -86,7 +93,8 @@ lists:
         album: "Unsettling Whispers"
         country: "Portugal"
         genres: ["Post-black metal"]
-        spotify: "71r1lBmFO7dNxW9VYBMUtz"
+        cover: "71r1lBmFO7dNxW9VYBMUtz"
+        link: "https://gaerea.bandcamp.com/album/unsettling-whispers-black-metal"
       - rank: 14
         artist: "Gorod"
         album: "Æthra"
@@ -123,13 +131,15 @@ lists:
         album: "Earthcult"
         country: "Russia"
         genres: ["Instrumental blackgaze", "Post-metal"]
-        spotify: "7FbcqWalug0mZBxBGzmYik"
+        cover: "7FbcqWalug0mZBxBGzmYik"
+        link: "https://trnaband.bandcamp.com/album/earthcult"
       - rank: 20
         artist: "Sadness"
         album: "Rain"
         country: "USA"
         genres: ["Blackgaze", "Depressive black metal"]
-        spotify: "0w7RWZiXNxRx6lojvUu7M2"
+        cover: "0w7RWZiXNxRx6lojvUu7M2"
+        link: "https://sadnessmusic.bandcamp.com/album/rain"
   - id: other
     title: "Other good albums of 2018"
     albums:
@@ -144,7 +154,8 @@ lists:
         album: "Dead Magic"
         country: "Sweden"
         genres: ["Neoclassical darkwave", "Drone", "Experimental rock"]
-        spotify: "3SyUQAjkOys8Gl5ANZsS5e"
+        cover: "3SyUQAjkOys8Gl5ANZsS5e"
+        link: "https://annavonhausswolffmusic.bandcamp.com/album/dead-magic"
       - rank: 3
         artist: "Gorillaz"
         album: "The Now Now"
@@ -163,13 +174,15 @@ lists:
         album: "Vile Luxury"
         country: "USA"
         genres: ["Avant-garde black metal", "Dissonant death metal"]
-        spotify: "2vqxJ4rJ7FcRp4eTHUoKCd"
+        cover: "2vqxJ4rJ7FcRp4eTHUoKCd"
+        link: "https://gileadmedia.bandcamp.com/album/vile-luxury"
       - rank: 6
         artist: "Low"
         album: "Double Negative"
         country: "USA"
         genres: ["Ambient pop", "Glitch pop", "Slowcore"]
-        spotify: "0fWKkkVCj14CllpjPLjU9P"
+        cover: "0fWKkkVCj14CllpjPLjU9P"
+        link: "https://lowtheband.bandcamp.com/album/double-negative"
       - rank: 7
         artist: "Opeth"
         album: "Garden of the Titans: Live at Red Rocks Amphitheatre"
@@ -187,7 +200,8 @@ lists:
         album: "Arson"
         country: "Austria"
         genres: ["Post-black metal", "Melodic black metal"]
-        spotify: "2swBN6MZL9myFcJPgqQR2V"
+        cover: "2swBN6MZL9myFcJPgqQR2V"
+        link: "https://harakirifortheskyofficial.bandcamp.com/album/arson"
       - rank: 10
         artist: "Haken"
         album: "Vector"
@@ -211,7 +225,8 @@ lists:
         album: "Feast for Water"
         country: "Italy"
         genres: ["Atmospheric doom metal", "Dark jazz"]
-        spotify: "7xLqM5cY5WwLHV0GZ6OKkF"
+        cover: "7xLqM5cY5WwLHV0GZ6OKkF"
+        link: "https://messaproject.bandcamp.com/album/feast-for-water"
       - rank: 14
         artist: "Slash"
         album: "Living the Dream"
@@ -229,31 +244,36 @@ lists:
         album: "The Luciferian Crown"
         country: "Finland"
         genres: ["Bestial black metal", "War metal"]
-        spotify: "7hvIu47gTs4enD7iXNWDMl"
+        cover: "7hvIu47gTs4enD7iXNWDMl"
+        link: "https://archgoat666.bandcamp.com/album/the-luciferian-crown"
       - rank: 17
         artist: "Summoning"
         album: "With Doom We Come"
         country: "Austria"
         genres: ["Atmospheric black metal", "Dungeon synth"]
-        spotify: "2NaznCkgUapTWmuViOd1lb"
+        cover: "2NaznCkgUapTWmuViOd1lb"
+        link: "https://summoning.bandcamp.com/album/with-doom-we-come"
       - rank: 18
         artist: "MØL"
         album: "Jord"
         country: "Denmark"
         genres: ["Blackgaze", "Post-metal"]
-        spotify: "0m3w3lE6mYvreLDSwkRwht"
+        cover: "0m3w3lE6mYvreLDSwkRwht"
+        link: "https://moeldk.bandcamp.com/album/jord-2"
       - rank: 19
         artist: "Sleep"
         album: "The Sciences"
         country: "USA"
         genres: ["Stoner doom metal"]
-        spotify: "3s0sFvV8Aj5fOZUtP6LGpt"
+        cover: "3s0sFvV8Aj5fOZUtP6LGpt"
+        link: "https://sleep.bandcamp.com/album/the-sciences"
       - rank: 20
         artist: "Sumac"
         album: "Love in Shadow"
         country: "USA / Canada"
         genres: ["Post-metal", "Atmospheric sludge metal"]
-        spotify: "2bH90aULuT0vmo10zSy4uH"
+        cover: "2bH90aULuT0vmo10zSy4uH"
+        link: "https://sumac.bandcamp.com/album/love-in-shadow"
   - id: rewind
     title: "Rewind in 2018: 20 albums from before 2018"
     albums:
@@ -263,28 +283,32 @@ lists:
         country: "Czechia"
         genres: ["Atmospheric black metal"]
         year: 2013
-        spotify: "6mhIhyGBRzGEnjKJTzhprL"
+        cover: "6mhIhyGBRzGEnjKJTzhprL"
+        link: "https://cultoffire.bandcamp.com/album/-"
       - rank: 2
         artist: "黑麒 (Black Kirin)"
         album: "金陵祭 (Nanking Massacre)"
         country: "China"
         genres: ["Melodic black metal", "Chinese folk metal"]
         year: 2017
-        spotify: "0xpXggmmnTPt0ntlh9wiox"
+        cover: "0xpXggmmnTPt0ntlh9wiox"
+        link: "https://blackkirin1.bandcamp.com/album/nanking-massacre"
       - rank: 3
         artist: "Батюшка (Batushka)"
         album: "Литоургиiа (Litourgiya)"
         country: "Poland"
         genres: ["Atmospheric black metal", "Doom metal", "Liturgical chant"]
         year: 2015
-        spotify: "3cFjEhmqQEf61ueibVn8Fi"
+        cover: "3cFjEhmqQEf61ueibVn8Fi"
+        link: "https://witchinghourproductions.bandcamp.com/album/litourgiya"
       - rank: 4
         artist: "Ghost Bath"
         album: "Moonlover"
         country: "USA"
         genres: ["Blackgaze", "Depressive black metal"]
         year: 2015
-        spotify: "2ctfaCFxmONosbixSkKoBv"
+        cover: "2ctfaCFxmONosbixSkKoBv"
+        link: "https://ghostbath.bandcamp.com/album/moonlover"
       - rank: 5
         artist: "Midnight"
         album: "Satanic Royalty"
@@ -305,56 +329,64 @@ lists:
         country: "Japan"
         genres: ["Drone metal", "Sludge metal"]
         year: 2017
-        spotify: "49CV8xfmsdSltz74sCTLms"
+        cover: "49CV8xfmsdSltz74sCTLms"
+        link: "https://boris.bandcamp.com/album/dear"
       - rank: 8
         artist: "Baroness"
         album: "Yellow & Green"
         country: "USA"
         genres: ["Progressive sludge metal", "Alternative rock"]
         year: 2012
-        spotify: "4mSoz87AFyUIcZlCmwbI8s"
+        cover: "4mSoz87AFyUIcZlCmwbI8s"
+        link: "https://baroness.bandcamp.com/album/yellow-green"
       - rank: 9
         artist: "Bell Witch"
         album: "Mirror Reaper"
         country: "USA"
         genres: ["Funeral doom metal"]
         year: 2017
-        spotify: "5DRrLyeF74shGFylXov9n1"
+        cover: "5DRrLyeF74shGFylXov9n1"
+        link: "https://bellwitch.bandcamp.com/album/mirror-reaper"
       - rank: 10
         artist: "מזמור (Mizmor)"
         album: "Yodh"
         country: "USA"
         genres: ["Blackened doom metal", "Drone metal"]
         year: 2016
-        spotify: "6IHac7fv261wmZ5WJhQ7jR"
+        cover: "6IHac7fv261wmZ5WJhQ7jR"
+        link: "https://mizmor.bandcamp.com/album/yodh"
       - rank: 11
         artist: "We Lost the Sea"
         album: "Departure Songs"
         country: "Australia"
         genres: ["Instrumental post-rock", "Post-metal"]
         year: 2015
-        spotify: "2qYkNaEeAbiarc0rwkjkh3"
+        cover: "2qYkNaEeAbiarc0rwkjkh3"
+        link: "https://welostthesea.bandcamp.com/album/departure-songs"
       - rank: 12
         artist: "Red Sparowes"
         album: "Every Red Heart Shines Toward the Red Sun"
         country: "USA"
         genres: ["Post-rock", "Post-metal"]
         year: 2006
-        spotify: "6MfnRNl81uCQh4HCznsE05"
+        cover: "6MfnRNl81uCQh4HCznsE05"
+        link: "https://redsparowes.bandcamp.com/album/every-red-heart-shines-toward-the-red-sun"
       - rank: 13
         artist: "Explosions in the Sky"
         album: "How Strange, Innocence"
         country: "USA"
         genres: ["Instrumental post-rock"]
         year: 2000
-        spotify: "4AB19qiiH6r1eiIlH6cpFC"
+        cover: "4AB19qiiH6r1eiIlH6cpFC"
+        link: "https://explosionsinthesky.bandcamp.com/album/how-strange-innocence-anniversary-edition"
       - rank: 14
         artist: "White Ward"
         album: "Futility Report"
         country: "Ukraine"
         genres: ["Post-black metal", "Dark jazz"]
         year: 2017
-        spotify: "4Elh1BDe2G5VabPDxYhkdZ"
+        cover: "4Elh1BDe2G5VabPDxYhkdZ"
+        link: "https://whiteward.bandcamp.com/album/futility-report"
       - rank: 15
         artist: "Obscura"
         album: "Akróasis"
@@ -396,4 +428,5 @@ lists:
         country: "Iceland"
         genres: ["Dissonant black metal", "Atmospheric black metal"]
         year: 2015
-        spotify: "2jYLCeOFhPxziYoqu51ZNp"
+        cover: "2jYLCeOFhPxziYoqu51ZNp"
+        link: "https://misthyrming.bandcamp.com/album/s-ngvar-elds-og-rei-u"

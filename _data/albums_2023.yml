@@ -12,7 +12,8 @@ lists:
         album: "The Enduring Spirit"
         country: "Canada"
         genres: ["Progressive death metal", "Jazz fusion"]
-        spotify: "27vpwk5EXUilPRY06umtHv"
+        cover: "27vpwk5EXUilPRY06umtHv"
+        link: "https://20buckspin.bandcamp.com/album/the-enduring-spirit"
       - rank: 2
         artist: "Avatar"
         album: "Dance Devil Dance"
@@ -30,7 +31,8 @@ lists:
         album: "Sky Void of Stars"
         country: "Sweden"
         genres: ["Progressive metal", "Alternative metal"]
-        spotify: "4EcfbzCtbJDk2wMwhT4D1h"
+        cover: "4EcfbzCtbJDk2wMwhT4D1h"
+        link: "https://katatonia.bandcamp.com/album/sky-void-of-stars"
       - rank: 5
         artist: "Sleep Token"
         album: "Take Me Back to Eden"
@@ -42,7 +44,8 @@ lists:
         album: "catharsis"
         country: "USA"
         genres: ["Math rock", "Instrumental rock"]
-        spotify: "3DIA7RA1Ga6aYw7qdjU88m"
+        cover: "3DIA7RA1Ga6aYw7qdjU88m"
+        link: "https://covetband.bandcamp.com/album/catharsis"
       - rank: 7
         artist: "Liturgy"
         album: "93696"
@@ -54,13 +57,15 @@ lists:
         album: "STONE"
         country: "USA"
         genres: ["Progressive sludge metal", "Alternative rock"]
-        spotify: "5wXf8HsryAZiRz8k1iYH00"
+        cover: "5wXf8HsryAZiRz8k1iYH00"
+        link: "https://baroness.bandcamp.com/album/stone"
       - rank: 9
         artist: "Laster"
         album: "Andermans mijne"
         country: "Netherlands"
         genres: ["Avant-garde black metal", "Post-punk", "Art rock"]
-        spotify: "1AwQA5INxH75sk7pyOW4Qh"
+        cover: "1AwQA5INxH75sk7pyOW4Qh"
+        link: "https://laster.bandcamp.com/album/andermans-mijne"
       - rank: 10
         artist: "Periphery"
         album: "Periphery V: Djent Is Not a Genre"
@@ -72,7 +77,8 @@ lists:
         album: "Holocene"
         country: "Germany"
         genres: ["Post-metal", "Progressive metal", "Electronica"]
-        spotify: "1JS5Xf3DiLfVAb904ZGlyT"
+        cover: "1JS5Xf3DiLfVAb904ZGlyT"
+        link: "https://theocean.bandcamp.com/album/holocene"
       - rank: 12
         artist: "Soen"
         album: "Memorial"
@@ -84,7 +90,8 @@ lists:
         album: "ÁTTA"
         country: "Iceland"
         genres: ["Orchestral post-rock", "Ambient"]
-        spotify: "4QHM0MaR2dPDWIaKhTt7hd"
+        cover: "4QHM0MaR2dPDWIaKhTt7hd"
+        link: "https://sigurros.bandcamp.com/album/tta"
       - rank: 14
         artist: "Gorillaz"
         album: "Cracker Island"
@@ -96,13 +103,15 @@ lists:
         album: "Everything Harmony"
         country: "USA"
         genres: ["Baroque pop", "Soft rock", "Power pop"]
-        spotify: "0wrGcL4Q4cbOUdneA4CAbL"
+        cover: "0wrGcL4Q4cbOUdneA4CAbL"
+        link: "https://thelemontwigs.bandcamp.com/album/everything-harmony"
       - rank: 16
         artist: "...And Oceans"
         album: "As in Gardens, So in Tombs"
         country: "Finland"
         genres: ["Symphonic black metal", "Industrial black metal"]
-        spotify: "1ttPrKVbo3RdmHIF6FWtOn"
+        cover: "1ttPrKVbo3RdmHIF6FWtOn"
+        link: "https://andoceans.bandcamp.com/album/as-in-gardens-so-in-tombs"
       - rank: 17
         artist: "Cloak"
         album: "Black Flame Eternal"
@@ -114,19 +123,22 @@ lists:
         album: "Does Spring Hide Its Joy"
         country: "USA"
         genres: ["Drone", "Minimalism", "Electroacoustic"]
-        spotify: "6nyQxFxYoOAh2nkW6sShAZ"
+        cover: "6nyQxFxYoOAh2nkW6sShAZ"
+        link: "https://kalimalone.bandcamp.com/album/does-spring-hide-its-joy"
       - rank: 19
         artist: "Dying Fetus"
         album: "Make Them Beg for Death"
         country: "USA"
         genres: ["Brutal death metal", "Technical death metal"]
-        spotify: "5w1i09i42ar6cEg19ClCcA"
+        cover: "5w1i09i42ar6cEg19ClCcA"
+        link: "https://dyingfetus.bandcamp.com/album/make-them-beg-for-death"
       - rank: 20
         artist: "Ὁπλίτης (Hoplites)"
         album: "Ψευδομένη"
         country: "China"
         genres: ["Avant-garde black metal", "Dissonant black metal", "Mathcore"]
-        spotify: "3cDLZ3ERohb4fBCljk6nxb"
+        cover: "3cDLZ3ERohb4fBCljk6nxb"
+        link: "https://hoplites.bandcamp.com/album/--2"
   - id: other
     title: "20 other good albums of 2023"
     albums:
@@ -135,19 +147,22 @@ lists:
         album: "Anthronomicon"
         country: "USA"
         genres: ["Blackened death metal", "Technical death metal"]
-        spotify: "1AEYdt4rdtqZPO2ORVWIr2"
+        cover: "1AEYdt4rdtqZPO2ORVWIr2"
+        link: "https://20buckspin.bandcamp.com/album/anthronomicon"
       - rank: 2
         artist: "Uada"
         album: "Crepuscule Natura"
         country: "USA"
         genres: ["Melodic black metal"]
-        spotify: "2H2xm6nIFnxwkXx9kv5bE2"
+        cover: "2H2xm6nIFnxwkXx9kv5bE2"
+        link: "https://uada.bandcamp.com/album/crepuscule-natura"
       - rank: 3
         artist: "Earthside"
         album: "Let the Truth Speak"
         country: "USA"
         genres: ["Progressive metal", "Cinematic rock"]
-        spotify: "4VDOK5SlUOZUvncenGt6JR"
+        cover: "4VDOK5SlUOZUvncenGt6JR"
+        link: "https://earthside.bandcamp.com/album/let-the-truth-speak"
       - rank: 4
         artist: "Steven Wilson"
         album: "The Harmony Codex"
@@ -159,37 +174,43 @@ lists:
         album: "O Monolith"
         country: "UK"
         genres: ["Post-punk", "Art rock", "Krautrock"]
-        spotify: "6El4L0QbF7grZlJmpv7KPI"
+        cover: "6El4L0QbF7grZlJmpv7KPI"
+        link: "https://squiduk.bandcamp.com/album/o-monolith"
       - rank: 6
         artist: "Voyager"
         album: "Fearless in Love"
         country: "Australia"
         genres: ["Progressive metal", "Synth-pop"]
-        spotify: "1Ys3G9DCJuk6ppySKTUAQ0"
+        cover: "1Ys3G9DCJuk6ppySKTUAQ0"
+        link: "https://voyager.bandcamp.com/album/fearless-in-love"
       - rank: 7
         artist: "Slowdive"
         album: "everything is alive"
         country: "UK"
         genres: ["Shoegaze", "Dream pop"]
-        spotify: "2jSmcj39eQiU76EbMGuxS0"
+        cover: "2jSmcj39eQiU76EbMGuxS0"
+        link: "https://slowdive.bandcamp.com/album/everything-is-alive"
       - rank: 8
         artist: "Closet Witch"
         album: "Chiaroscuro"
         country: "USA"
         genres: ["Grindcore", "Powerviolence", "Mathcore"]
-        spotify: "7fy15sgXG8wOIr3K6wZWA4"
+        cover: "7fy15sgXG8wOIr3K6wZWA4"
+        link: "https://closetwitch.bandcamp.com/album/chiaroscuro"
       - rank: 9
         artist: "Seek"
         album: "故郷で死ぬ男 (Kokyou de shinu otoko)"
         country: "Japan"
         genres: ["Post-metal", "Sludge metal", "Post-hardcore"]
-        spotify: "2sTWo6H1kejFFcRyCckklr"
+        cover: "2sTWo6H1kejFFcRyCckklr"
+        link: "https://silentpendulumrecords.bandcamp.com/album/kokyou-de-shinu-otoko"
       - rank: 10
         artist: "Krigsgrav"
         album: "Fires in the Fall"
         country: "USA"
         genres: ["Melodic black metal", "Melodic death-doom"]
-        spotify: "0aLsWkUCOP3PB00drEqBHa"
+        cover: "0aLsWkUCOP3PB00drEqBHa"
+        link: "https://krigsgrav.bandcamp.com/album/fires-in-the-fall"
       - rank: 11
         artist: "Dødheimsgard"
         album: "Black Medium Current"
@@ -201,13 +222,15 @@ lists:
         album: "American Gothic"
         country: "USA"
         genres: ["Atmospheric black metal", "Gothic country", "Americana"]
-        spotify: "0MBfDOMNzzjXRNtnq3UGc1"
+        cover: "0MBfDOMNzzjXRNtnq3UGc1"
+        link: "https://wayfarercolorado.bandcamp.com/album/american-gothic"
       - rank: 13
         artist: "Blut Aus Nord"
         album: "Disharmonium – Nahab"
         country: "France"
         genres: ["Dissonant black metal", "Psychedelic black metal", "Dark ambient"]
-        spotify: "2spORRGVutsk0KwxPhd3eU"
+        cover: "2spORRGVutsk0KwxPhd3eU"
+        link: "https://blutausnord.bandcamp.com/album/disharmonium-nahab"
       - rank: 14
         artist: "Horrendous"
         album: "Ontological Mysterium"
@@ -219,25 +242,29 @@ lists:
         album: "Unholy Deification"
         country: "USA"
         genres: ["Old-school death metal", "Death-doom"]
-        spotify: "5SHd2KcCSIvUHcqCLeu60o"
+        cover: "5SHd2KcCSIvUHcqCLeu60o"
+        link: "https://incantation666.bandcamp.com/album/unholy-deification"
       - rank: 16
         artist: "Fires in the Distance"
         album: "Air Not Meant for Us"
         country: "USA"
         genres: ["Melodic death-doom", "Melodic death metal"]
-        spotify: "25LxvERSXg25Q6x0UewNZn"
+        cover: "25LxvERSXg25Q6x0UewNZn"
+        link: "https://firesinthedistance.bandcamp.com/album/air-not-meant-for-us"
       - rank: 17
         artist: "Blackbraid"
         album: "Blackbraid II"
         country: "USA"
         genres: ["Melodic black metal", "Atmospheric black metal"]
-        spotify: "6gCZ1gljlvg1tzgTxMDeLE"
+        cover: "6gCZ1gljlvg1tzgTxMDeLE"
+        link: "https://blackbraid.bandcamp.com/album/blackbraid-ii"
       - rank: 18
         artist: "Buddie"
         album: "Agitator"
         country: "USA / Canada"
         genres: ["Indie rock", "Power pop", "Fuzz pop"]
-        spotify: "2dhleJBma8Phau7D9AfqHM"
+        cover: "2dhleJBma8Phau7D9AfqHM"
+        link: "https://buddie.bandcamp.com/album/agitator"
       - rank: 19
         artist: "King Gizzard & the Lizard Wizard"
         album: "PetroDragonic Apocalypse"
@@ -250,7 +277,8 @@ lists:
         album: "Resistance & The Blessing"
         country: "Japan"
         genres: ["Post-rock", "Glitch", "Modern classical"]
-        spotify: "2GVNzK3tGoQzkhRHNka781"
+        cover: "2GVNzK3tGoQzkhRHNka781"
+        link: "https://virginbabylonrecords.bandcamp.com/album/resistance-the-blessing"
   - id: rewind
     title: "Rewind in 2023: albums from before 2023"
     albums:
@@ -309,28 +337,32 @@ lists:
         country: "USA"
         genres: ["Math rock", "Instrumental rock"]
         year: 2018
-        spotify: "1vvBlvKIqeQDPJbDkt0Xny"
+        cover: "1vvBlvKIqeQDPJbDkt0Xny"
+        link: "https://covetband.bandcamp.com/album/effloresce"
       - rank: 9
         artist: "black midi"
         album: "Hellfire"
         country: "UK"
         genres: ["Avant-prog", "Experimental rock", "Jazz-rock"]
         year: 2022
-        spotify: "68z6MWYYNmvTcru1QMcYId"
+        cover: "68z6MWYYNmvTcru1QMcYId"
+        link: "https://bmblackmidi.bandcamp.com/album/hellfire"
       - rank: 10
         artist: "Pensées Nocturnes"
         album: "Grand Guignol Orchestra"
         country: "France"
         genres: ["Avant-garde black metal", "Dark cabaret"]
         year: 2019
-        spotify: "2WqZWcNoRjn5ZW8uG2I5Dv"
+        cover: "2WqZWcNoRjn5ZW8uG2I5Dv"
+        link: "https://penseesnocturnes.bandcamp.com/album/grand-guignol-orchestra"
       - rank: 11
         artist: "Whale Fall"
         album: "It Will Become Itself"
         country: "USA"
         genres: ["Post-rock", "Free improvisation", "Ambient"]
         year: 2020
-        spotify: "6woizlzPuPujp18VePQKWk"
+        cover: "6woizlzPuPujp18VePQKWk"
+        link: "https://whalefall.bandcamp.com/album/it-will-become-itself"
       - rank: 12
         artist: "Ryo Fukui"
         album: "メロー ドリーム (Mellow Dream)"
@@ -366,7 +398,8 @@ lists:
         country: "UK"
         genres: ["Gothic doom metal", "Dark folk"]
         year: 2016
-        spotify: "1DG1Xq1IFF3LOcagFk5VeK"
+        cover: "1DG1Xq1IFF3LOcagFk5VeK"
+        link: "https://darkher-uk.bandcamp.com/album/realms"
       - rank: 17
         artist: "ミドリ (Midori)"
         album: "あらためまして、はじめまして、ミドリです。"
@@ -380,7 +413,8 @@ lists:
         country: "USA"
         genres: ["Progressive rock", "Jazz fusion", "Post-hardcore"]
         year: 2016
-        spotify: "4v6DzPwUUyJg3eUKCKfwyQ"
+        cover: "4v6DzPwUUyJg3eUKCKfwyQ"
+        link: "https://thankyouscientist.bandcamp.com/album/stranger-heads-prevail"
       - rank: 19
         artist: "Dream Theater"
         album: "When Dream and Day Unite"
